@@ -15,7 +15,6 @@ carbs: 28
 category: "Home cooking"
 scenarios:
 - Budget-friendly meals
-- 10-minute meals
 equipment:
 - Skillet
 ingredients:
@@ -74,7 +73,7 @@ relatedIngredients:
 - 菇類
 featured: false
 publishedAt: '2026-07-05'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - Shredded pork
 - Shrimp

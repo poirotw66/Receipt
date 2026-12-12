@@ -25,7 +25,7 @@ if (header instanceof HTMLElement && toggle instanceof HTMLButtonElement && nav 
     header.dataset.open = "true";
     toggle.setAttribute("aria-expanded", "true");
     document.body.classList.add("nav-open");
-    if (window.matchMedia("(max-width: 720px)").matches) {
+    if (window.matchMedia("(max-width: 900px)").matches) {
       nav.querySelector("a[href]")?.focus({ preventScroll: true });
     }
   };
@@ -81,7 +81,7 @@ if (header instanceof HTMLElement && toggle instanceof HTMLButtonElement && nav 
     }
   });
 
-  window.matchMedia("(min-width: 721px)").addEventListener("change", (event) => {
+  window.matchMedia("(min-width: 901px)").addEventListener("change", (event) => {
     if (event.matches) {
       closeNav();
     }

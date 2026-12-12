@@ -1,4 +1,5 @@
 ---
+import { isFridgeToolQueryState } from "../lib/fridge-indexing";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Breadcrumb from "./Breadcrumb.astro";
 import { localePath, t, type Locale } from "../lib/i18n";
@@ -15,8 +16,7 @@ const recipesPath = localePath(locale, "/recipes");
 const ingredientsPath = localePath(locale, "/ingredients");
 const scenariosPath = localePath(locale, "/scenarios");
 const quickLinks = toolData.quickIngredients.slice(0, 3);
-const hasQueryState =
-  Astro.url.searchParams.has("ingredients") || Astro.url.searchParams.has("preferences");
+const hasQueryState = isFridgeToolQueryState(Astro.url);
 ---
 
 <BaseLayout
@@ -47,10 +47,22 @@ const hasQueryState =
               class="tool-input"
               name="ingredients"
               placeholder={t(locale, "fridge.placeholder")}
+              maxlength="500"
               data-fridge-input
             ></textarea>
           </label>
-          <p class="form-error" data-fridge-error hidden>{t(locale, "fridge.errorEmpty")}</p>
+          <p class="form-error" role="alert" data-fridge-error hidden>{t(locale, "fridge.errorEmpty")}</p>
+
+          <div class="filter-group">
+            <p class="filter-label">{t(locale, "fridge.quickLabel")}</p>
+            <div class="chip-row">
+              {toolData.quickIngredients.map((item) => (
+                <button class="chip" type="button" aria-pressed="false" data-quick-ingredient={item}>
+                  {item}
+                </button>
+              ))}
+            </div>
+          </div>
 
           <div class="filter-group">
             <p class="filter-label">{t(locale, "fridge.prefLabel")}</p>
@@ -63,21 +75,33 @@ const hasQueryState =
             </div>
           </div>
 
-          <div class="filter-group">
-            <p class="filter-label">{t(locale, "fridge.quickLabel")}</p>
-            <div class="chip-row">
-              {toolData.quickIngredients.map((item) => (
-                <button class="chip note" type="button" data-quick-ingredient={item}>
-                  {item}
-                </button>
-              ))}
-            </div>
+          <div class="filter-group fridge-filters">
+            <label class="filter-label">
+              {t(locale, "fridge.maxMissing")}
+              <select data-fridge-missing>
+                <option value="">{t(locale, "fridge.any")}</option>
+                <option value="0">{t(locale, "fridge.ready")}</option>
+                <option value="1">{t(locale, "fridge.one")}</option>
+                <option value="2">{t(locale, "fridge.two")}</option>
+              </select>
+            </label>
+            <label>
+              <input type="checkbox" data-fridge-strict />
+              {t(locale, "fridge.strict")}
+            </label>
           </div>
+          <p class="form-hint">{t(locale, "fridge.scope")}</p>
 
           <div class="section-links">
             <button class="button primary" type="submit">{t(locale, "fridge.submit")}</button>
             <button class="button" type="button" data-fridge-clear hidden>{t(locale, "fridge.clear")}</button>
           </div>
+          <div class="chip-row">
+            <button type="button" class="chip" data-fridge-save>{t(locale, "fridge.save")}</button>
+            <button type="button" class="chip" data-fridge-restore hidden>{t(locale, "fridge.restore")}</button>
+            <button type="button" class="chip" data-fridge-forget hidden>{t(locale, "fridge.forget")}</button>
+          </div>
+          <p class="form-hint" role="status" data-fridge-feedback></p>
         </form>
       </div>
 
@@ -96,6 +120,7 @@ const hasQueryState =
             <h2>{t(locale, "fridge.noResultsTitle")}</h2>
             <p data-no-result-copy>{t(locale, "fridge.noResultsHint")}</p>
             <div class="chip-row" data-no-result-actions>
+              <button type="button" class="button" data-fridge-reset hidden>{t(locale, "fridge.reset")}</button>
               {quickLinks.map((label) => (
                 <button class="chip note" type="button" data-fridge-quick-search={label}>
                   {label}
@@ -113,10 +138,11 @@ const hasQueryState =
           <div class="card result-summary">
             <div class="card-body">
               <h2>{t(locale, "fridge.resultsTitle")}</h2>
-              <p data-result-summary-copy>{t(locale, "fridge.resultsSummaryDefault")}</p>
+              <p role="status" data-result-summary-copy>{t(locale, "fridge.resultsSummaryDefault")}</p>
             </div>
           </div>
           <div class="grid" data-result-grid></div>
+          <button type="button" class="button section-action" data-fridge-more hidden>{t(locale, "fridge.more")}</button>
         </section>
 
         <section class="section section-compact">
@@ -130,6 +156,30 @@ const hasQueryState =
       </div>
     </div>
   </section>
+  <script is:inline id="fridge-tool-data" type="application/json" set:html={JSON.stringify(toolData).replace(/</g, "\\u003c")}></script>
+  <script src="../scripts/fridge-tool.js"></script>
 </BaseLayout>
-<script is:inline id="fridge-tool-data" type="application/json" set:html={JSON.stringify(toolData)}></script>
-<script is:inline src="/scripts/fridge-tool.js"></script>
+
+<style>
+  .tool-layout [hidden] { display: none; }
+  .tool-layout > div { min-width: 0; overflow-wrap: anywhere; }
+  .tool-layout .chip { min-height: 40px; cursor: pointer; }
+  .tool-input { min-height: 84px; }
+  .fridge-filters { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-3); }
+  .fridge-filters label { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); font-size: .92rem; }
+  .fridge-filters select { min-height: 42px; font: inherit; border: 1px solid var(--bran-line); border-radius: var(--radius-md); padding: 0 var(--space-2); background: var(--rice); color: var(--soy-ink); }
+  .fridge-filters input { width: 1.2rem; height: 1.2rem; accent-color: var(--scallion-deep); }
+  .results-column { align-content: start; scroll-margin-top: 6rem; }
+  [data-result-grid] { grid-template-columns: 1fr; }
+  [data-result-grid] :global(.recipe-card__link) { display: grid; align-items: center; grid-template-columns: 30% minmax(0, 1fr); }
+  [data-result-grid] :global(.recipe-image) { height: 100%; width: 100%; aspect-ratio: auto; }
+  [data-result-grid] :global(.card-body) { padding: var(--space-4); gap: var(--space-2); }
+  [data-result-grid] :global(.card-body > *) { margin: 0; }
+  [data-result-grid] :global(.card-body p) { font-size: .91rem; }
+  [data-result-grid] :global(.fridge-ready) { color: var(--scallion-deep); font-weight: 600; }
+  [data-result-grid] :global(.menu-link) { display: block; border-top: 1px solid var(--bran-line); padding: var(--space-3); color: var(--scallion-deep); text-align: center; }
+  @media (max-width: 540px) {
+    .search-panel { padding: var(--space-4); }
+    .tool-layout .chip { padding: 0 var(--space-3); }
+  }
+</style>

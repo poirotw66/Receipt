@@ -16,7 +16,6 @@ category: "家庭料理"
 scenarios:
 - 節約料理
 - 冷蔵庫使い切り
-- 10分でできる料理
 equipment:
 - フライパン
 ingredients:
@@ -75,7 +74,7 @@ relatedIngredients:
 - きのこ（合わせ）
 featured: false
 publishedAt: '2026-06-25'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 細切り肉
 - エビ

@@ -1,40 +1,79 @@
 {
   "slug": "sf-poached-egg-smoked-beef-danish-open",
-  "title": "水波燻牛肉／丹麥 Open",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 0.88,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "新增四語專屬問答，說明先烤並刷油、燻牛肉墊底、水波蛋最後瀝乾再放的操作順序；一般蛋與流心蛋的注意事項依 USDA 指引。引用本篇定稿步驟、Food Network Kitchen 水波蛋食譜及 USDA FSIS 蛋品安全資料；仍未在廚房試作，實際時間、份量、口感及奶油、醋等未列用量待確認。",
-      "suggested_fix": "請料理者依定稿試作，記錄實際備料與烹調時間、成品份量及熟度；並由配方提供者確認未列出的奶油、醋等用量，再依結果更新文章與索引評估。",
-      "source": "agent"
-    },
+  "title": "燻牛肉水波蛋丹麥開放三明治",
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 0.91,
+  "issues": [],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "機械預檢將步驟中的「胡椒」判成未列調味料；人工核對確認調味表已有相同的黑胡椒項目，屬複合詞比對誤報。",
-      "suggested_fix": "保留目前已人工核對的食材用法；機械預檢若要降低此類誤報，需支援複合詞、料理名稱與一般調味名稱的同義比對。",
-      "source": "precheck"
+      "description": "檢查器把清單中的黑胡椒碎誤判為缺少胡椒。",
+      "source": "precheck",
+      "suggested_fix": "比對實際調味名稱與用量。"
+    },
+    {
+      "source": "agent",
+      "type": "Safety_Risk",
+      "severity": "Warning",
+      "description": "步驟用到未列的奶油與醋，只以三分鐘判斷水波蛋，燻牛肉也僅回溫。",
+      "suggested_fix": "省去奶油，列出白醋，分開下蛋煮到全熟，補上燻牛肉加熱和麵包防潮。"
     }
   ],
+  "revision_summary": "省去奶油，列出白醋，分開下蛋煮到全熟，補上燻牛肉加熱和麵包防潮。",
+  "scope": "繁中食譜文字審查，未試做或量測營養。",
   "references": [
     {
-      "title": "本篇配方步驟（烘烤、刷油、燻牛肉墊底及水波蛋瀝乾）",
-      "path": "src/content/recipes/sf-poached-egg-smoked-beef-danish-open.md",
-      "supports": "FAQ 的麵包、燻牛肉及水波蛋組裝順序。"
+      "title": "美國 FDA",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+      "supports": "一般雞蛋煮到蛋白和蛋黃凝固。未充分加熱的蛋醬需用巴氏殺菌蛋品。"
     },
     {
-      "title": "Creamy Poached Eggs — Food Network Kitchen",
-      "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/poached-eggs-5459507",
-      "supports": "以小火水波蛋，白身凝固時取出並瀝水；時間會受水溫、同鍋蛋數與目標熟度影響。"
-    },
-    {
-      "title": "Shell Eggs from Farm to Table — USDA FSIS",
-      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
-      "supports": "一般雞蛋應煮至蛋黃凝固；未全熟食譜可使用巴氏殺菌蛋。"
+      "title": "美國 CDC",
+      "url": "https://www.cdc.gov/listeria/prevention/index.html",
+      "supports": "冷藏熟食肉片可加熱至冒熱氣或中心達 74°C，降低李斯特菌風險。"
     }
-  ]
+  ],
+  "previous_review": {
+    "slug": "sf-poached-egg-smoked-beef-danish-open",
+    "title": "水波燻牛肉／丹麥 Open",
+    "reviewed_at": "2026-09-30",
+    "status": "Warning",
+    "confidence_score": 0.88,
+    "issues": [
+      {
+        "type": "Logic_Error",
+        "severity": "Warning",
+        "description": "新增四語專屬問答，說明先烤並刷油、燻牛肉墊底、水波蛋最後瀝乾再放的操作順序；一般蛋與流心蛋的注意事項依 USDA 指引。引用本篇定稿步驟、Food Network Kitchen 水波蛋食譜及 USDA FSIS 蛋品安全資料；仍未在廚房試作，實際時間、份量、口感及奶油、醋等未列用量待確認。",
+        "suggested_fix": "請料理者依定稿試作，記錄實際備料與烹調時間、成品份量及熟度；並由配方提供者確認未列出的奶油、醋等用量，再依結果更新文章與索引評估。",
+        "source": "agent"
+      },
+      {
+        "type": "Ingredient_Mismatch",
+        "severity": "Warning",
+        "description": "機械預檢將步驟中的「胡椒」判成未列調味料；人工核對確認調味表已有相同的黑胡椒項目，屬複合詞比對誤報。",
+        "suggested_fix": "保留目前已人工核對的食材用法；機械預檢若要降低此類誤報，需支援複合詞、料理名稱與一般調味名稱的同義比對。",
+        "source": "precheck"
+      }
+    ],
+    "references": [
+      {
+        "title": "本篇配方步驟（烘烤、刷油、燻牛肉墊底及水波蛋瀝乾）",
+        "path": "src/content/recipes/sf-poached-egg-smoked-beef-danish-open.md",
+        "supports": "FAQ 的麵包、燻牛肉及水波蛋組裝順序。"
+      },
+      {
+        "title": "Creamy Poached Eggs — Food Network Kitchen",
+        "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/poached-eggs-5459507",
+        "supports": "以小火水波蛋，白身凝固時取出並瀝水；時間會受水溫、同鍋蛋數與目標熟度影響。"
+      },
+      {
+        "title": "Shell Eggs from Farm to Table — USDA FSIS",
+        "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+        "supports": "一般雞蛋應煮至蛋黃凝固；未全熟食譜可使用巴氏殺菌蛋。"
+      }
+    ]
+  }
 }

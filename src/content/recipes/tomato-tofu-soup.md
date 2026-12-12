@@ -1,7 +1,8 @@
 ---
 title: 番茄豆腐湯
 slug: tomato-tofu-soup
-description: 番茄豆腐湯是清爽的一人湯品，番茄酸甜、豆腐補蛋白質。
+searchTitle: "番茄豆腐湯｜一盒豆腐配多少番茄和水？"
+description: "兩顆番茄先炒出汁，加 600 毫升水煮滾後蓋鍋煮 8 分鐘。豆腐切 2 公分塊，入鍋後用湯勺背輕推，等鍋邊冒小泡再煮約 3 分鐘。"
 coverImage: /images/recipes/tomato-tofu-soup.webp
 servings: 2
 prepTime: 6
@@ -21,31 +22,31 @@ equipment:
 - 湯鍋
 ingredients:
 - name: 番茄
-  amount: '2'
+  amount: "2"
   unit: 顆
   isCore: true
 - name: 豆腐
-  amount: '1'
+  amount: "1"
   unit: 盒
   isCore: true
 - name: 青蔥
-  amount: '1'
+  amount: "1"
   unit: 支
   isCore: false
 - name: 水
-  amount: '600'
+  amount: "600"
   unit: 毫升
   isCore: false
 seasonings:
 - name: 橄欖油
-  amount: '1'
+  amount: "1"
   unit: 小匙
 - name: 鹽
   amount: 1/3
   unit: 小匙
 - name: 香油
   amount: 少許
-  unit: ''
+  unit: ""
 tags:
 - 湯品
 - 減脂
@@ -54,30 +55,31 @@ steps:
 - 番茄 2 顆切塊；豆腐 1 盒切約 2 公分方塊；青蔥 1 支切蔥花。
 - 湯鍋中火熱 橄欖油 1 小匙，下番茄炒 2 分鐘至略軟出汁。
 - 倒入 水 600 毫升，大火煮滾後轉中火蓋鍋煮 8 分鐘至番茄化開。
-- 開蓋下豆腐，續煮 3 分鐘至豆腐熱透（輕推避免碎裂）。
+- 開蓋放豆腐，等鍋邊重新冒小泡，續煮約 3 分鐘至中心熱透。用湯勺背輕推，避免壓碎。
 - 以 鹽 1/3 小匙 調味，淋 香油 少許，撒蔥花試味道即可起鍋。
 tips:
 - 番茄先炒一下再加水，湯味會更濃。
-- 湯品最後再調鹽，因為水分收濃後鹹度會上升，較容易掌握味道。
-storage: 冷藏可保存 2 天，再加熱時不要大力攪拌豆腐。
+- 一整盒豆腐倒入鍋裡，湯溫會下降。等鍋邊重新冒小泡才開始計時，偶爾推動鍋底，避免豆腐黏住。
+storage: 2 小時內分裝淺盒冷藏，室溫超過 32°C 時縮至 1 小時。隔天內吃完，復熱時整鍋煮滾，確認配料中心達 74°C。
 substitutions:
 - 雞蛋
 - 菇類
 faqs:
-- question: 可以加蛋花嗎？
-  answer: 可以，最後淋入蛋液會更有飽足感。
-- question: "湯品可以隔夜嗎？"
-  answer: "可以，放涼後盡快密封冷藏，隔天充分加熱；葉菜類建議食用前再加入。"
+- question: 想加蛋花，要在香油之前還是之後？
+  answer: 先把豆腐煮透，趁湯微滾細淋打散的蛋液，煮到蛋花完全凝固再調味，香油留到上桌前。
+- question: 想讓豆腐沾上番茄味，又怕攪碎怎麼辦？
+  answer: 豆腐下鍋前，先把已煮軟的番茄壓開。豆腐入鍋後用湯勺背輕推，舀紅色湯汁淋上表面，最後才點香油。
 relatedIngredients:
 - 番茄
 - 豆腐
 - 青蔥
 featured: false
-publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+publishedAt: 2026-05-29
+updatedAt: 2026-12-12
 customAdditions:
 - 貢丸
 - 蛤蜊
 - 薑絲
 ---
+
 酸甜湯底很開胃，也很適合搭配簡單白飯。

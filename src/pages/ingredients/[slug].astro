@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import guides from "../../data/kitchen-guides.json";
 import JsonLd from "../../components/JsonLd.astro";
 import RecipeCard from "../../components/RecipeCard.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
@@ -43,6 +44,7 @@ const recipes = sortRecipesByPublishedDate(await getCollection("recipes"));
 const alternateLocales = await localesWithVisibleIngredient(slug);
 const relatedRecipeEntries = getRecipesByIngredient(recipes, ingredient.slug);
 const relatedRecipes = relatedRecipeEntries.slice(0, 6);
+const relatedGuides = guides.filter(guide => guide.ingredients.includes(slug));
 const recipeCount = relatedRecipeEntries.length;
 const ingredientIntro = buildIngredientIntro(ingredient, "zh-TW", recipeCount);
 const relatedScenarios = ingredient.relatedScenarios
@@ -111,6 +113,12 @@ const relatedRecipeListJsonLd =
       </section>
 
       <section class="section section-compact">
+        {relatedGuides.length > 0 && (
+          <nav class="guide-links" aria-label="料理技巧">
+            <h2>{ingredient.name}料理技巧</h2>
+            {relatedGuides.map(guide => <a href={guide.path}>{guide.title}</a>)}
+          </nav>
+        )}
         <div class="recipe-content-grid">
           <article class="card">
             <div class="card-body">
@@ -154,6 +162,16 @@ const relatedRecipeListJsonLd =
         <div class="grid">
           {relatedRecipes.map((recipe) => <RecipeCard recipe={recipe} />)}
         </div>
+        {recipeCount > relatedRecipes.length && (
+          <details class="more-recipes">
+            <summary>再看 {recipeCount - relatedRecipes.length} 道{ingredient.name}料理</summary>
+            <div>
+              {relatedRecipeEntries.slice(relatedRecipes.length).map(recipe =>
+                <a href={`/recipes/${recipe.slug}/`}>{recipe.data.title}</a>
+              )}
+            </div>
+          </details>
+        )}
       </section>
 
       <section class="section section-compact">
@@ -182,3 +200,10 @@ const relatedRecipeListJsonLd =
     </div>
   </section>
 </BaseLayout>
+<style>
+  .guide-links { margin-bottom: 1.5rem; }
+  .more-recipes { margin-top: 1rem; }
+  .more-recipes summary { cursor: pointer; padding-block: .8rem; font-weight: 700; }
+  .more-recipes div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 0 1rem; }
+  .guide-links a, .more-recipes a { display: flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: .25em; }
+</style>

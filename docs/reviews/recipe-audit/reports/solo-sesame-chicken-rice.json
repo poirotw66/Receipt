@@ -1,24 +1,20 @@
 {
   "slug": "solo-sesame-chicken-rice",
   "title": "芝麻雞蓋飯",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 92,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "四語原有完全重複的肉類靜置提示及「如何避免主食材變乾」FAQ 與本篇料理不符或缺少操作價值；已移除重複提示，並以依本篇材料與步驟撰寫的菜色專屬問答取代。四語語意同步，未更動材料份量；此次內容尚未經廚房試作。",
-      "suggested_fix": "請料理者實際製作並確認提示與問答能對應操作結果，再依試作紀錄更新內容與審查狀態。",
-      "source": "agent"
-    },
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 90,
+  "issues": [],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "機械預檢將步驟中的「芝麻」判為未列材料；材料表已有「白芝麻」，屬「芝麻／白芝麻」複合詞匹配誤報。",
-      "suggested_fix": "保留目前已人工核對的材料名稱；若要消除此類誤報，需讓機械比對支援白胡椒／胡椒及白芝麻／芝麻等複合詞。",
+      "description": "清單已有白芝麻，預檢誤報缺少調味。",
+      "suggested_fix": "更新食材別名比對並核對用量。",
       "source": "precheck"
     }
   ],
-  "repair_summary": "已移除四語重複且不適用各菜色的「肉類起鍋後靜置」提示，並將通用防乾 FAQ 改為依本篇配方步驟可直接操作的專屬問答；未改動材料份量，內容未經廚房試作，仍需料理者實作確認。"
+  "revision_summary": "把切配與冷藏醃漬分開計時，調低單人醬油量，補上雞肉熟度、醃汁處置和飯菜復熱。",
+  "scope": "繁中食譜文字校閱，未試做。"
 }

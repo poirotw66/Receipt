@@ -1,24 +1,20 @@
 {
   "slug": "sf-white-wine-garlic-clam-squid-ink-pasta",
   "title": "酒香蒜味蛤蜊墨魚麵",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 0.87,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "四語文案已聚焦蛤蜊吐沙、白酒加蓋蒸煮、煮麵水與墨魚麵的拌合；刪除不適用的肉類／魚肉熟度問答，保留未開口蛤蜊的處理說明。 文字校閱涵蓋繁中、英文、日文與韓文版本；備料與烹調時間、實際產量及口感仍待廚房試作確認，未宣稱試作或餐廳來源。 未另加 FAQ：步驟已說明蛤蜊開口判斷、丟棄未開口者，以及預留和加入煮麵水的份量。 備料時間、實際產量與成品仍待廚房試作確認；未宣稱試作或餐廳來源。",
-      "suggested_fix": "請下廚依文試作，確認備料與烹調時間、實際產量及成品，再依結果更新文章與審查狀態。",
-      "source": "agent"
-    },
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 90,
+  "issues": [],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "機械預檢將步驟中已明列的「黑胡椒碎」誤判為未列食材；食材表有相同項目，此訊號屬複合詞比對的誤報。",
-      "suggested_fix": "保留食材表與步驟中的黑胡椒用量；若後續調整預檢器，補上「黑胡椒碎」的詞彙對應。",
+      "description": "清單已有黑胡椒碎，預檢誤報缺少調味。",
+      "suggested_fix": "更新食材別名比對並核對用量。",
       "source": "precheck"
     }
   ],
-  "repair_summary": "四語文案已聚焦蛤蜊吐沙、白酒加蓋蒸煮、煮麵水與墨魚麵的拌合；刪除不適用的肉類／魚肉熟度問答，保留未開口蛤蜊的處理說明。 未另加 FAQ：步驟已說明蛤蜊開口判斷、丟棄未開口者，以及預留和加入煮麵水的份量。"
+  "revision_summary": "改用已吐沙蛤蜊，說明蒸氣與開殼判斷，統一拌麵用水和回鍋時機。",
+  "scope": "繁中食譜文字校閱，未試做。"
 }

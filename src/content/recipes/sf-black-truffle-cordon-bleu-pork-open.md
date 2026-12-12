@@ -1,6 +1,7 @@
 ---
 title: 黑松露藍帶豬排歐包
-description: 火腿起司藍帶豬排搭配烤歐包與薄抹松露美乃滋；本配方採保守目標，豬肉與夾層中心均達 74°C。
+searchTitle: "黑松露藍帶豬排歐包｜封口怎麼裹粉，松露醬抹在哪裡？"
+description: "豬里肌對折包住火腿和起司，封口也要沾到麵粉、蛋液和麵包粉。豬排先煎後烤，黑松露醬和美乃滋拌勻，薄抹在烤酥的歐包上。"
 coverImage: /images/recipes/sf-black-truffle-cordon-bleu-pork-open.webp
 servings: 1
 prepTime: 15
@@ -44,7 +45,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-10-02
+updatedAt: "2026-12-12"
 ingredients:
   - name: 豬里肌薄片
     amount: "180"

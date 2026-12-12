@@ -1,6 +1,7 @@
 ---
 title: 韓式牛肉年糕高麗菜捲
-description: 「韓式牛肉年糕高麗菜捲」的家常食材與烹調步驟，份量為 2 人份。
+searchTitle: "韓式牛肉年糕高麗菜捲｜高麗菜葉怎麼包年糕才不散？"
+description: "先削薄高麗菜葉的厚葉脈，煮軟的年糕切短，拌芝麻油防黏。牛肉和年糕鋪在靠近自己的三分之一處，兩側往內折，捲完收口朝下放。"
 coverImage: /images/recipes/dh-bbq-wrap.webp
 servings: 2
 prepTime: 25
@@ -15,74 +16,78 @@ category: "韓式主菜"
 scenarios:
 - 宵夜料理
 equipment:
-  - 平底鍋
-  - 小碗
+- 平底鍋
+- 小碗
+- 湯鍋
+- 食物溫度計
 tags: []
 intro: 以高麗菜葉包入煎熟牛肉、韓式年糕與青蔥，搭配韓式辣椒醬。
 steps:
-  - 高麗菜 100 克洗淨瀝乾，剝下完整葉片作包覆；青蔥 1 根切長段備用。
-  - 牛五花肉片 180 克以醬油 1 大匙、大蒜 1 瓣切末與少許糖醃 10 分鐘；冷藏變硬的韓式年糕條 150 克以溫水浸泡 10 分鐘後瀝乾。
-  - 平底鍋倒入韓式芝麻油 1 大匙，以中火將牛肉煎熟；加入瀝乾的年糕條翻炒至軟 Q。確認牛肉中心達 63°C 後離火靜置 3 分鐘，再切成方便包覆的長條。
-  - 將韓式辣椒醬 1.5 大匙分裝作為沾醬，備好高麗菜葉、煎熟牛肉、年糕與青蔥。
-  - 取一片高麗菜葉鋪平，放上青蔥段、牛肉與年糕，少量淋上辣醬後捲起。
-  - 由下方緊實捲起成圓筒，左右兩端折入後再捲緊一次，固定餡料不散落。
-  - 對切或斜切呈現截面，擺盤後可再淋少許韓式辣椒醬，撒 蔥花 與 芝麻，趁熱享用。
+- 取高麗菜 100 克的完整葉片洗淨，削薄葉脈厚處，擦乾。青蔥 1 根切短段，大蒜 1 瓣切末。
+- 牛五花肉片 180 克拌入醬油 1 大匙、蒜末和少許白糖，放進冰箱醃 10 分鐘。生肉用過的醃汁倒掉，洗手並換乾淨器具。
+- 韓式年糕條 150 克依包裝指示煮至中心沒有硬芯，瀝乾切短，拌入韓式芝麻油 1 小匙防黏。
+- 平底鍋中火熱剩下的韓式芝麻油 2 小匙，將牛肉攤開分批煎熟。原塊牛肉切片從最厚處側面測得中心達 63°C，移到乾淨盤子靜置至少 3 分鐘。
+- 把牛肉剪成短條，依葉片數分配牛肉、年糕與青蔥。韓式辣椒醬 1.5 大匙裝入小碗當沾醬。
+- 葉片鋪平，餡料放在靠近自己的三分之一處，左右留空。先折起近端蓋住餡，再將兩側內折，向前捲好。
+- 收口朝下擺盤，吃前可撒蔥花和芝麻，另沾辣椒醬。
 tips:
-  - 牛肉以溫度計確認中心達 63°C，離火後靜置 3 分鐘再切。
-  - 辣醬另沾或少量加入，避免葉片過濕而散開。
-storage: 剩食請在烹調後 2 小時內分裝、冷藏；再次食用前充分加熱至中心 74°C。
-substitutions:
-  - 牛五花肉片
-  - 韓式辣椒醬
+- 牛肉以溫度計確認中心達 63°C，離火後靜置 3 分鐘再切。
+- 辣醬另沾或少量加入，避免葉片過濕而散開。
+storage: 葉片和熟餡分開，儘快分裝淺盒冷藏。牛肉與年糕復熱至中心 74°C 後再包。
+substitutions: []
 relatedIngredients:
-  - 牛五花肉片
-  - 高麗菜
-  - 韓式年糕條
-  - 蒜頭
+- 牛五花肉片
+- 高麗菜
+- 韓式年糕條
+- 蒜頭
 customAdditions:
-  - 蔥花
-  - 芝麻
+- 蔥花
+- 芝麻
 faqs:
-  - question: 高麗菜葉較硬時怎麼包？
-    answer: 高麗菜葉若較硬，可用熱水快速燙軟後瀝乾，包起來較不易裂。
-  - question: "生菜包肉的五花肉片如何煎出焦香且去油膩？"
-    answer: "厚切五花肉片不放油直接下熱鍋中火乾煎，逼出多餘油脂並用紙巾吸除；煎至兩面微焦脆金黃，搭配生蒜片、韓式包飯醬與瀝乾生菜葉一同包食，肥而不膩。"
-
+- question: 葉脈容易折裂怎麼辦？
+  answer: 先削薄中間硬梗，仍太硬就趁煮年糕前先把葉片燙至可彎，瀝乾擦去表面水分。
+- question: 高麗菜葉太小怎麼捲？
+  answer: 把兩片葉子重疊一半再放餡料，或直接改成一口大小的菜包，將年糕剪成短段放在肉片上。
 featured: false
-publishedAt: "2026-06-03"
-updatedAt: '2026-09-29'
+publishedAt: '2026-06-03'
+updatedAt: "2026-12-12"
 ingredients:
-  - name: 牛五花肉片
-    amount: '180'
-    unit: 克
-    isCore: true
-  - name: 高麗菜
-    amount: '100'
-    unit: 克
-    isCore: true
-  - name: 韓式年糕條
-    amount: '150'
-    unit: 克
-    isCore: true
-  - name: 大蒜
-    amount: '1'
-    unit: 瓣
-    isCore: true
-  - name: 青蔥
-    amount: '1'
-    unit: 根
-    isCore: true
+- name: 牛五花肉片
+  amount: '180'
+  unit: 克
+  isCore: true
+- name: 高麗菜
+  amount: '100'
+  unit: 克
+  isCore: true
+- name: 韓式年糕條
+  amount: '150'
+  unit: 克
+  isCore: true
+- name: 大蒜
+  amount: '1'
+  unit: 瓣
+  isCore: true
+- name: 青蔥
+  amount: '1'
+  unit: 根
+  isCore: true
 seasonings:
-  - name: 韓式辣椒醬
-    amount: '1.5'
-    unit: 大匙
-  - name: 醬油
-    amount: '1'
-    unit: 大匙
-  - name: 韓式芝麻油
-    amount: '1'
-    unit: 大匙
-  - name: 白糖
-    amount: 少許
-    unit: ''
+- name: 韓式辣椒醬
+  amount: '1.5'
+  unit: 大匙
+- name: 醬油
+  amount: '1'
+  unit: 大匙
+- name: 韓式芝麻油
+  amount: '1'
+  unit: 大匙
+- name: 白糖
+  amount: 少許
+  unit: ''
+references:
+- label: 安全熟度
+  name: FoodSafety.gov
+  url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  note: 原塊牛肉中心達 63°C 後靜置至少 3 分鐘。剩食復熱至 74°C。
 ---

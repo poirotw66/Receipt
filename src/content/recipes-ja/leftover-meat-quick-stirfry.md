@@ -16,7 +16,6 @@ category: "家庭料理"
 scenarios:
 - 冷蔵庫使い切り
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - フライパン
 tags:
@@ -76,7 +75,7 @@ faqs:
   answer: "水気を切って少量ずつ炒め、フライパンの温度を保つと水っぽくなりにくいです。"
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 手早く温かい主菜が欲しい一人暮らしの夜に便利です。

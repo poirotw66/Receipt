@@ -8,6 +8,7 @@ import {
 } from "../lib/i18n";
 import { getPrimaryNavLinks, getTopicNavLinks, getUtilityNavLinks } from "../lib/navigation";
 import LanguageSwitcher from "./LanguageSwitcher.astro";
+import RecipeLibrary from "./RecipeLibrary.astro";
 
 interface Props {
   locale?: Locale;
@@ -78,6 +79,7 @@ const linkClass = (href: string) =>
 
     <div class="site-header__toolbar">
       <LanguageSwitcher locale={locale} alternateLocales={alternateLocales} />
+      {locale === "zh-TW" && <RecipeLibrary />}
       <button
         type="button"
         class="nav-toggle"

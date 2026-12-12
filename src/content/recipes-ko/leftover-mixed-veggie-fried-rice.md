@@ -16,7 +16,6 @@ category: "밥·면"
 scenarios:
 - 냉장고 정리 요리
 - 1인 요리
-- 10분 요리
 equipment:
 - 프라이팬
 tags:
@@ -77,7 +76,7 @@ faqs:
   answer: "가능합니다. 밥이나 면과 속재료를 따로 냉장한 뒤 먹기 직전에 데워 섞으면 식감이 좋습니다."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 재료를 바꿔 먹기 쉬워 평일 저녁에 자주 쓰기 좋은 볶음밥입니다.

@@ -1,35 +1,69 @@
 {
   "slug": "sf-orange-danish-sous-vide-steak",
   "title": "橙香丹麥舒肥牛排荷包蛋早午餐盤",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 0.88,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "新增熟食舒肥牛排上色步驟：依包裝處理，若允許平底鍋 finishing，先擦乾並用熱鍋快速煎至兩面上色，避免長煎令中心過熟；引用 Anova Culinary 上色指南。開封保存仍依包裝。產品規格及實作上色效果待確認，尚未試作。",
-      "suggested_fix": "確認牛排與配菜商品的包裝加熱方式，依本文試作並記錄時間、產量和熟度後再評估索引。",
-      "source": "agent"
-    },
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 0.91,
+  "issues": [],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "機械預檢將步驟的「胡椒」判成未列調味料；人工核對確認調味表已有黑胡椒項目，屬複合詞比對誤報。",
-      "suggested_fix": "保留目前已人工核對的食材用法；機械預檢若要降低此類誤報，需支援複合詞、料理名稱與一般調味名稱的同義比對。",
-      "source": "precheck"
-    }
-  ],
-  "references": [
-    {
-      "title": "Sous Vide Searing Guide: Part 1 - Indoor — Anova Culinary",
-      "url": "https://anovaculinary.com/en-nz/blogs/blog/anova-searing-guide-part-1",
-      "supports": "支持舒肥牛排上色前擦乾表面、預熱鍋具並快速煎至所需色澤；本篇未採用其示例煎製時間。"
+      "description": "檢查器把清單中的黑胡椒碎誤判為缺少胡椒。",
+      "source": "precheck",
+      "suggested_fix": "比對實際調味名稱與用量。"
     },
     {
-      "title": "Keep Food Safe! Food Safety Basics — USDA FSIS",
-      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe",
-      "supports": "支持熟食剩餘冷藏與回熱指引。"
+      "source": "agent",
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "牛排切片保溫後還要炒薯、煎蛋，切面容易變乾。兩種上色方式的橄欖油分配不清。",
+      "suggested_fix": "改成先回熱熟薯塊，擦乾牛排再煎，肉到組盤前才逆紋切片。"
     }
-  ]
+  ],
+  "revision_summary": "改成先回熱熟薯塊，擦乾牛排再煎，肉到組盤前才逆紋切片。",
+  "scope": "繁中食譜文字審查，未試做或量測營養。",
+  "references": [
+    {
+      "title": "FoodSafety.gov",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+      "supports": "雞蛋煎至蛋白、蛋黃凝固，冷藏剩食復熱至中心 74°C。"
+    }
+  ],
+  "previous_review": {
+    "slug": "sf-orange-danish-sous-vide-steak",
+    "title": "橙香丹麥舒肥牛排荷包蛋早午餐盤",
+    "reviewed_at": "2026-09-30",
+    "status": "Warning",
+    "confidence_score": 0.88,
+    "issues": [
+      {
+        "type": "Logic_Error",
+        "severity": "Warning",
+        "description": "新增熟食舒肥牛排上色步驟：依包裝處理，若允許平底鍋 finishing，先擦乾並用熱鍋快速煎至兩面上色，避免長煎令中心過熟；引用 Anova Culinary 上色指南。開封保存仍依包裝。產品規格及實作上色效果待確認，尚未試作。",
+        "suggested_fix": "確認牛排與配菜商品的包裝加熱方式，依本文試作並記錄時間、產量和熟度後再評估索引。",
+        "source": "agent"
+      },
+      {
+        "type": "Ingredient_Mismatch",
+        "severity": "Warning",
+        "description": "機械預檢將步驟的「胡椒」判成未列調味料；人工核對確認調味表已有黑胡椒項目，屬複合詞比對誤報。",
+        "suggested_fix": "保留目前已人工核對的食材用法；機械預檢若要降低此類誤報，需支援複合詞、料理名稱與一般調味名稱的同義比對。",
+        "source": "precheck"
+      }
+    ],
+    "references": [
+      {
+        "title": "Sous Vide Searing Guide: Part 1 - Indoor — Anova Culinary",
+        "url": "https://anovaculinary.com/en-nz/blogs/blog/anova-searing-guide-part-1",
+        "supports": "支持舒肥牛排上色前擦乾表面、預熱鍋具並快速煎至所需色澤；本篇未採用其示例煎製時間。"
+      },
+      {
+        "title": "Keep Food Safe! Food Safety Basics — USDA FSIS",
+        "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe",
+        "supports": "支持熟食剩餘冷藏與回熱指引。"
+      }
+    ]
+  }
 }

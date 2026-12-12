@@ -1,7 +1,8 @@
 ---
 title: 牛肉豆腐燉煮
 slug: beef-tofu-braise
-description: 牛肉與豆腐小火燉煮，醬汁入味、口感軟嫩，很適合配白飯。
+searchTitle: "牛肉豆腐燉煮｜半盒豆腐的醬油燉汁比例"
+description: "半盒豆腐先煎到兩面金黃，牛肉片和洋蔥另炒。加醬油 2 大匙、糖 1 小匙和水 150 毫升，小火蓋鍋燉 12 至 15 分鐘，輕推豆腐保留形狀。"
 coverImage: /images/recipes/beef-tofu-braise.webp
 servings: 1
 prepTime: 10
@@ -76,7 +77,7 @@ relatedIngredients:
 - 洋蔥
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 青蔥
 - 辣椒

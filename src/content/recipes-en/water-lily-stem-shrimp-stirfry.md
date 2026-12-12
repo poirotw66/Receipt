@@ -15,7 +15,6 @@ carbs: 9
 category: "Main dish"
 scenarios:
 - High-protein meals
-- 10-minute meals
 - "Light & lean meals"
 equipment:
 - Skillet
@@ -49,7 +48,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
 - name: Water dropwort
   amount: "180"

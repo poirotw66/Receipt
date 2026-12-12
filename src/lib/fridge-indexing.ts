@@ -3,12 +3,13 @@ const FRIDGE_TOOL_PATH = /^\/(?:en\/|ja\/|ko\/)?tools\/fridge-recipe\/?$/;
 export function isFridgeToolQueryState(url: URL): boolean {
   return (
     FRIDGE_TOOL_PATH.test(url.pathname) &&
-    (url.searchParams.has("ingredients") || url.searchParams.has("preferences"))
+    ["ingredients", "preferences", "missing", "strict"].some(key => url.searchParams.has(key))
   );
 }
 
 export function applyFridgeQueryRobots(response: Response, requestUrl: URL): Response {
-  if (!isFridgeToolQueryState(requestUrl)) {
+  const menuSelection = /^\/weekly-menu\/?$/.test(requestUrl.pathname) && requestUrl.searchParams.has("recipe");
+  if (!menuSelection && !isFridgeToolQueryState(requestUrl)) {
     return response;
   }
 

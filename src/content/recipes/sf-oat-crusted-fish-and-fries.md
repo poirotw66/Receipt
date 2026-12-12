@@ -1,6 +1,7 @@
 ---
 title: "燕麥脆皮烤魚佐烤薯條"
-description: "燕麥、麵粉和蛋液裹魚片，與烤馬鈴薯條同爐完成，搭配檸檬角。"
+searchTitle: "燕麥脆皮烤魚佐烤薯條｜兩盤怎麼接力進烤箱？"
+description: "薯條先以 220°C 烤 15 分鐘，趁這時把白肉魚擦乾、沾蛋液再裹碎燕麥。薯條翻面後放入另一盤魚，同烤約 10 到 12 分鐘，確認魚心達 63°C。"
 coverImage: /images/recipes/sf-oat-crusted-fish-and-fries.webp
 servings: 2
 prepTime: 15
@@ -38,7 +39,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-12"
 references:
   - label: "食安熟度參考"
     name: "Safe Minimum Internal Temperature Chart — FoodSafety.gov"

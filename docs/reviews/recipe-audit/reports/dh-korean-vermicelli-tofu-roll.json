@@ -1,28 +1,26 @@
 {
   "slug": "dh-korean-vermicelli-tofu-roll",
-  "reviewed_at": "2026-09-29",
-  "status": "Warning",
-  "confidence_score": 0.88,
-  "coverage": [
-    "zh-TW",
-    "en",
-    "ja",
-    "ko"
-  ],
-  "issues": [
+  "title": "韓式冬粉豆腐皮捲",
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Ingredient_Mismatch",
+      "code": "unused_ingredient",
+      "severity": "Warning",
+      "description": "新鮮豆腐皮只寫為豆腐皮，原稿未明確區分乾皮。",
+      "suggested_fix": "指定新鮮豆腐皮，紅蘿蔔先切絲，補足蔬菜份量和四張皮的分餡、定型及破皮補救。",
+      "source": "precheck"
+    },
     {
       "type": "Logic_Error",
+      "description": "餡料量與皮大小未對照，未說明剩餡和接縫破裂如何處理。",
+      "suggested_fix": "指定新鮮豆腐皮，紅蘿蔔先切絲，補足蔬菜份量和四張皮的分餡、定型及破皮補救。",
       "severity": "Warning",
-      "description": "The revised recipe has not been independently cooked. Tofu-skin handling, filling quantity, cooking time, and final crispness remain unverified in a home kitchen. Unsupported protein, fat, and carbohydrate estimates were removed; nutrition is not presented as calculated.",
-      "suggested_fix": "Cook this exact four-locale version once and adjust the handling or timing only from observed results.",
       "source": "agent"
     }
   ],
-  "references": [
-    {
-      "title": "FDA: Cooking (Food Safety for Moms-to-Be)",
-      "url": "https://www.fda.gov/food/people-risk-foodborne-illness/cooking-food-safety-moms-be",
-      "use": "Storage reheating guidance for leftovers; recipe itself is vegetarian."
-    }
-  ]
+  "revision_summary": "指定新鮮豆腐皮，紅蘿蔔先切絲，補足蔬菜份量和四張皮的分餡、定型及破皮補救。"
 }

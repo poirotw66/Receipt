@@ -1,6 +1,7 @@
 ---
 title: 黑咖哩莎莎烤雞塊
-description: 雞腿肉裹薄玉米粉烤至中心 74°C，配黑咖哩醬與新鮮番茄莎莎。
+searchTitle: "黑咖哩莎莎烤雞塊｜雞腿切多大、何時翻面？"
+description: "去骨雞腿切成約 3 公分塊，220°C 烤 12 分鐘後翻面，再烤約 8 到 12 分鐘，最大塊中心至少達 74°C。番茄莎莎和黑咖哩分開沾。"
 coverImage: /images/recipes/sf-salsa-black-curry-fried-chicken.webp
 servings: 2
 prepTime: 15
@@ -42,7 +43,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-09-29
+updatedAt: 2026-12-12
 ingredients:
   - name: 去骨雞腿肉
     amount: "300"

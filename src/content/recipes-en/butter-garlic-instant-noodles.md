@@ -15,7 +15,6 @@ carbs: 56
 category: "Rice & noodles"
 scenarios:
 - Budget-friendly meals
-- 10-minute meals
 equipment:
 - Stockpot
 - Skillet
@@ -67,7 +66,7 @@ faqs:
   answer: "Yes. Refrigerate the cooked starch and toppings separately, then reheat and combine just before serving for better texture."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 Butter garlic instant noodles are a renter-kitchen rescue when you want comfort fast.

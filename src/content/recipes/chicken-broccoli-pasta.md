@@ -1,7 +1,8 @@
 ---
 title: 雞胸青花義大利麵
 slug: chicken-broccoli-pasta
-description: 雞胸肉與青花菜搭配義大利麵，做出有蛋白質也有蔬菜的一人份主餐。
+searchTitle: "雞胸青花義大利麵｜一人份蒜香清炒麵要留多少煮麵水？"
+description: "80 公克義大利麵配 120 公克雞胸和 100 公克青花菜。瀝麵時留半杯煮麵水，先取 3 至 4 大匙和麵條大火快拌，讓油汁裹住麵。"
 coverImage: /images/recipes/chicken-broccoli-pasta.webp
 servings: 1
 prepTime: 8
@@ -76,7 +77,7 @@ relatedIngredients:
 - 青花菜
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 培根
 - 鮮奶油

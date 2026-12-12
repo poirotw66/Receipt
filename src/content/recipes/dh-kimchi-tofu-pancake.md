@@ -1,6 +1,7 @@
 ---
 title: 泡菜嫩豆腐煎餅
-description: 將韓式泡菜、嫩豆腐與麵糊煎成酥香煎餅，搭配醬油醋沾醬。
+searchTitle: "泡菜嫩豆腐煎餅｜豆腐怎麼去水，麵糊才不會太稀？"
+description: "泡菜稍微擠乾，嫩豆腐輕壓 5 分鐘再捏碎。150 克中筋麵粉配一顆蛋、80 毫升清水，麵糊靜置 10 分鐘才拌入餡料，中小火煎至定形再翻。"
 coverImage: /images/recipes/dh-kimchi-tofu-pancake.webp
 servings: 2
 prepTime: 20
@@ -48,7 +49,7 @@ faqs:
     answer: 兩面金黃後確認中心達71°C，確保含蛋麵糊完全熟透。
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 韓式泡菜
     amount: "100"

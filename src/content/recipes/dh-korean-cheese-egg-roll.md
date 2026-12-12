@@ -1,6 +1,7 @@
 ---
 title: 韓式起司飛魚卵蛋捲
-description: 以雞蛋包入莫札瑞拉、切達、飛魚卵與蟹味棒，煎至中心全熟後切片。
+searchTitle: "韓式起司飛魚卵蛋捲｜三顆蛋怎麼捲出三層夾餡？"
+description: "蛋液和餡料都分三次下鍋。蛋皮邊緣剛凝固就鋪起司、飛魚卵和蟹味棒，從近端捲起，再讓新蛋液流到前一層底下，接成完整蛋捲。"
 coverImage: /images/recipes/dh-korean-cheese-egg-roll.webp
 servings: 2
 prepTime: 15
@@ -51,7 +52,7 @@ faqs:
     answer: 以食物溫度計確認中心達71°C，並確認蛋液完全凝固。
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 雞蛋
     amount: "3"

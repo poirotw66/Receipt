@@ -15,7 +15,6 @@ carbs: 50
 category: "Main dish"
 scenarios:
 - Cooking for one
-- 10-minute meals
 equipment:
 - Skillet
 tags:
@@ -78,7 +77,7 @@ faqs:
   answer: "Take it out at about 80% cooked. Return it only after the sauce boils, then toss briefly until cooked through and coated."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 
 A takeout-style oyster sauce beef bowl you can make at home in minutes.

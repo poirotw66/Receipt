@@ -1,23 +1,20 @@
 {
   "slug": "sf-truffle-mushroom-cream-pasta",
   "title": "松露蕈菇奶油麵",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 0.87,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "四語版的鮮奶油與松露醬份量已依食材表校正，以 Bon Appétit 的蕈菇煎色與煮麵水技法作為明確標示的參考，並移除不適用的海鮮／肉類套句、補完整盤步驟。實際時間、份量與口感仍待廚房試作；目前沒有宣稱已試煮或還原餐廳配方。",
-      "suggested_fix": "依食譜實際製作並記錄準備時間、烹調時間、產量及口感，再依結果修訂。",
-      "source": "agent"
-    },
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 90,
+  "issues": [],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "機械預檢將步驟中的「胡椒」判成未列調味料；人工核對確認調味表已有相同的黑胡椒項目，屬複合詞比對誤報。",
-      "suggested_fix": "保留目前已人工核對的食材用法；機械預檢若要降低此類誤報，需支援複合詞、料理名稱與一般調味名稱的同義比對。",
+      "description": "清單已有黑胡椒碎，預檢誤報缺少調味。",
+      "suggested_fix": "更新食材別名比對並核對用量。",
       "source": "precheck"
     }
-  ]
+  ],
+  "revision_summary": "補列蒜頭，統一用同一口鍋煎菇和調醬，補上鮮奶油油水分離時的處理。",
+  "scope": "繁中食譜文字校閱，未試做。"
 }

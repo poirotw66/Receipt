@@ -1,7 +1,8 @@
 ---
 title: 青蔥蒜香雞肉青花義大利麵
 slug: pesto-chicken-broccoli-pasta
-description: 青花菜與雞胸肉拌青醬義大利麵，清爽帶纖維，是專區裡的青醬肉菜均衡款。
+searchTitle: "青蔥蒜香雞肉青花義大利麵｜青花菜先燙再炒"
+description: "青花菜和雞胸肉各 100 公克。菜切小朵先燙 1 分鐘，雞胸切條煎熟盛出，再用原鍋快炒青花菜，最後拌進蔥綠打的青醬。"
 coverImage: /images/recipes/pesto-chicken-broccoli-pasta.webp
 servings: 1
 prepTime: 9
@@ -83,7 +84,7 @@ relatedIngredients:
 - 青花菜
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 培根
 - 鮮奶油

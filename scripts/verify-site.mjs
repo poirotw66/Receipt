@@ -58,7 +58,7 @@ const requiredFiles = [
   "src/lib/taxonomy.ts",
   "src/components/Breadcrumb.astro",
   "public/ads.txt",
-  "public/scripts/fridge-tool.js",
+  "src/scripts/fridge-tool.js",
   "public/scripts/site-analytics.js",
   "public/scripts/recipe-list-filter.js",
   "public/scripts/site-nav.js",

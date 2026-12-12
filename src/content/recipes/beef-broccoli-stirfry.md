@@ -1,7 +1,8 @@
 ---
 title: 牛肉青花快炒
 slug: beef-broccoli-stirfry
-description: 牛肉青花菜快炒一人份，20 分鐘租屋族家常菜，高蛋白又適合平日晚餐。
+searchTitle: "牛肉青花快炒｜青花菜先燙多久能和牛肉一起熟？"
+description: "青花菜 200 公克先汆燙 1 分鐘，瀝乾再炒。牛肉逆紋切條，炒到表面變色先盛起，最後與青花菜一起回鍋，裹上醬油蠔油炒至熟透。"
 coverImage: /images/recipes/beef-broccoli-stirfry.webp
 servings: 1
 prepTime: 8
@@ -69,7 +70,7 @@ relatedIngredients:
 - 青花菜
 featured: true
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 青蔥
 - 辣椒

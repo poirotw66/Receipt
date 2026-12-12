@@ -1,6 +1,7 @@
 ---
 title: 南洋辛香雞肉飯
-description: "去骨雞腿肉與熟白飯拌炒紅甜椒、洋蔥，再以咖哩粉、孜然和薑黃調味。"
+searchTitle: "南洋辛香雞肉飯｜咖哩粉、孜然和薑黃分兩次下"
+description: "雞腿肉先煎炒至中心達 74°C，盛起後用同一口鍋炒洋蔥和甜椒。讓熟飯先裹上一半混合香料，另一半留到雞肉回鍋才拌入。"
 coverImage: /images/recipes/sf-south-sea-spiced-chicken-rice.webp
 servings: 2
 prepTime: 15
@@ -41,7 +42,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 去骨雞腿肉
     amount: "300"

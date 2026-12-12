@@ -1,7 +1,8 @@
 ---
 title: 電鍋青花菜雞胸便當菜
 slug: electricpot-broccoli-chicken-bento
-description: 用電鍋一次蒸熟雞胸和青花菜，搭配簡單調味就能完成隔天便當主菜。
+searchTitle: "電鍋青花菜雞胸便當菜｜雞胸切多厚？兩份便當怎麼疊放"
+description: "雞胸肉 260 克逆紋切成約 1 公分厚片。紅蘿蔔鋪底、青花菜放中間，雞胸留空隙排在最上層。電鍋跳起後燜 5 分鐘再量肉溫。"
 coverImage: /images/recipes/electricpot-broccoli-chicken-bento.webp
 servings: 2
 prepTime: 10
@@ -71,7 +72,7 @@ relatedIngredients:
 - 紅蘿蔔
 featured: false
 publishedAt: '2026-06-12'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 杏鮑菇
 - 玉米筍

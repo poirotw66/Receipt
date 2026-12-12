@@ -15,7 +15,6 @@ carbs: 50
 category: "메인"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 프라이팬
 tags:
@@ -78,7 +77,7 @@ faqs:
   answer: "소고기는 80% 정도 익었을 때 먼저 덜어 두세요. 소스가 끓은 뒤 다시 넣고 완전히 익으면서 소스가 묻을 때까지 재빨리 볶습니다. "
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 
 굴소스 소고기 덮밥은 외식 맛을 집에서 빠르게 내기 좋은 클래식입니다.

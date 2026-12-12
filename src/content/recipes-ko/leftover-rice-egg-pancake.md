@@ -16,7 +16,6 @@ category: "집밥"
 scenarios:
 - 남은 밥 요리
 - 1인 요리
-- 10분 요리
 equipment:
 - 프라이팬
 tags:
@@ -66,7 +65,7 @@ faqs:
   answer: "가능합니다. 밥이나 면과 속재료를 따로 냉장한 뒤 먹기 직전에 데워 섞으면 식감이 좋습니다."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 재료가 단순하고 포만감 있는 1인 메인으로 좋습니다.

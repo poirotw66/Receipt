@@ -10,7 +10,8 @@ export function getPrimaryNavLinks(locale: Locale): NavLink[] {
   return [
     { href: localePath(locale, "/recipes"), label: t(locale, "nav.recipes") },
     { href: localePath(locale, "/ingredients"), label: t(locale, "nav.ingredients") },
-    { href: localePath(locale, "/scenarios"), label: t(locale, "nav.scenarios") }
+    { href: localePath(locale, "/scenarios"), label: t(locale, "nav.scenarios") },
+    ...(locale === "zh-TW" ? [{ href: "/weekly-menu/", label: "一週菜單" }] : [])
   ];
 }
 

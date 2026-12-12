@@ -1,6 +1,7 @@
 ---
 title: 鹹蛋苦瓜杏鮑菇義大利麵
-description: 鹹蛋黃與煮麵水拌成醬，裹住山苦瓜、杏鮑菇和義大利麵；鹹蛋白也入鍋調味，供兩人享用。
+searchTitle: "鹹蛋苦瓜杏鮑菇義大利麵｜鹹蛋黃怎麼拌成醬？"
+description: "杏鮑菇先炒出顏色，山苦瓜炒到轉綠還有脆度才放鹹蛋。轉小火壓散蛋黃，加 60 毫升煮麵水攪成濃醬，拌麵時再視需要補水。"
 coverImage: /images/recipes/sf-salted-egg-bitter-melon-pasta.webp
 servings: 2
 prepTime: 15
@@ -36,7 +37,7 @@ relatedIngredients:
   - 義大利麵
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 鹹蛋
     amount: "2"

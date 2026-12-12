@@ -15,7 +15,6 @@ carbs: 65
 category: "Rice & noodles"
 scenarios:
 - Cooking for one
-- 10-minute meals
 equipment:
 - Skillet
 ingredients:
@@ -75,7 +74,7 @@ relatedIngredients:
 - 雞蛋
 featured: false
 publishedAt: '2026-06-14'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - Diced ham
 - Shredded cheese

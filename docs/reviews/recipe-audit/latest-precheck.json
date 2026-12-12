@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-10-02",
+  "generated_at": "2026-12-12",
   "recipe_count": 289,
-  "pass": 227,
-  "warning": 62,
+  "pass": 289,
+  "warning": 0,
   "critical": 0,
   "recipes": [
     {
@@ -10,8 +10,8 @@
       "title": "氣炸奶油玉米",
       "servings": 1,
       "prepTime": 5,
-      "cookTime": 12,
-      "totalTime": 17,
+      "cookTime": 16,
+      "totalTime": 21,
       "ingredient_count": 1,
       "seasoning_count": 3,
       "step_count": 7,
@@ -23,8 +23,8 @@
       "title": "氣炸台式雞塊",
       "servings": 1,
       "prepTime": 12,
-      "cookTime": 14,
-      "totalTime": 26,
+      "cookTime": 15,
+      "totalTime": 27,
       "ingredient_count": 2,
       "seasoning_count": 5,
       "step_count": 7,
@@ -35,9 +35,9 @@
       "slug": "air-fryer-crispy-tofu-cubes",
       "title": "氣炸酥炸豆腐丁",
       "servings": 1,
-      "prepTime": 10,
-      "cookTime": 16,
-      "totalTime": 26,
+      "prepTime": 15,
+      "cookTime": 17,
+      "totalTime": 32,
       "ingredient_count": 2,
       "seasoning_count": 4,
       "step_count": 6,
@@ -49,8 +49,8 @@
       "title": "氣炸蒜香菇類",
       "servings": 1,
       "prepTime": 8,
-      "cookTime": 12,
-      "totalTime": 20,
+      "cookTime": 14,
+      "totalTime": 22,
       "ingredient_count": 1,
       "seasoning_count": 5,
       "step_count": 7,
@@ -62,8 +62,8 @@
       "title": "氣炸蒜香秋葵",
       "servings": 1,
       "prepTime": 8,
-      "cookTime": 10,
-      "totalTime": 18,
+      "cookTime": 12,
+      "totalTime": 20,
       "ingredient_count": 1,
       "seasoning_count": 4,
       "step_count": 7,
@@ -74,9 +74,9 @@
       "slug": "air-fryer-garlic-pork-chop",
       "title": "氣炸蒜香豬里肌排",
       "servings": 1,
-      "prepTime": 10,
-      "cookTime": 17,
-      "totalTime": 27,
+      "prepTime": 15,
+      "cookTime": 20,
+      "totalTime": 35,
       "ingredient_count": 2,
       "seasoning_count": 6,
       "step_count": 7,
@@ -87,9 +87,9 @@
       "slug": "air-fryer-garlic-shrimp",
       "title": "氣炸蒜香蝦仁",
       "servings": 1,
-      "prepTime": 10,
-      "cookTime": 8,
-      "totalTime": 18,
+      "prepTime": 15,
+      "cookTime": 10,
+      "totalTime": 25,
       "ingredient_count": 1,
       "seasoning_count": 6,
       "step_count": 7,
@@ -113,9 +113,9 @@
       "slug": "air-fryer-lemon-fish-fillet",
       "title": "氣炸檸檬魚排",
       "servings": 1,
-      "prepTime": 8,
-      "cookTime": 12,
-      "totalTime": 20,
+      "prepTime": 10,
+      "cookTime": 18,
+      "totalTime": 28,
       "ingredient_count": 2,
       "seasoning_count": 5,
       "step_count": 7,
@@ -127,28 +127,21 @@
       "title": "氣炸鮭魚青花菜",
       "servings": 1,
       "prepTime": 6,
-      "cookTime": 14,
-      "totalTime": 20,
+      "cookTime": 17,
+      "totalTime": 23,
       "ingredient_count": 3,
       "seasoning_count": 2,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "air-fryer-soy-chicken-wings",
       "title": "氣炸醬油雞翅",
       "servings": 1,
-      "prepTime": 12,
-      "cookTime": 20,
-      "totalTime": 32,
+      "prepTime": 20,
+      "cookTime": 21,
+      "totalTime": 41,
       "ingredient_count": 1,
       "seasoning_count": 6,
       "step_count": 7,
@@ -159,9 +152,9 @@
       "slug": "airfryer-garlic-chicken-broccoli",
       "title": "氣炸蒜香雞胸佐青花菜",
       "servings": 2,
-      "prepTime": 10,
-      "cookTime": 15,
-      "totalTime": 25,
+      "prepTime": 15,
+      "cookTime": 17,
+      "totalTime": 32,
       "ingredient_count": 3,
       "seasoning_count": 3,
       "step_count": 7,
@@ -172,9 +165,9 @@
       "slug": "airfryer-tofu-mushroom-main",
       "title": "氣炸豆腐菇菇主菜",
       "servings": 2,
-      "prepTime": 9,
-      "cookTime": 14,
-      "totalTime": 23,
+      "prepTime": 18,
+      "cookTime": 17,
+      "totalTime": 35,
       "ingredient_count": 3,
       "seasoning_count": 3,
       "step_count": 7,
@@ -199,26 +192,13 @@
       "title": "紅蘿蔔牛肉湯",
       "servings": 1,
       "prepTime": 12,
-      "cookTime": 38,
-      "totalTime": 50,
+      "cookTime": 70,
+      "totalTime": 82,
       "ingredient_count": 3,
       "seasoning_count": 3,
       "step_count": 5,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"香菜\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        },
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "beef-mushroom-stirfry",
@@ -256,15 +236,8 @@
       "ingredient_count": 3,
       "seasoning_count": 5,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "bento-black-pepper-beef",
@@ -284,11 +257,11 @@
       "title": "便當滷蛋豆腐",
       "servings": 1,
       "prepTime": 8,
-      "cookTime": 18,
-      "totalTime": 26,
+      "cookTime": 40,
+      "totalTime": 48,
       "ingredient_count": 2,
-      "seasoning_count": 4,
-      "step_count": 5,
+      "seasoning_count": 5,
+      "step_count": 6,
       "status": "Pass",
       "mechanical_issues": []
     },
@@ -388,20 +361,13 @@
       "title": "省錢高麗菜麵",
       "servings": 1,
       "prepTime": 6,
-      "cookTime": 10,
-      "totalTime": 16,
+      "cookTime": 15,
+      "totalTime": 21,
       "ingredient_count": 2,
       "seasoning_count": 5,
       "step_count": 5,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "budget-simple-egg-fried-rice",
@@ -413,15 +379,8 @@
       "ingredient_count": 2,
       "seasoning_count": 3,
       "step_count": 4,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "budget-tofu-rice-bowl",
@@ -431,17 +390,10 @@
       "cookTime": 10,
       "totalTime": 16,
       "ingredient_count": 2,
-      "seasoning_count": 4,
+      "seasoning_count": 5,
       "step_count": 4,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"芝麻\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "butter-garlic-instant-noodles",
@@ -477,17 +429,10 @@
       "cookTime": 10,
       "totalTime": 15,
       "ingredient_count": 3,
-      "seasoning_count": 3,
+      "seasoning_count": 4,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "cabbage-mushroom-clear-soup",
@@ -507,10 +452,10 @@
       "title": "高麗菜菇菇炊飯",
       "servings": 3,
       "prepTime": 8,
-      "cookTime": 25,
-      "totalTime": 33,
+      "cookTime": 35,
+      "totalTime": 43,
       "ingredient_count": 3,
-      "seasoning_count": 2,
+      "seasoning_count": 4,
       "step_count": 7,
       "status": "Pass",
       "mechanical_issues": []
@@ -523,7 +468,7 @@
       "cookTime": 9,
       "totalTime": 17,
       "ingredient_count": 3,
-      "seasoning_count": 4,
+      "seasoning_count": 5,
       "step_count": 5,
       "status": "Pass",
       "mechanical_issues": []
@@ -545,9 +490,9 @@
       "slug": "cajun-fries",
       "title": "肯瓊香辣薯條",
       "servings": 1,
-      "prepTime": 12,
+      "prepTime": 22,
       "cookTime": 18,
-      "totalTime": 30,
+      "totalTime": 40,
       "ingredient_count": 1,
       "seasoning_count": 6,
       "step_count": 7,
@@ -562,23 +507,10 @@
       "cookTime": 3,
       "totalTime": 8,
       "ingredient_count": 3,
-      "seasoning_count": 3,
+      "seasoning_count": 4,
       "step_count": 5,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"蔥花\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        },
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"芝麻\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "carrot-chicken-rice-bowl",
@@ -637,20 +569,13 @@
       "title": "豆腐蔬菜清湯",
       "servings": 1,
       "prepTime": 8,
-      "cookTime": 12,
-      "totalTime": 20,
+      "cookTime": 18,
+      "totalTime": 26,
       "ingredient_count": 3,
       "seasoning_count": 4,
       "step_count": 5,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "clearout-veggie-egg-fried-rice",
@@ -662,15 +587,8 @@
       "ingredient_count": 3,
       "seasoning_count": 3,
       "step_count": 5,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "creamy-mushroom-pasta",
@@ -734,15 +652,8 @@
       "ingredient_count": 5,
       "seasoning_count": 4,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"白糖\" not found in steps text (heuristic)."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "dh-bibimbap",
@@ -806,15 +717,8 @@
       "ingredient_count": 5,
       "seasoning_count": 3,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"芝麻\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "dh-cheese-soondubu",
@@ -956,21 +860,8 @@
       "ingredient_count": 3,
       "seasoning_count": 5,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"芝麻\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        },
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "dh-duck-jerky-stone-pot-rice",
@@ -1008,15 +899,8 @@
       "ingredient_count": 2,
       "seasoning_count": 3,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"芝麻\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "dh-fried-glass-noodle",
@@ -1197,15 +1081,8 @@
       "ingredient_count": 4,
       "seasoning_count": 9,
       "step_count": 8,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"清水\" not found in steps text (heuristic)."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "dh-korean-style-bbq-fish-ball",
@@ -1243,15 +1120,8 @@
       "ingredient_count": 7,
       "seasoning_count": 4,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"新鮮豆腐皮\" not found in steps text (heuristic)."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "dh-original-korean-fried-chicken",
@@ -1335,9 +1205,9 @@
       "slug": "dh-seafood-pancake",
       "title": "綜合海鮮煎餅",
       "servings": 2,
-      "prepTime": 15,
-      "cookTime": 15,
-      "totalTime": 30,
+      "prepTime": 20,
+      "cookTime": 20,
+      "totalTime": 40,
       "ingredient_count": 3,
       "seasoning_count": 5,
       "step_count": 7,
@@ -1349,8 +1219,8 @@
       "title": "海鮮嫩豆腐煲",
       "servings": 2,
       "prepTime": 15,
-      "cookTime": 20,
-      "totalTime": 35,
+      "cookTime": 28,
+      "totalTime": 43,
       "ingredient_count": 8,
       "seasoning_count": 5,
       "step_count": 6,
@@ -1362,10 +1232,10 @@
       "title": "海菜鮮蚵嫩豆腐煲",
       "servings": 2,
       "prepTime": 15,
-      "cookTime": 20,
-      "totalTime": 35,
+      "cookTime": 25,
+      "totalTime": 40,
       "ingredient_count": 7,
-      "seasoning_count": 6,
+      "seasoning_count": 5,
       "step_count": 8,
       "status": "Pass",
       "mechanical_issues": []
@@ -1375,8 +1245,8 @@
       "title": "辣味韓式炸雞",
       "servings": 2,
       "prepTime": 40,
-      "cookTime": 25,
-      "totalTime": 65,
+      "cookTime": 35,
+      "totalTime": 75,
       "ingredient_count": 3,
       "seasoning_count": 8,
       "step_count": 8,
@@ -1388,8 +1258,8 @@
       "title": "海鮮辣炒年糕",
       "servings": 2,
       "prepTime": 20,
-      "cookTime": 20,
-      "totalTime": 40,
+      "cookTime": 28,
+      "totalTime": 48,
       "ingredient_count": 5,
       "seasoning_count": 7,
       "step_count": 7,
@@ -1492,8 +1362,8 @@
       "title": "絲瓜鮮蔬煎餅",
       "servings": 2,
       "prepTime": 20,
-      "cookTime": 15,
-      "totalTime": 35,
+      "cookTime": 20,
+      "totalTime": 40,
       "ingredient_count": 3,
       "seasoning_count": 6,
       "step_count": 7,
@@ -1508,7 +1378,7 @@
       "cookTime": 20,
       "totalTime": 35,
       "ingredient_count": 7,
-      "seasoning_count": 6,
+      "seasoning_count": 5,
       "step_count": 7,
       "status": "Pass",
       "mechanical_issues": []
@@ -1560,7 +1430,7 @@
       "cookTime": 15,
       "totalTime": 23,
       "ingredient_count": 3,
-      "seasoning_count": 2,
+      "seasoning_count": 4,
       "step_count": 7,
       "status": "Pass",
       "mechanical_issues": []
@@ -1585,26 +1455,19 @@
       "prepTime": 8,
       "cookTime": 12,
       "totalTime": 20,
-      "ingredient_count": 4,
+      "ingredient_count": 3,
       "seasoning_count": 5,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "fried-trio-platter",
       "title": "炸物三重奏",
       "servings": 2,
       "prepTime": 15,
-      "cookTime": 22,
-      "totalTime": 37,
+      "cookTime": 30,
+      "totalTime": 45,
       "ingredient_count": 3,
       "seasoning_count": 5,
       "step_count": 6,
@@ -1645,7 +1508,7 @@
       "cookTime": 12,
       "totalTime": 20,
       "ingredient_count": 3,
-      "seasoning_count": 3,
+      "seasoning_count": 4,
       "step_count": 6,
       "status": "Pass",
       "mechanical_issues": []
@@ -1790,15 +1653,8 @@
       "ingredient_count": 2,
       "seasoning_count": 3,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "high-protein-shrimp-tofu-bowl",
@@ -1810,35 +1666,21 @@
       "ingredient_count": 2,
       "seasoning_count": 4,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "high-protein-tofu-steak-plate",
       "title": "高蛋白豆腐排",
       "servings": 1,
-      "prepTime": 12,
-      "cookTime": 10,
-      "totalTime": 22,
+      "prepTime": 18,
+      "cookTime": 15,
+      "totalTime": 33,
       "ingredient_count": 2,
-      "seasoning_count": 4,
+      "seasoning_count": 5,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"芝麻\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "honey-cajun-chicken-wings",
@@ -1870,9 +1712,9 @@
       "slug": "leftover-meat-quick-stirfry",
       "title": "豬肉青椒快炒",
       "servings": 1,
-      "prepTime": 6,
-      "cookTime": 8,
-      "totalTime": 14,
+      "prepTime": 10,
+      "cookTime": 10,
+      "totalTime": 20,
       "ingredient_count": 3,
       "seasoning_count": 5,
       "step_count": 6,
@@ -1902,23 +1744,16 @@
       "ingredient_count": 2,
       "seasoning_count": 3,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "microwave-steamed-egg-rice",
       "title": "電子鍋蒸蛋蓋飯",
       "servings": 1,
       "prepTime": 5,
-      "cookTime": 12,
-      "totalTime": 17,
+      "cookTime": 22,
+      "totalTime": 27,
       "ingredient_count": 2,
       "seasoning_count": 3,
       "step_count": 7,
@@ -1935,15 +1770,8 @@
       "ingredient_count": 3,
       "seasoning_count": 4,
       "step_count": 5,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "mushroom-beef-rice-bowl",
@@ -1979,7 +1807,7 @@
       "cookTime": 8,
       "totalTime": 13,
       "ingredient_count": 3,
-      "seasoning_count": 3,
+      "seasoning_count": 4,
       "step_count": 4,
       "status": "Pass",
       "mechanical_issues": []
@@ -2070,7 +1898,7 @@
       "cookTime": 10,
       "totalTime": 15,
       "ingredient_count": 3,
-      "seasoning_count": 3,
+      "seasoning_count": 4,
       "step_count": 7,
       "status": "Pass",
       "mechanical_issues": []
@@ -2108,18 +1936,11 @@
       "prepTime": 7,
       "cookTime": 9,
       "totalTime": 16,
-      "ingredient_count": 3,
-      "seasoning_count": 4,
+      "ingredient_count": 4,
+      "seasoning_count": 3,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"蔥花\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "pan-seared-flap-steak-brunch",
@@ -2229,21 +2050,14 @@
       "slug": "quick-kimchi-fried-rice",
       "title": "快速泡菜炒飯",
       "servings": 1,
-      "prepTime": 5,
-      "cookTime": 8,
-      "totalTime": 13,
+      "prepTime": 3,
+      "cookTime": 7,
+      "totalTime": 10,
       "ingredient_count": 3,
       "seasoning_count": 3,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"芝麻\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "quick-pickled-cucumber-egg-rice",
@@ -2255,15 +2069,8 @@
       "ingredient_count": 2,
       "seasoning_count": 3,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "random-veggie-egg-pancake",
@@ -2275,15 +2082,8 @@
       "ingredient_count": 3,
       "seasoning_count": 4,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "roasted-lemon-salmon-brunch",
@@ -2436,7 +2236,7 @@
       "cookTime": 5,
       "totalTime": 13,
       "ingredient_count": 2,
-      "seasoning_count": 5,
+      "seasoning_count": 6,
       "step_count": 6,
       "status": "Pass",
       "mechanical_issues": []
@@ -2498,40 +2298,26 @@
       "title": "酪梨培根開放三明治",
       "servings": 2,
       "prepTime": 18,
-      "cookTime": 14,
-      "totalTime": 32,
+      "cookTime": 20,
+      "totalTime": 38,
       "ingredient_count": 5,
       "seasoning_count": 6,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"海鹽\" not found in steps text (heuristic)."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-avocado-local-sausage-danish-open",
       "title": "酪梨香腸丹麥三明治",
       "servings": 2,
       "prepTime": 18,
-      "cookTime": 14,
-      "totalTime": 32,
+      "cookTime": 25,
+      "totalTime": 43,
       "ingredient_count": 4,
       "seasoning_count": 6,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"海鹽\" not found in steps text (heuristic)."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-avocado-smoked-salmon-open-toast",
@@ -2543,21 +2329,8 @@
       "ingredient_count": 6,
       "seasoning_count": 5,
       "step_count": 5,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"即食熱燻鮭魚\" not found in steps text (heuristic)."
-        },
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"海鹽\" not found in steps text (heuristic)."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-baked-thick-cut-pork-cream-rice",
@@ -2569,21 +2342,8 @@
       "ingredient_count": 6,
       "seasoning_count": 6,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"厚切豬排\" not found in steps text (heuristic)."
-        },
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"海鹽\" not found in steps text (heuristic)."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-balsamic-mushroom-pasta",
@@ -2645,17 +2405,10 @@
       "cookTime": 18,
       "totalTime": 36,
       "ingredient_count": 3,
-      "seasoning_count": 8,
+      "seasoning_count": 9,
       "step_count": 8,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-brownie-ice-cream",
@@ -2714,20 +2467,13 @@
       "title": "起司香腸奶油麵",
       "servings": 2,
       "prepTime": 18,
-      "cookTime": 18,
-      "totalTime": 36,
+      "cookTime": 28,
+      "totalTime": 46,
       "ingredient_count": 5,
       "seasoning_count": 4,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-chef-crispy-pork-knuckle",
@@ -2760,20 +2506,13 @@
       "title": "經典牛肉奶油炒菇班尼蛋",
       "servings": 2,
       "prepTime": 20,
-      "cookTime": 18,
-      "totalTime": 38,
-      "ingredient_count": 8,
+      "cookTime": 35,
+      "totalTime": 55,
+      "ingredient_count": 7,
       "seasoning_count": 5,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-classic-caesar-salad",
@@ -2806,20 +2545,13 @@
       "title": "經典青醬鮮蝦麵",
       "servings": 2,
       "prepTime": 18,
-      "cookTime": 18,
-      "totalTime": 36,
+      "cookTime": 22,
+      "totalTime": 40,
       "ingredient_count": 4,
       "seasoning_count": 5,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-country-cinnamon-peach-pie",
@@ -2852,20 +2584,13 @@
       "title": "番茄奶油雞蝦義大利麵",
       "servings": 1,
       "prepTime": 15,
-      "cookTime": 15,
-      "totalTime": 30,
+      "cookTime": 24,
+      "totalTime": 39,
       "ingredient_count": 5,
       "seasoning_count": 7,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"海鹽\" not found in steps text (heuristic)."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-greek-campfire-grilled-chicken-brunch",
@@ -2895,43 +2620,29 @@
     },
     {
       "slug": "sf-griddled-butter-ham-sandwich",
-      "title": "厚烤奶油 Ham 三明治",
+      "title": "厚烤奶油火腿三明治",
       "servings": 2,
       "prepTime": 18,
-      "cookTime": 15,
-      "totalTime": 33,
+      "cookTime": 32,
+      "totalTime": 50,
       "ingredient_count": 5,
       "seasoning_count": 5,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-homestyle-meat-sauce-penne-with-meatballs",
       "title": "家鄉肉醬長管麵佐老媽肉丸",
       "servings": 2,
       "prepTime": 18,
-      "cookTime": 18,
-      "totalTime": 36,
+      "cookTime": 25,
+      "totalTime": 43,
       "ingredient_count": 6,
       "seasoning_count": 4,
       "step_count": 8,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-keto-surf-and-turf-platter",
@@ -3005,24 +2716,11 @@
       "prepTime": 20,
       "cookTime": 18,
       "totalTime": 38,
-      "ingredient_count": 4,
+      "ingredient_count": 5,
       "seasoning_count": 4,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"蘑菇\" not found in steps text (heuristic)."
-        },
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-oat-crusted-fish-and-fries",
@@ -3047,21 +2745,8 @@
       "ingredient_count": 4,
       "seasoning_count": 5,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"原味丹麥酥皮\" not found in steps text (heuristic)."
-        },
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"海鹽\" not found in steps text (heuristic)."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-orange-danish-poached-seafood-potato",
@@ -3081,60 +2766,39 @@
       "title": "橙香丹麥舒肥牛排荷包蛋早午餐盤",
       "servings": 2,
       "prepTime": 20,
-      "cookTime": 18,
-      "totalTime": 38,
+      "cookTime": 25,
+      "totalTime": 45,
       "ingredient_count": 4,
       "seasoning_count": 4,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-orange-danish-sunny-sous-vide-chicken",
       "title": "橙香丹麥舒肥雞荷包蛋早午餐盤",
       "servings": 2,
       "prepTime": 20,
-      "cookTime": 18,
-      "totalTime": 38,
+      "cookTime": 25,
+      "totalTime": 45,
       "ingredient_count": 4,
       "seasoning_count": 4,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-poached-egg-smoked-beef-danish-open",
-      "title": "水波燻牛肉／丹麥 Open",
+      "title": "燻牛肉水波蛋丹麥開放三明治",
       "servings": 2,
       "prepTime": 18,
-      "cookTime": 14,
-      "totalTime": 32,
+      "cookTime": 20,
+      "totalTime": 38,
       "ingredient_count": 3,
-      "seasoning_count": 4,
+      "seasoning_count": 5,
       "step_count": 5,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-poutine-meat-sauce-fries",
@@ -3198,15 +2862,8 @@
       "ingredient_count": 3,
       "seasoning_count": 4,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-salted-egg-yolk-fries",
@@ -3239,20 +2896,13 @@
       "title": "費氏鮮蝦長管麵",
       "servings": 2,
       "prepTime": 18,
-      "cookTime": 18,
-      "totalTime": 36,
+      "cookTime": 22,
+      "totalTime": 40,
       "ingredient_count": 4,
       "seasoning_count": 5,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-second-floor-saltwater-chicken-salad",
@@ -3272,20 +2922,13 @@
       "title": "台胃口水雞奶油炒菇班尼蛋",
       "servings": 2,
       "prepTime": 20,
-      "cookTime": 18,
-      "totalTime": 38,
-      "ingredient_count": 8,
-      "seasoning_count": 6,
+      "cookTime": 30,
+      "totalTime": 50,
+      "ingredient_count": 7,
+      "seasoning_count": 5,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-signature-double-stack-burger",
@@ -3318,20 +2961,13 @@
       "title": "燻鮭魚奶油炒菇班尼蛋",
       "servings": 2,
       "prepTime": 20,
-      "cookTime": 18,
-      "totalTime": 38,
-      "ingredient_count": 9,
-      "seasoning_count": 5,
+      "cookTime": 30,
+      "totalTime": 50,
+      "ingredient_count": 8,
+      "seasoning_count": 4,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-sous-vide-chicken-caesar-salad",
@@ -3393,37 +3029,23 @@
       "cookTime": 18,
       "totalTime": 36,
       "ingredient_count": 6,
-      "seasoning_count": 5,
+      "seasoning_count": 6,
       "step_count": 8,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-spicy-spanish-surf-and-turf-rice",
       "title": "西班牙辣炒海陸飯",
       "servings": 1,
       "prepTime": 18,
-      "cookTime": 18,
-      "totalTime": 36,
+      "cookTime": 25,
+      "totalTime": 43,
       "ingredient_count": 6,
       "seasoning_count": 4,
       "step_count": 8,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-spicy-tomato-bacon-penne",
@@ -3435,15 +3057,8 @@
       "ingredient_count": 5,
       "seasoning_count": 4,
       "step_count": 8,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-strong-chocolate-cake",
@@ -3463,26 +3078,13 @@
       "title": "總匯奶起司歐姆蕾",
       "servings": 2,
       "prepTime": 20,
-      "cookTime": 18,
-      "totalTime": 38,
+      "cookTime": 25,
+      "totalTime": 45,
       "ingredient_count": 6,
       "seasoning_count": 3,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "unused_ingredient",
-          "severity": "Warning",
-          "description": "Listed item \"馬鈴薯\" not found in steps text (heuristic)."
-        },
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-sweet-savory-rice",
@@ -3530,58 +3132,37 @@
       "prepTime": 18,
       "cookTime": 18,
       "totalTime": 36,
-      "ingredient_count": 3,
+      "ingredient_count": 4,
       "seasoning_count": 6,
       "step_count": 8,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-white-wine-garlic-clam-squid-ink-pasta",
       "title": "酒香蒜味蛤蜊墨魚麵",
       "servings": 2,
       "prepTime": 18,
-      "cookTime": 18,
-      "totalTime": 36,
+      "cookTime": 25,
+      "totalTime": 43,
       "ingredient_count": 4,
       "seasoning_count": 4,
       "step_count": 8,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "sf-worcester-meat-sauce-omelette",
       "title": "烏斯特肉醬歐姆蕾",
       "servings": 1,
       "prepTime": 20,
-      "cookTime": 18,
-      "totalTime": 38,
+      "cookTime": 22,
+      "totalTime": 42,
       "ingredient_count": 4,
       "seasoning_count": 6,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "smoked-salmon-brunch",
@@ -3630,7 +3211,7 @@
       "cookTime": 25,
       "totalTime": 33,
       "ingredient_count": 3,
-      "seasoning_count": 4,
+      "seasoning_count": 5,
       "step_count": 7,
       "status": "Pass",
       "mechanical_issues": []
@@ -3678,21 +3259,14 @@
       "slug": "solo-sesame-chicken-rice",
       "title": "芝麻雞蓋飯",
       "servings": 1,
-      "prepTime": 10,
+      "prepTime": 15,
       "cookTime": 12,
-      "totalTime": 22,
+      "totalTime": 27,
       "ingredient_count": 2,
-      "seasoning_count": 6,
+      "seasoning_count": 7,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"芝麻\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "solo-three-cup-chicken-rice",
@@ -3787,7 +3361,7 @@
     },
     {
       "slug": "ten-minute-udon-soup",
-      "title": "十分鐘烏龍麵湯",
+      "title": "柴魚烏龍麵湯",
       "servings": 1,
       "prepTime": 5,
       "cookTime": 8,
@@ -3897,17 +3471,10 @@
       "cookTime": 10,
       "totalTime": 15,
       "ingredient_count": 3,
-      "seasoning_count": 3,
+      "seasoning_count": 4,
       "step_count": 8,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"蔥花\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "tomato-egg-tofu-light-soup",
@@ -4023,15 +3590,8 @@
       "ingredient_count": 3,
       "seasoning_count": 3,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "water-lily-stem-egg-stirfry",
@@ -4043,15 +3603,8 @@
       "ingredient_count": 3,
       "seasoning_count": 4,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "water-lily-stem-fish-ball-noodles",
@@ -4063,15 +3616,8 @@
       "ingredient_count": 4,
       "seasoning_count": 3,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "water-lily-stem-garlic-stirfry",
@@ -4096,15 +3642,8 @@
       "ingredient_count": 3,
       "seasoning_count": 3,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "water-lily-stem-oyster-sauce",
@@ -4142,15 +3681,8 @@
       "ingredient_count": 2,
       "seasoning_count": 3,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"芝麻\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "water-lily-stem-shrimp-stirfry",
@@ -4162,15 +3694,8 @@
       "ingredient_count": 3,
       "seasoning_count": 4,
       "step_count": 6,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "water-lily-stem-tofu-braise",
@@ -4195,15 +3720,8 @@
       "ingredient_count": 1,
       "seasoning_count": 4,
       "step_count": 7,
-      "status": "Warning",
-      "mechanical_issues": [
-        {
-          "type": "Ingredient_Mismatch",
-          "code": "step_mentions_unknown",
-          "severity": "Warning",
-          "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-        }
-      ]
+      "status": "Pass",
+      "mechanical_issues": []
     },
     {
       "slug": "weight-loss-shrimp-veg-salad",

@@ -1,6 +1,7 @@
 ---
 title: 韓式辣蜜醬脆薯條
-description: 新鮮馬鈴薯炸至金黃酥脆，搭配蜂蜜與韓式辣椒醬調成的沾醬。
+searchTitle: "韓式辣蜜醬脆薯條｜韓式辣椒醬和蜂蜜怎麼調？"
+description: "1.5 大匙韓式辣椒醬拌一大匙蜂蜜和少許鹽，另裝成沾醬。薯條先以 160°C 炸軟，瀝油休息 5 分鐘，再用 190°C 複炸約 2 分鐘。"
 coverImage: /images/recipes/dh-french-fries-with-korean-flavored-sauce.webp
 servings: 2
 prepTime: 18
@@ -48,7 +49,7 @@ faqs:
     answer: 可以，但口感會較不酥；若省略複炸，需確認薯條已熟透並呈金黃色。
 featured: false
 publishedAt: 2026-06-03
-updatedAt: 2026-09-29
+updatedAt: "2026-12-12"
 ingredients:
   - name: 馬鈴薯
     amount: "200"

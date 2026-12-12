@@ -5,8 +5,8 @@ description: 전기밥솥으로 완성하는 알뜰 밀프렙·1인 메인 밥.
 coverImage: /images/recipes/cabbage-mushroom-rice.webp
 servings: 3
 prepTime: 8
-cookTime: 25
-totalTime: 33
+cookTime: 35
+totalTime: 43
 difficulty: 쉬움
 calories: 430
 protein: 12
@@ -17,7 +17,6 @@ scenarios:
 - 도시락 반찬
 - 알뜰 요리
 - 전기밥솥 요리
-- 10분 요리
 equipment:
 - 전기밥솥
 ingredients:
@@ -70,7 +69,7 @@ relatedIngredients:
 - 버섯
 featured: false
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 고기 채
 - 새우

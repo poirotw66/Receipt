@@ -1,8 +1,18 @@
 {
   "slug": "budget-cabbage-noodle-soup",
   "title": "省錢高麗菜麵",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "提示建議先留一半醬油，步驟卻一次加完兩大匙。",
+      "suggested_fix": "分次加入，在麵煮好後試味再決定是否補足。",
+      "source": "agent"
+    }
+  ],
+  "revision_note": "先煮厚梗，麵快熟才放薄葉。加計升溫時間，估計總需 21 分鐘。"
 }

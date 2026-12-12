@@ -15,7 +15,6 @@ carbs: 11
 category: "집밥"
 scenarios:
 - 도시락 반찬
-- 10분 요리
 equipment:
 - 프라이팬
 tags:
@@ -45,7 +44,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 미나리
   amount: "200"

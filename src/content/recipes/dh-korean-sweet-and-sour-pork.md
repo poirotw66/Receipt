@@ -1,6 +1,7 @@
 ---
 title: 韓式糖醋肉
-description: 酥炸豬肉搭配胡蘿蔔、洋蔥與酸甜醬汁，炸肉最後拌醬可保留酥脆口感。
+searchTitle: "韓式糖醋肉｜豬後腿肉切多大，糖醋醬何時拌？"
+description: "200 克豬後腿肉切約 2 公分塊，分次撒麵粉薄裹，炸熟後複炸。另鍋炒洋蔥和紅蘿蔔，把 120 毫升糖醋醬煮到微稠才拌入炸肉。"
 coverImage: /images/recipes/dh-korean-sweet-and-sour-pork.webp
 servings: 2
 prepTime: 20
@@ -49,7 +50,7 @@ faqs:
   answer: 用食物溫度計量最厚處至少 63°C，離火後靜置至少 3 分鐘。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-12"
 ingredients:
 - name: 豬後腿肉
   amount: '200'

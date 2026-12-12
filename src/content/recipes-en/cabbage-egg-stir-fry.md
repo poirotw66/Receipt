@@ -17,7 +17,6 @@ scenarios:
 - Bento-friendly dishes
 - Budget-friendly meals
 - Use up the fridge
-- 10-minute meals
 equipment:
 - Skillet
 ingredients:
@@ -72,7 +71,7 @@ relatedIngredients:
 - 蒜頭
 featured: true
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - Diced ham
 - Shredded cheese

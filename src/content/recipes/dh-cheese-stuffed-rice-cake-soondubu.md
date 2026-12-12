@@ -1,6 +1,7 @@
 ---
 title: 起司年糕嫩豆腐煲
-description: 以起司年糕、嫩豆腐和雙色起司煮成的 2 人份韓式鍋物。
+searchTitle: "起司年糕嫩豆腐煲｜冷藏年糕泡多久，起司餡怎麼融進湯？"
+description: "80 克起司年糕若已冷藏變硬，先泡溫水 10 分鐘。放入辣湯煮到軟彈，輕壓讓內餡流出一點，最後才舀入嫩豆腐，保留大塊口感。"
 coverImage: /images/recipes/dh-cheese-stuffed-rice-cake-soondubu.webp
 servings: 2
 prepTime: 20
@@ -50,7 +51,7 @@ faqs:
     answer: "保持中小火慢煮，煮至年糕浮起且筷子能輕易穿透即可，避免大火長時間滾煮導致年糕皮破裂。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 嫩豆腐
     amount: "1"

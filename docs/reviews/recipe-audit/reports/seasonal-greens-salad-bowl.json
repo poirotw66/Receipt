@@ -1,8 +1,19 @@
 {
   "slug": "seasonal-greens-salad-bowl",
   "title": "季節鮮蔬沙拉碗",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Ingredient_Mismatch",
+      "severity": "Warning",
+      "description": "第一步使用生菜但清單沒有份量，提前準備問答還要求加熱拌合。油醋比例正文為二比一，問答為三比一。",
+      "suggested_fix": "補列葉菜份量或改為選配，改答醬汁分裝，標明兩種油醋比例的差別。",
+      "source": "agent"
+    }
+  ],
+  "revision_note": "避免生菜變成必需品，分次淋油醋醬，補上碗底積水時的處理。",
+  "zh_tw_review": "補上小碗和刨絲器，說明番茄最後拌入的原因。"
 }

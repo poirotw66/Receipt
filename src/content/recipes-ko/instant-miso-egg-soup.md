@@ -15,7 +15,6 @@ carbs: 8
 category: "국·탕"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 작은 냄비
 tags:
@@ -64,7 +63,7 @@ faqs:
   answer: "가능합니다. 빠르게 식혀 밀폐 냉장하고 다음 날 충분히 데우세요. 잎채소는 먹기 직전에 넣습니다."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 된장 달걀탕은 혼자 살 때 빠르게 뜨거운 국 한 그릇이 필요할 때 고르는 클래식입니다.

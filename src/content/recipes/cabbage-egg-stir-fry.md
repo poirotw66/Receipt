@@ -1,7 +1,8 @@
 ---
 title: 高麗菜炒蛋
 slug: cabbage-egg-stir-fry
-description: 高麗菜炒蛋一人份，10 分鐘快手菜，高麗菜與雞蛋適合租屋族平日晚餐。
+searchTitle: "高麗菜炒蛋｜四分之一顆菜配兩顆蛋的下鍋順序"
+description: "高麗菜切粗絲，大火炒約 2 分鐘，葉片剛變軟就推到鍋邊。蛋液倒在中央，等底部半凝固再輕推成塊，拌回菜絲炒熟。"
 coverImage: /images/recipes/cabbage-egg-stir-fry.webp
 servings: 2
 prepTime: 5
@@ -14,7 +15,6 @@ fat: 14
 carbs: 18
 category: "家常菜"
 scenarios:
-- 10 分鐘料理
 - 省錢料理
 - 便當菜
 - 冰箱清庫存
@@ -34,6 +34,9 @@ ingredients:
   unit: 瓣
   isCore: false
 seasonings:
+- name: 水
+  amount: "1"
+  unit: 小匙
 - name: 食用油
   amount: '1'
   unit: 大匙
@@ -52,27 +55,32 @@ steps:
 - 平底鍋開中火，下食用油 1 大匙，油熱後下蒜末爆香約 20 秒。
 - 加入高麗菜絲，轉大火快炒 2 分鐘，至葉片略軟仍帶脆、尚未大量出水。
 - 將高麗菜推至鍋邊，中間倒入蛋液，待底部半凝固後用鍋鏟輕推成嫩蛋塊（約 1 分鐘）。
-- 與高麗菜拌勻，撒白胡椒少許；試味，鹹度不足再補少許鹽。
-- 起鍋分裝 2 份，趁熱享用或放涼裝便當。
+- 把高麗菜拌進蛋塊，撒白胡椒少許。翻拌到蛋液完全凝固、中心達 71°C，才試味道。
+- 分裝成兩份。若要留作便當，分裝淺盒後儘快冷藏。
 tips:
 - 高麗菜不要炒到出太多水，口感會比較清脆。
-- 蔬菜下鍋前盡量瀝乾，避免鍋內水分過多而變成燜煮，口感會更清脆。
-storage: 冷藏可保存 2 天，回熱時用平底鍋乾炒比微波更香。
+- 切粗絲時把厚菜梗挑出來，逆著纖維切薄。先讓菜梗接觸鍋底，邊緣微透再放葉絲，兩者比較能同時熟。
+storage: "冷藏建議 2 天內吃完。回熱時用平底鍋翻炒，確認中心達 74°C。"
 substitutions:
 - 青江菜
 - 小白菜
 faqs:
 - question: 可以不加蒜頭嗎？
   answer: 可以，改用青蔥也能增加香氣。
-- question: "蔬菜出水時怎麼辦？"
-  answer: "先把食材表面水分瀝乾，並分批下鍋保留鍋面溫度，就能減少出水與軟爛。"
+- question: "高麗菜炒蛋要帶便當，怎麼避免白飯泡到菜汁？"
+  answer: "盛菜時把鍋子稍微傾斜，讓菜汁流向低處。用鍋鏟從較高的一側撈起蛋塊和菜絲，放進獨立隔格。"
 relatedIngredients:
 - 高麗菜
 - 雞蛋
 - 蒜頭
 featured: true
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+references:
+- label: 安全熟度
+  name: FoodSafety.gov
+  url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  note: 蛋料理中心達 71°C，剩食復熱至 74°C。
+updatedAt: "2026-12-12"
 customAdditions:
 - 火腿丁
 - 起司絲

@@ -15,7 +15,6 @@ carbs: 14
 category: "メイン"
 scenarios:
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - フライパン
 tags:
@@ -70,7 +69,7 @@ steps:
 storage: できたてがおすすめ。冷蔵すると卵が硬くなります。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 材料が揃いやすく、卵・乳製品を取り入れる方向けのブランチです。

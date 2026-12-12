@@ -1,6 +1,7 @@
 ---
 title: 鮮魚嫩豆腐煲
-description: 鯛魚片、嫩豆腐與韓式辣椒湯底煮成的 2 人份鍋物。
+searchTitle: "鮮魚嫩豆腐煲｜鯛魚切多大，燉湯才不易碎？"
+description: "150 克鯛魚切成約 3 公分塊，吸乾後每面煎約 1 分鐘定形。再倒高湯燉煮，確認魚肉最厚處達 63°C，才沿鍋邊輕推豆腐入湯。"
 coverImage: /images/recipes/dh-fish-soondubu.webp
 servings: 2
 prepTime: 20
@@ -51,7 +52,7 @@ faqs:
     answer: "爆香時加入足量薑絲與蒜末，並加一小匙米酒嗆鍋，能有效去腥並提引出鮮魚本身的清甜。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 嫩豆腐
     amount: "1"

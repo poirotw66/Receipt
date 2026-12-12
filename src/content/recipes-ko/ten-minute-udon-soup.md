@@ -1,7 +1,7 @@
 ---
 recipeId: ten-minute-udon-soup
-title: 10분 우동 국물
-description: 우동면에 가쓰오 육수와 간단한 양념을 넣어 10분 안에 만드는 따뜻한 면 요리.
+title: 가쓰오 육수 우동
+description: 미리 준비한 가쓰오 육수로 끓이는 따뜻한 우동입니다. 준비 시간까지 약 13분 걸려요.
 coverImage: /images/recipes/ten-minute-udon-soup.webp
 servings: 1
 prepTime: 5
@@ -15,7 +15,6 @@ carbs: 62
 category: "밥·면"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 냄비
 tags:
@@ -68,7 +67,7 @@ faqs:
   answer: "가능합니다. 빠르게 식혀 밀폐 냉장하고 다음 날 충분히 데우세요. 잎채소는 먹기 직전에 넣습니다."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 10분 우동 국물은 추운 날 빠르게 뜨끈한 국물 면이 먹고 싶을 때 좋습니다.

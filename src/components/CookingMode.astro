@@ -1,0 +1,113 @@
+---
+interface Props { title: string; servings: number }
+const { title, servings } = Astro.props;
+---
+<div class="cook-launch" hidden>
+  <button type="button" class="mode-open" aria-haspopup="dialog">
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <circle cx="12" cy="14" r="8"/><path d="M9 2h6m-3 0v4m6 2 2-2m-8 4v4l3 2"/>
+    </svg>
+    開啟料理模式
+  </button>
+  <a href="#rescue">料理補救</a>
+</div>
+<button type="button" class="timer-dock" hidden aria-haspopup="dialog"></button>
+<dialog class="cook-mode" aria-labelledby="mode-title">
+  <header>
+    <strong id="mode-title">{title}</strong>
+    <button type="button" data-close>關閉</button>
+  </header>
+  <div class="mode-content">
+    <div aria-live="polite" aria-atomic="true">
+      <div class="mode-row">
+        <strong data-index></strong>
+        <span data-completed></span>
+      </div>
+      <progress aria-label="已完成步驟"></progress>
+      <p data-instruction></p>
+    </div>
+    <button type="button" data-check aria-pressed="false">標記這步完成</button>
+    <section class="timer-panel" aria-label="步驟計時器">
+      <div class="mode-row"><strong data-stage>步驟計時</strong><span role="status" data-status></span></div>
+      <div data-setup>
+        <div data-presets></div>
+        <div class="timer-fields">
+          <label><input type="text" inputmode="numeric" maxlength="4" aria-label="分鐘" /> 分</label>
+          <label><input type="text" inputmode="numeric" maxlength="2" aria-label="秒數" /> 秒</label>
+          <button type="button" data-start>開始</button>
+        </div>
+      </div>
+      <div class="timer-fields" data-active hidden>
+        <strong role="timer"></strong>
+        <button type="button" data-pause>暫停</button>
+        <button type="button" data-reset>重設</button>
+      </div>
+      <small>時間範圍取較早的檢查點，可自訂分秒。請保持此頁開啟，鎖屏或切到背景可能收不到提醒。</small>
+    </section>
+    <details data-ingredients>
+      <summary>查看食材用量</summary>
+      <p>步驟文字採原配方 {servings} 人份。下表依你選的人份換算。</p>
+      <ul class="detail-list"></ul>
+    </details>
+    <details data-help>
+      <summary>料理補救</summary>
+      <div></div>
+    </details>
+  </div>
+  <footer>
+    <button type="button" data-prev>上一步</button>
+    <button type="button" data-next>下一步</button>
+  </footer>
+</dialog>
+<script>
+  import { initCookingMode } from "../lib/cooking-mode";
+  initCookingMode();
+</script>
+<style is:global>
+  .cook-launch, .cook-mode, .timer-dock { font-family: var(--font-ui); }
+  .cook-launch[hidden], .cook-mode [hidden], .cook-mode .timer-fields[hidden], .timer-dock[hidden] { display: none; }
+  .cook-launch, .cook-mode header, .cook-mode footer, .cook-mode .mode-row, .cook-mode .timer-fields {
+    display: flex; gap: .6rem; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  }
+  .cook-mode button, .cook-launch button, .timer-dock, .time-check {
+    min-height: 44px; padding: .5rem .85rem; color: var(--scallion-deep); font-weight: 700;
+    border: 1px solid var(--caramel-line); border-radius: var(--radius-md); background: var(--porcelain); cursor: pointer;
+  }
+  .cook-launch button, .cook-mode [data-next], .cook-mode [data-start], .cook-mode [aria-pressed=true], .timer-dock {
+    background: var(--scallion-deep); color: white; border-color: transparent;
+  }
+  .cook-launch { margin-top: .8rem; }
+  .cook-launch button { display: flex; align-items: center; gap: .5rem; }
+  .cook-launch a { color: var(--scallion-deep); padding-block: .65rem; text-underline-offset: .2em; }
+  .time-check { grid-column: 2; justify-self: start; background: var(--note); }
+  .timer-dock { position: fixed; z-index: 50; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom)); box-shadow: var(--shadow-lg); }
+  .timer-dock[data-done], .cook-mode [data-status] { color: #893a25; font-weight: 700; }
+  .timer-dock[data-done] { background: var(--note); border-color: var(--tomato); }
+  body:has(.cook-mode[open]) { overflow: hidden; }
+  .cook-mode {
+    color: var(--soy-ink); background: var(--rice); padding: 0; border: 0; border-radius: var(--radius-lg);
+    width: min(36rem, 96vw); max-width: 96vw; max-height: 94dvh; box-shadow: var(--shadow-lg);
+  }
+  .cook-mode[open] { display: flex; flex-direction: column; }
+  .cook-mode::backdrop { background: rgb(43 33 23 / .55); }
+  .cook-mode header, .cook-mode footer { padding: .6rem 1rem; background: var(--porcelain); flex-wrap: nowrap; }
+  .cook-mode header { border-bottom: 1px solid var(--bran-line); }
+  .cook-mode footer { border-top: 1px solid var(--bran-line); }
+  .cook-mode footer button { flex: 1; }
+  .cook-mode button:disabled { opacity: .45; cursor: default; }
+  .cook-mode header strong { font: 700 1.05rem var(--font-display); flex: 1; }
+  .cook-mode .mode-content { padding: 1rem; overflow-y: auto; overscroll-behavior: contain; }
+  .cook-mode progress { width: 100%; height: .55rem; accent-color: var(--scallion); }
+  .cook-mode [data-index] { color: var(--scallion-deep); }
+  .cook-mode [data-instruction] { font-size: clamp(1.2rem, 4.8vw, 1.45rem); line-height: 1.75; margin: .7rem 0; }
+  .cook-mode [data-check] { width: 100%; }
+  .cook-mode .timer-panel { background: var(--note); padding: .8rem; border-radius: var(--radius-md); margin: 1rem 0 .55rem; }
+  .cook-mode .timer-fields { margin: .65rem 0; gap: .4rem; }
+  .cook-mode .timer-fields input { border: 1px solid var(--caramel-line); border-radius: .5rem; min-height: 44px; font-size: 1rem; width: 3.5rem; text-align: center; }
+  .cook-mode [role=timer] { font-size: 1.45rem; font-variant-numeric: tabular-nums; }
+  .cook-mode [data-presets] button { margin: .5rem .4rem 0 0; }
+  .cook-mode small { display: block; line-height: 1.5; }
+  .cook-mode summary { cursor: pointer; color: var(--scallion-deep); font-weight: 700; padding: .65rem 0; }
+  .cook-mode details + details { border-top: 1px solid var(--bran-line); }
+  @media print { .cook-launch, .timer-dock, .cook-mode[open], .time-check { display: none; } }
+</style>

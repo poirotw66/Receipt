@@ -1,6 +1,7 @@
 ---
 title: 希臘風香草雞胸皮塔早午餐
-description: "香煎奧勒岡雞胸搭配皮塔餅、小黃瓜、小番茄與檸檬優格醬，提供一人份早午餐作法。"
+searchTitle: "希臘風香草雞胸皮塔早午餐｜雞肉靜置時暖餅"
+description: "雞胸用奧勒岡、海鹽和黑胡椒調味，中火煎到最厚處中心達 74°C。趁靜置 3 分鐘時加熱皮塔餅，切片後配小黃瓜和檸檬優格醬。"
 coverImage: /images/recipes/sf-greek-campfire-grilled-chicken-brunch.webp
 servings: 1
 prepTime: 15
@@ -38,7 +39,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 雞胸肉
     amount: "180"

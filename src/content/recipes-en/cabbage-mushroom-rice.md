@@ -5,8 +5,8 @@ description: One-pot rice with cabbage and mushrooms from the rice cooker—budg
 coverImage: /images/recipes/cabbage-mushroom-rice.webp
 servings: 3
 prepTime: 8
-cookTime: 25
-totalTime: 33
+cookTime: 35
+totalTime: 43
 difficulty: Easy
 calories: 430
 protein: 12
@@ -17,7 +17,6 @@ scenarios:
 - Bento-friendly dishes
 - Budget-friendly meals
 - Electric pot meals
-- 10-minute meals
 equipment:
 - Rice cooker
 ingredients:
@@ -70,7 +69,7 @@ relatedIngredients:
 - 菇類
 featured: false
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - Shredded pork
 - Shrimp

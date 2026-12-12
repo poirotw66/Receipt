@@ -1,8 +1,18 @@
 {
   "slug": "fridge-bottom-soup-noodles",
   "title": "什錦蔬菜湯麵",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "泡麵替代法沒有說清楚調味包與原配方兩大匙醬油是否並用。",
+      "suggested_fix": "寫明用調味包替代醬油，先少量試味。",
+      "source": "agent"
+    }
+  ],
+  "revision_note": "淋蛋時機提前至麵快熟，麵熟時可先撈出，調味分次進行。"
 }

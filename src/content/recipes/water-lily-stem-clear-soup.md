@@ -1,13 +1,14 @@
 ---
 title: 水蓮清湯
 slug: water-lily-stem-clear-soup
-description: 水蓮與豆腐做極簡清湯，低油低鹽，減脂或想清淡飲食時很適合。
+searchTitle: "水蓮清湯｜薑片、豆腐、水蓮分幾次下？"
+description: "600 毫升滾水先放兩片薑煮 1 分鐘，再下 100 公克豆腐。豆腐熱透後放 150 公克水蓮，大火煮 1 到 2 分鐘，梗還脆時調味盛碗。"
 coverImage: /images/recipes/water-lily-stem-clear-soup.webp
 servings: 1
 prepTime: 5
 cookTime: 8
 totalTime: 13
-difficulty: "簡單"
+difficulty: 簡單
 calories: 85
 protein: 6
 fat: 4
@@ -16,7 +17,6 @@ category: "湯品"
 scenarios:
 - 減脂料理
 - 無肉料理
-- 10 分鐘料理
 equipment:
 - 湯鍋
 tags:
@@ -33,17 +33,16 @@ steps:
 - 試味後盛碗享用；想更香可在起鍋前淋幾滴麻油。
 tips:
 - 想更香可在起鍋前淋幾滴麻油。
-- 湯品最後再調鹽，因為水分收濃後鹹度會上升，較容易掌握味道。
-storage: 現做現吃；隔夜水蓮會變軟。
+- 兩片薑先在清水裡煮出香氣，等豆腐中心熱了再加水蓮。這樣不用讓脆梗陪著豆腐久煮。
+storage: 2 小時內分裝淺盒冷藏，室溫超過 32°C 時縮至 1 小時。隔天內吃完，復熱時整鍋煮滾，確認配料中心達 74°C。
 substitutions:
 - 青江菜
 - 菇類
 faqs:
-- question: "湯品可以隔夜嗎？"
-  answer: "可以，放涼後盡快密封冷藏，隔天充分加熱；葉菜類建議食用前再加入。"
-- question: "水蓮煮湯如何避免湯頭變黃、水蓮變軟爛？"
-  answer: "清湯底（排骨或雞高湯）先調味煮滾；水蓮切段在關火前最後 15 秒下鍋，利用餘溫燙熟立即盛碗，水蓮色澤碧綠且口感清脆。"
-
+- question: 水蓮一放進湯裡就浮起來，怎麼讓它受熱均勻？
+  answer: 把長梗切成約 5 公分，少量分次放入。用湯勺背把浮起的梗壓進湯裡，翻動一次，避免一直攪碎豆腐。
+- question: 要分兩餐喝，水蓮可以一次煮完嗎？
+  answer: 先把另一餐的薑片豆腐湯分出來冷藏。下一餐把湯煮滾、豆腐熱透後，才放留在冰箱裡的生水蓮，煮到梗轉翠綠。
 relatedIngredients:
 - 水蓮
 - 豆腐
@@ -51,8 +50,8 @@ relatedIngredients:
 customAdditions:
 - 麻油
 featured: false
-publishedAt: "2026-06-03"
-updatedAt: "2026-07-30"
+publishedAt: 2026-06-03
+updatedAt: "2026-12-12"
 ingredients:
 - name: 水蓮
   amount: "150"
@@ -71,13 +70,11 @@ seasonings:
   amount: "600"
   unit: 毫升
 - name: 鹽
-  amount: "1/4"
+  amount: 1/4
   unit: 小匙
 - name: 白胡椒
-  amount: "少許"
+  amount: 少許
   unit: ""
 ---
----
-
 
 水蓮清湯是最簡單的吃法之一，清淡卻不寡淡，很適合想讓腸胃休息的日子。

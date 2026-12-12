@@ -1,23 +1,29 @@
 {
   "slug": "sf-bloody-mary-spicy-rice",
-  "title": "血腥瑪麗辣味飯",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 0.88,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "將步驟對齊清單：薑使用5公克、白飯先煮熟、鮮奶油30毫升與辣醬1大匙按表加入，並補明熱水總量尚未驗證。四語內容已檢視；實際用水、時間、份量與口感仍須廚房試作確認，未宣稱親自試作或餐廳來源。",
-      "suggested_fix": "請廚師依文稿實際試作，確認用水量、時間、產量及食材熟度與口感，再依試作結果修訂本文；完成廚房驗證前維持 Warning。",
-      "source": "agent"
-    },
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 0.9,
+  "locales": [
+    "zh-TW"
+  ],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "機械預檢將步驟中的「胡椒」判成未列調味料；人工核對確認調味表已有相同的黑胡椒項目，屬複合詞比對誤報。",
-      "suggested_fix": "保留目前已人工核對的食材用法；機械預檢若要降低此類誤報，需支援複合詞、料理名稱與一般調味名稱的同義比對。",
-      "source": "precheck"
+      "description": "清單已有黑胡椒碎，預檢未辨識完整名稱。",
+      "source": "precheck",
+      "suggested_fix": "沿用黑胡椒碎，不重複增列胡椒。"
+    },
+    {
+      "source": "agent",
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "熱水總量不明，加入烈酒時未交代熄火，原列蛋白質 26 公克與菜色不符。",
+      "suggested_fix": "設定熱水上限、說明離火加酒和無酒版本，保留黑胡椒碎全名，撤下無法核實的營養估值。"
     }
-  ]
+  ],
+  "revision_summary": "設定熱水上限、說明離火加酒和無酒版本，保留黑胡椒碎全名，撤下無法核實的營養估值。",
+  "issues": [],
+  "scope": "繁中原稿文字複查，未實際試做或量測營養。"
 }

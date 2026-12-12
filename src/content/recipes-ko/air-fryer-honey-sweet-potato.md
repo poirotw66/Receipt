@@ -15,7 +15,6 @@ carbs: 48
 category: "집밥"
 scenarios:
 - 에어프라이어 요리
-- 10분 요리
 equipment:
 - 에어프라이어
 tags:
@@ -60,7 +59,7 @@ faqs:
   answer: "표시된 시간에 먼저 확인하고 가장 두꺼운 부분의 익힘을 봅니다. 필요하면 2~3분씩 추가하세요."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 에어프라이어 꿀 고구마는 향이 좋아 1인 저녁의 가벼운 메인으로도 잘 맞습니다.

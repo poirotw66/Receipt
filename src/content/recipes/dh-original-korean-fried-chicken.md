@@ -1,6 +1,7 @@
 ---
 title: 原味韓式炸雞
-description: 鹽胡椒調味的雞腿肉薄裹韓式炸粉，分批油炸並二次回炸，搭配洋蔥與青蔥。
+searchTitle: "原味韓式炸雞｜薄裹炸雞粉，第二次要炸多久？"
+description: "250 克去骨雞腿用鹽和胡椒冷藏醃 30 分鐘。雞塊薄裹粉，先以 170°C 分批炸熟，升到 185°C 每批複炸約 45 至 60 秒，搭配洋蔥絲上桌。"
 coverImage: /images/recipes/dh-original-korean-fried-chicken.webp
 servings: 2
 prepTime: 40
@@ -47,7 +48,7 @@ faqs:
   answer: 不建議；裹粉後盡快下鍋，避免粉層受潮。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-12"
 ingredients:
 - name: 去骨雞腿肉
   amount: '250'

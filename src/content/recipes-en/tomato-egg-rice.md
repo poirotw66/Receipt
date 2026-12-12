@@ -15,7 +15,6 @@ carbs: 58
 category: "Home cooking"
 scenarios:
 - Cooking for one
-- 10-minute meals
 equipment:
 - Skillet
 ingredients:
@@ -75,7 +74,7 @@ relatedIngredients:
 - 白飯
 featured: true
 publishedAt: '2026-05-24'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - Diced ham
 - Shredded cheese

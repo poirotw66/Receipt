@@ -1,8 +1,18 @@
 {
   "slug": "clearout-tofu-veggie-soup",
   "title": "豆腐蔬菜清湯",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Metadata_Mismatch",
+      "severity": "Warning",
+      "description": "拌炒 2 分鐘、燜煮 8 分鐘及續煮 3 分鐘已達 13 分鐘，超過標示的 12 分鐘，尚未計入煮滾時間。",
+      "suggested_fix": "先按步驟加總並預留升溫時間，試做後再校正總時間。",
+      "source": "agent"
+    }
+  ],
+  "revision_note": "按蔬菜種類調整下鍋時機，紅蘿蔔可穿透後才下豆腐。"
 }

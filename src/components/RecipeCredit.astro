@@ -1,0 +1,39 @@
+---
+import { localePath, type Locale } from "../lib/i18n";
+import { brandName, contactEmail, recipeSiteUrl } from "../lib/site";
+
+interface Props {
+  locale: Locale;
+  slug: string;
+  updated: Date;
+}
+const { locale, slug, updated } = Astro.props;
+const date = updated.toISOString().slice(0, 10);
+const info = {
+  "zh-TW": ["編寫", "更新", "AI 協助撰稿，封面為料理示意，尚無本站試做紀錄。時間為估計值。", "回報問題"],
+  en: ["By", "Updated", "AI-assisted recipe. The image is illustrative. No kitchen test is documented. Times are estimates.", "Report an issue"],
+  ja: ["編集", "更新", "AI を使って作成したレシピです。画像はイメージで、試作記録はありません。時間は目安です。", "誤りを報告"],
+  ko: ["작성", "수정", "AI를 활용해 작성한 레시피입니다. 이미지는 예시이며 직접 조리한 기록은 없습니다. 시간은 예상치입니다.", "오류 제보"]
+}[locale];
+const url = new URL(localePath(locale, `/recipes/${slug}`), recipeSiteUrl);
+const mail = `mailto:${contactEmail}?subject=${encodeURIComponent(info[3] + " · " + slug)}&body=${encodeURIComponent(url.href + "\n\n")}`;
+---
+
+<aside class="credit caption" data-recipe-credit>
+  <div>
+    <span>{info[0]} <a rel="author" href={localePath(locale, "/about")}>{brandName}</a></span>
+    <span>{info[1]} <time datetime={date}>{date}</time></span>
+  </div>
+  <p>{info[2]}</p>
+  <div>
+    {locale === "zh-TW" && <a href="/editorial/">編輯與試做原則</a>}
+    <a href={mail}>{info[3]}</a>
+  </div>
+</aside>
+
+<style>
+  .credit { margin-block-start: 1rem; border-top: 1px solid var(--bran-line); padding-top: .8rem; line-height: 1.7; }
+  .credit div { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+  .credit p { margin: .2rem 0; font-size: inherit; }
+  .credit a { text-decoration: underline; text-underline-offset: .2em; }
+</style>

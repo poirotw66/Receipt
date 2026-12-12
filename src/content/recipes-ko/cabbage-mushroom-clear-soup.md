@@ -15,7 +15,6 @@ carbs: 18
 category: "국·탕"
 scenarios:
 - 알뜰 요리
-- 10분 요리
 equipment:
 - 냄비
 ingredients:
@@ -75,7 +74,7 @@ relatedIngredients:
 - 양파
 featured: false
 publishedAt: '2026-07-12'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 어묵
 - 두부

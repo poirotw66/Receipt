@@ -8,12 +8,13 @@ interface Props {
   canonicalPath: string;
   eyebrow?: string;
   updatedAt?: string;
+  alternateLocales?: import("../lib/i18n").Locale[];
 }
 
 const { title, description, canonicalPath, eyebrow = "Legal", updatedAt } = Astro.props;
 ---
 
-<BaseLayout title={title} description={description} canonicalPath={canonicalPath}>
+<BaseLayout title={title} description={description} canonicalPath={canonicalPath} alternateLocales={Astro.props.alternateLocales}>
   <article class="article article-shell">
     <Breadcrumb items={[{ name: "首頁", href: "/" }, { name: title }]} />
     <p class="eyebrow">{eyebrow}</p>

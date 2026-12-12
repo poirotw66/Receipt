@@ -16,7 +16,6 @@ category: "집밥"
 scenarios:
 - 냉장고 정리 요리
 - 1인 요리
-- 10분 요리
 equipment:
 - 프라이팬
 ingredients:
@@ -70,7 +69,7 @@ relatedIngredients:
 - 파
 featured: false
 publishedAt: '2026-06-05'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 햄 다이스
 - 모짜렐라

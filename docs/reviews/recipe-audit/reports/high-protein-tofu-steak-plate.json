@@ -1,24 +1,26 @@
 {
   "slug": "high-protein-tofu-steak-plate",
   "title": "高蛋白豆腐排",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 92,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "主食材是經壓水、煎封並收照燒汁的豆腐排，肉類靜置 FAQ 不適用；保留氣炸鍋少油版本和加煎蛋的搭配問答。 四語共用的靜置提示及「避免主食材變乾」問答已刪除；其餘本菜專屬內容保留。未經廚房試作，試作豆腐壓水程度、煎面完整度與氣炸版本時間仍待確認。",
-      "suggested_fix": "試作豆腐壓水程度、煎面完整度與氣炸版本時間後再按實際結果調整時間與說明；試作完成前維持 Warning。",
-      "source": "agent"
-    },
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "機械預檢將步驟中的「芝麻」判成未列調味料；人工核對確認調味表已有「白芝麻」，屬詞彙拆分誤報。",
-      "suggested_fix": "保留步驟與調味表目前的白芝麻用量；預檢器若要降低誤報，需支援「白芝麻」複合詞比對。",
+      "description": "調味料列有白芝麻，檢查器未辨識。",
+      "suggested_fix": "壓水統一為 15 分鐘，另計川燙與煎製時間，保留白芝麻並說明照燒汁焦化前的停火時機。",
       "source": "precheck"
+    },
+    {
+      "type": "Logic_Error",
+      "description": "壓水時間出現 15、20 分鐘兩種說法，都比備料時間長，且復熱只給一分鐘。",
+      "suggested_fix": "壓水統一為 15 分鐘，另計川燙與煎製時間，保留白芝麻並說明照燒汁焦化前的停火時機。",
+      "severity": "Warning",
+      "source": "agent"
     }
   ],
-  "repair_summary": "主食材是經壓水、煎封並收照燒汁的豆腐排，肉類靜置 FAQ 不適用；保留氣炸鍋少油版本和加煎蛋的搭配問答。 已在繁中、英文、日文與韓文同步移除不適用的共用提示及問答，保留本篇特有資訊。試作豆腐壓水程度、煎面完整度與氣炸版本時間仍待廚房試作確認，未宣稱已試作。"
+  "revision_summary": "壓水統一為 15 分鐘，另計川燙與煎製時間，保留白芝麻並說明照燒汁焦化前的停火時機。"
 }

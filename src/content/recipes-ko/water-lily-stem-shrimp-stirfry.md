@@ -15,7 +15,6 @@ carbs: 9
 category: "메인"
 scenarios:
 - 고단백 요리
-- 10분 요리
 - 다이어트 요리
 equipment:
 - 프라이팬
@@ -46,7 +45,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 미나리
   amount: "180"

@@ -1,6 +1,7 @@
 ---
 title: 濃厚巧克力蛋糕
-description: "以 4 吋巧克力蛋糕、奶油起司與細砂糖製作夾餡和抹面，冷藏 30 分鐘後切片。"
+searchTitle: "濃厚巧克力蛋糕｜現成 4 吋蛋糕怎麼抹奶油起司霜？"
+description: "80 公克奶油起司放軟，和兩大匙細砂糖低速拌到沒有顆粒。蛋糕抹好後冷藏 30 分鐘再切，刀子浸熱水擦乾，每切一刀就擦淨。"
 coverImage: /images/recipes/sf-strong-chocolate-cake.webp
 servings: 2
 prepTime: 20
@@ -44,7 +45,7 @@ customAdditions:
   - 打發鮮奶油
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 4 吋巧克力蛋糕
     amount: "1"

@@ -1,6 +1,7 @@
 ---
 title: 經典燻鮭魚凱薩沙拉
-description: "燻鮭魚、全熟水煮蛋與帕瑪森搭配凱薩醬蘿蔓沙拉。"
+searchTitle: "經典燻鮭魚凱薩沙拉｜兩人份蘿蔓先拌醬再分盤"
+description: "蘿蔓洗淨徹底脫水，撕小後先拌凱薩醬，分到兩個盤子裡。再放燻鮭魚、切半的全熟水煮蛋、麵包丁和帕瑪森起司，趁麵包丁還脆時吃。"
 coverImage: /images/recipes/sf-smoked-salmon-caesar-salad.webp
 servings: 2
 prepTime: 18
@@ -39,7 +40,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 蘿蔓生菜
     amount: "120"

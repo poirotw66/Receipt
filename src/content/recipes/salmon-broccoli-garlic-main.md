@@ -1,7 +1,8 @@
 ---
 title: 蒜香鮭魚青花菜主菜
 slug: salmon-broccoli-garlic-main
-description: 鮭魚與青花菜同盤上桌，蒜香收汁後鹹香清爽，適合想吃魚的日子。
+searchTitle: "蒜香鮭魚青花菜主菜｜先煎魚皮，再用原鍋炒蒜末"
+description: "鮭魚 240 克皮朝下先煎到金黃，翻面再煎約 2 分鐘暫時盛出。炒香兩瓣蒜末和青花菜後放回魚排，沿鍋邊淋一小匙醬油，收汁煮熟。"
 coverImage: /images/recipes/salmon-broccoli-garlic-main.webp
 servings: 2
 prepTime: 9
@@ -71,7 +72,7 @@ relatedIngredients:
 - 蒜頭
 featured: false
 publishedAt: '2026-07-10'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 肉絲
 - 蝦仁

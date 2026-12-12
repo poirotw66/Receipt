@@ -1,8 +1,26 @@
 {
   "slug": "quick-kimchi-fried-rice",
   "title": "快速泡菜炒飯",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
+      "severity": "Warning",
+      "description": "已列白芝麻，但檢查器只辨識芝麻。",
+      "suggested_fix": "以現成飯和切碎泡菜估備料 3 分鐘、快炒 7 分鐘，保留白芝麻，補冷飯保存與復熱判準。",
+      "source": "precheck"
+    },
+    {
+      "type": "Metadata_Mismatch",
+      "description": "總時間 13 分鐘卻列入 10 分鐘料理，原文未交代剩飯的冷卻與復熱條件。",
+      "suggested_fix": "以現成飯和切碎泡菜估備料 3 分鐘、快炒 7 分鐘，保留白芝麻，補冷飯保存與復熱判準。",
+      "severity": "Warning",
+      "source": "agent"
+    }
+  ],
+  "revision_summary": "以現成飯和切碎泡菜估備料 3 分鐘、快炒 7 分鐘，保留白芝麻，補冷飯保存與復熱判準。"
 }

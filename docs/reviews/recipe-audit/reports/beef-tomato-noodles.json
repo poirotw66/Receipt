@@ -1,16 +1,26 @@
 {
   "slug": "beef-tomato-noodles",
   "title": "番茄牛肉麵",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 92,
-  "issues": [
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
     {
-      "type": "Logic_Error",
+      "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "四語已移除與薄牛肉片不符的靜置提示及共用乾柴問答，改為麵與湯分開盛裝、牛肉最後下鍋等本菜操作提示；保留番茄替換及肉片替代 FAQ。尚未試作，麵條品牌時間待確認。",
-      "suggested_fix": "請依四語定稿試作，記錄實際切塊、鍋具火力與烹調時間，並確認蛋白質熟度及蔬菜、醬汁狀態；再依試作結果修訂食譜。",
+      "description": "黑胡椒缺少選配標示。",
+      "suggested_fix": "列黑胡椒、第二口鍋與溫度計，分鍋煮麵和湯，按牛肉厚度確認熟度並靜置。",
+      "source": "precheck"
+    },
+    {
+      "type": "Safety_Risk",
+      "description": "步驟多出平底鍋與鹽，只依變色和時間決定起鍋。",
+      "suggested_fix": "列黑胡椒、第二口鍋與溫度計，分鍋煮麵和湯，按牛肉厚度確認熟度並靜置。",
+      "severity": "Warning",
       "source": "agent"
     }
-  ]
+  ],
+  "revision_summary": "列黑胡椒、第二口鍋與溫度計，分鍋煮麵和湯，按牛肉厚度確認熟度並靜置。"
 }

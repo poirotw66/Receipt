@@ -15,7 +15,6 @@ carbs: 52
 category: "밥·면"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 프라이팬
 tags:
@@ -68,7 +67,7 @@ faqs:
   answer: "소스가 걸쭉해져 고기에 묻으면 불을 끄세요. 팬을 바싹 말리지 말고 고기와 소스를 함께 밥에 얹습니다. "
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 
 생강 다진고기 덮밥은 혼자 사는 사람에게 익숙한 대표 덮밥 중 하나입니다.

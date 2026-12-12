@@ -1,6 +1,7 @@
 ---
 title: 韓式BBQ翼板牛快煎
-description: 翼板牛肉以韓式BBQ醬醃入味後快煎，搭配洋蔥與青蔥，份量為 2 人。
+searchTitle: "韓式BBQ翼板牛快煎｜半公分牛肉片怎麼醃、怎麼煎？"
+description: "200 克翼板牛逆紋切片，與韓式 BBQ 醬、芝麻油和蒜末冷藏醃 15 至 30 分鐘。厚底鍋預熱後分批單層煎，牛肉靜置時用同一口鍋炒洋蔥。"
 coverImage: /images/recipes/dh-korean-bbq-beef-short-ribs.webp
 servings: 2
 prepTime: 30
@@ -48,7 +49,7 @@ faqs:
     answer: 鍋具充分預熱、牛肉分批單層煎，不要一次塞滿鍋面。
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 翼板牛肉
     amount: "200"

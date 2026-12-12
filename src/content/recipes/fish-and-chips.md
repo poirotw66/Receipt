@@ -1,6 +1,7 @@
 ---
 title: "英式炸魚薯條"
-description: "鱈魚沾裹麵粉與蛋液後酥炸，搭配雙重炸薯條與檸檬，重現英式小館風味。"
+searchTitle: "英式炸魚薯條｜薯條炸兩次，鱈魚裹粉的順序"
+description: "馬鈴薯切成 1 公分粗條，泡水後徹底擦乾。先以 170°C 炸約 4 分鐘，再升至 190°C 複炸。油溫降回 170°C，才炸依序沾粉、蛋液和麵粉的鱈魚。"
 coverImage: /images/recipes/fish-and-chips.webp
 servings: 1
 prepTime: 15
@@ -73,7 +74,7 @@ steps:
 storage: "現做現吃。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-12"
 references:
   - label: "食安熟度參考"
     name: "Safe Minimum Internal Temperature Chart — FoodSafety.gov"

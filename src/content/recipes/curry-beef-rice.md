@@ -1,7 +1,8 @@
 ---
 title: 咖哩牛肉飯
 slug: curry-beef-rice
-description: 咖哩粉與牛肉、洋蔥一起燉煮，淋在白飯上就是濃郁又有飽足感的一餐。
+searchTitle: "咖哩牛肉飯｜一人份咖哩粉和水的比例"
+description: "牛肉 100 公克切小丁，和洋蔥、紅蘿蔔炒到表面變色。撒 1.5 大匙咖哩粉炒香約 30 秒，再倒 200 毫升水小火燉到湯汁略稠。"
 coverImage: /images/recipes/curry-beef-rice.webp
 servings: 1
 prepTime: 10
@@ -82,7 +83,7 @@ relatedIngredients:
 - 白飯
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 青蔥
 - 辣椒

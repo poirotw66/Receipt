@@ -1,6 +1,7 @@
 ---
 title: 海陸沙拉拼盤
-description: "以生菜鋪底，搭配煎熟巴沙魚、全熟即食舒肥牛與起司炒菇，完成一人份海陸沙拉盤。"
+searchTitle: "海陸沙拉拼盤｜牛肉、煎魚和起司菇怎麼擺？"
+description: "用全熟即食舒肥牛搭配 180 公克巴沙魚。炒菇先把水分收乾再鋪起司，生菜充分脫水後鋪底，三種熱料各放一區。"
 coverImage: /images/recipes/sf-keto-surf-and-turf-platter.webp
 servings: 1
 prepTime: 20
@@ -40,7 +41,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 全熟即食舒肥牛
     amount: "150"

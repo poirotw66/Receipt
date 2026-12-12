@@ -1,6 +1,7 @@
 ---
 title: 酥炸鮮魷佐雞尾酒醬
-description: "魷魚圈薄裹酥炸粉後分批短炸，搭配薯條、檸檬角和雞尾酒醬。"
+searchTitle: "酥炸鮮魷佐雞尾酒醬｜魷魚圈怎麼炸才不厚粉？"
+description: "300 公克魷魚切圈擦乾，薄裹酥炸粉後把多餘粉粒抖落。每批都等油溫回到 175°C 再下鍋，約炸 1 分半至 2 分鐘，最厚處中心達 63°C 再撈起。"
 coverImage: /images/recipes/sf-crispy-calamari-cocktail-sauce.webp
 servings: 2
 prepTime: 18
@@ -41,7 +42,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 魷魚
     amount: "300"

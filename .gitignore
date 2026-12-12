@@ -2,6 +2,7 @@ velnex/
 __MACOSX
 node_modules/
 dist/
+.local-reports/
 .astro/
 .env
 .env.local

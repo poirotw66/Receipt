@@ -1,6 +1,7 @@
 ---
 title: "爐烤檸香鮭魚早午餐"
-description: "鮭魚以檸檬與香草簡單調味後爐烤，肉質油潤，搭配烤蔬菜就是完整早午餐。"
+searchTitle: "爐烤檸香鮭魚早午餐｜同盤烤蔬菜，魚排晚幾分鐘放？"
+description: "烤箱預熱到 200°C，青花菜和洋蔥先拌一半檸檬蒜油烤 8 分鐘。150 公克鮭魚刷上另一半調味油，鋪到蔬菜上繼續烤。"
 coverImage: /images/recipes/roasted-lemon-salmon-brunch.webp
 servings: 1
 prepTime: 8
@@ -78,7 +79,7 @@ steps:
 storage: "冷藏保存 1 天；食用前可低溫烤箱 150°C 回溫 5 分鐘或微波中火加熱。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 ---
 

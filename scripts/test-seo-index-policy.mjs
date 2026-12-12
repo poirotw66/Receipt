@@ -50,7 +50,16 @@ const primaryLocations = (body) => [...body.matchAll(/<url><loc>([^<]+)<\/loc>/g
 
 const sitemapIndex = xml("sitemap-index.xml");
 assert.doesNotMatch(sitemapIndex, /sitemap-recipes\.xml/);
-assert.equal(primaryLocations(xml("sitemap-core-recipes.xml")).length, 0);
+const submitted = [...sitemapIndex.matchAll(/<sitemap><loc>([^<]+)<\/loc>/g)]
+  .map(match => new URL(match[1]).pathname.slice(1));
+assert.equal(submitted.includes("sitemap-core-recipes.xml"), primaryLocations(xml("sitemap-core-recipes.xml")).length > 0);
+for (const file of ["sitemap-pages.xml", "sitemap-ingredients.xml", "sitemap-scenarios.xml",
+  "sitemap-other-zh-recipes.xml", "sitemap-en-recipes.xml", "sitemap-ja-ko-pilot.xml"]) {
+  assert.ok(submitted.includes(file), "Missing sitemap: " + file);
+}
+for (const file of submitted) {
+  assert.ok(primaryLocations(xml(file)).length > 0, "Empty submitted sitemap: " + file);
+}
 
 const pageLocations = primaryLocations(xml("sitemap-pages.xml"));
 const ingredientLocations = primaryLocations(xml("sitemap-ingredients.xml"));

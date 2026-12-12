@@ -1,7 +1,8 @@
 ---
 title: 番茄牛肉燴飯
 slug: tomato-beef-rice-bowl
-description: 番茄酸甜汁包裹牛肉與白飯，口味開胃，適合平日晚餐的一人份蓋飯。
+searchTitle: "番茄牛肉燴飯｜一顆番茄怎麼炒出濃稠燴汁？"
+description: "番茄切塊，中火炒 2 到 3 分鐘至軟化出汁，再放 100 公克牛肉丁炒熟。加一大匙番茄醬和半小匙糖拌濃，起鍋前淋醬油快速收汁。"
 coverImage: /images/recipes/tomato-beef-rice-bowl.webp
 servings: 1
 prepTime: 8
@@ -72,7 +73,7 @@ relatedIngredients:
 - 白飯
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 青蔥
 - 辣椒

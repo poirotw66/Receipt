@@ -15,7 +15,6 @@ carbs: 20
 category: "家庭料理"
 scenarios:
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - フライパン
 ingredients:
@@ -74,7 +73,7 @@ relatedIngredients:
 - 卵
 featured: false
 publishedAt: '2026-07-02'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - ハムの角切り
 - シュレッドチーズ

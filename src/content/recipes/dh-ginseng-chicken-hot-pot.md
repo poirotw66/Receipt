@@ -1,6 +1,7 @@
 ---
 title: 人蔘雞年糕火鍋
-description: 以小全雞、糯米、人蔘與年糕煮成的家常鍋物；雞肉和填料中心都需以溫度計確認。
+searchTitle: "人蔘雞年糕火鍋｜整雞和糯米燉熟後再煮年糕"
+description: "整雞填入泡好的糯米，和人蔘、紅棗、白菜及香菇小火微滾約 60 至 75 分鐘。雞肉和糯米中心都達 74°C 再加年糕，依包裝煮到熱透柔軟。"
 coverImage: /images/recipes/dh-ginseng-chicken-hot-pot.webp
 servings: 2
 prepTime: 35
@@ -45,7 +46,7 @@ faqs:
   answer: 時間包含 30 分鐘浸米、升溫和整雞燉煮；大雞或較弱的爐火可能需要更久，以溫度計確認而非時間判熟。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 小全雞（去內臟，800～1,000 克）
   amount: '1'

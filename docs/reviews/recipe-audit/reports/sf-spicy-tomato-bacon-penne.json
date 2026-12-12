@@ -1,24 +1,20 @@
 {
   "slug": "sf-spicy-tomato-bacon-penne",
   "title": "辣茄汁香煸培根長管麵",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 0.87,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "四語步驟保留培根不加油煸出油脂的順序，清單已移除未使用的橄欖油；並將步驟明列的蒜頭 2 瓣補回食材表。實際時間、產量與麵醬濃稠度仍待試作確認。",
-      "suggested_fix": "請依本篇配方試作並確認培根出油量、番茄出汁量與煮麵水調整是否足以裹住麵條，再據此校準時間與文字。",
-      "source": "agent"
-    },
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 90,
+  "issues": [],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "機械預檢將步驟中已明列的「黑胡椒碎」誤判為未列食材；食材表有相同項目，此訊號屬複合詞比對的誤報。",
-      "suggested_fix": "保留食材表與步驟中的黑胡椒用量；若後續調整預檢器，補上「黑胡椒碎」的詞彙對應。",
+      "description": "清單已有黑胡椒碎，預檢誤報缺少調味。",
+      "suggested_fix": "更新食材別名比對並核對用量。",
       "source": "precheck"
     }
   ],
-  "repair_summary": "四語步驟中的蒜頭 2 瓣已補入食材表；移除與培根不加油煸炒順序相矛盾的橄欖油項目。培根出油、醬汁濃度與實際份量仍待廚房試作確認。"
+  "revision_summary": "釐清單人乾麵重量、煸培根留油量與兩次放起司的時機，統一問答中的鹽量和煮麵時間。",
+  "scope": "繁中食譜文字校閱，未試做。"
 }

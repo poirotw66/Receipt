@@ -1,8 +1,18 @@
 {
   "slug": "onion-carrot-egg-bento-side",
   "title": "洋蔥紅蘿蔔炒蛋便當菜",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "提前準備問答要求主食分開保存，和炒蛋配菜不相符。",
+      "suggested_fix": "改答紅蘿蔔與洋蔥切法、何時再加蛋。",
+      "source": "agent"
+    }
+  ],
+  "revision_note": "按粗細分段炒紅蘿蔔和洋蔥，紅蘿蔔仍硬時先移出洋蔥。"
 }

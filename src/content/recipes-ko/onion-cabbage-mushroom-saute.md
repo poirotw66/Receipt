@@ -15,7 +15,6 @@ carbs: 28
 category: "집밥"
 scenarios:
 - 알뜰 요리
-- 10분 요리
 equipment:
 - 프라이팬
 ingredients:
@@ -74,7 +73,7 @@ relatedIngredients:
 - 버섯
 featured: false
 publishedAt: '2026-07-05'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 고기 채
 - 새우

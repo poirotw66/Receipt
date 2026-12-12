@@ -1,7 +1,7 @@
 ---
-title: Ten-Minute Udon Soup
+title: Bonito Dashi Udon Soup
 recipeId: ten-minute-udon-soup
-description: Udon in bonito dashi with simple seasonings—a warming noodle soup in about ten minutes.
+description: A bowl of udon in bonito dashi takes about 13 minutes with the broth ready.
 coverImage: /images/recipes/ten-minute-udon-soup.webp
 servings: 1
 prepTime: 5
@@ -15,7 +15,6 @@ carbs: 62
 category: "Rice & noodles"
 scenarios:
 - Cooking for one
-- 10-minute meals
 equipment:
 - Saucepan
 tags:
@@ -68,7 +67,7 @@ faqs:
   answer: "Yes. Cool it promptly, refrigerate it sealed, and reheat thoroughly the next day; add leafy greens just before serving."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 A quick hot noodle soup for chilly evenings.

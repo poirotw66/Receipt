@@ -1,6 +1,7 @@
 ---
 title: 黃金雞石鍋飯
-description: 以白米、雞腿肉與香菇製作的 2 人份石鍋飯，鍋底加熱至形成鍋巴。
+searchTitle: "黃金雞石鍋飯｜雞腿煎香，同鍋炒菇再鋪飯"
+description: "250 克去骨雞腿切約 3 公分塊，抓醃 10 分鐘後分批煎熟。用鍋中餘油炒香 3 朵香菇，和雞肉一起鋪在熱飯上，中火煎出鍋巴。"
 coverImage: /images/recipes/dh-golden-chicken-stone-pot-rice.webp
 servings: 2
 prepTime: 20
@@ -49,7 +50,7 @@ faqs:
     answer: 用食物溫度計量測最厚處，達 74°C 後再起鍋。
 featured: false
 publishedAt: 2026-06-03
-updatedAt: 2026-09-29
+updatedAt: "2026-12-12"
 ingredients:
   - name: 白米
     amount: "150"

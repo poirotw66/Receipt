@@ -1,7 +1,8 @@
 ---
 title: 水蓮雞肉蓋飯
 slug: water-lily-stem-chicken-rice-bowl
-description: 雞胸肉配水蓮快炒後蓋飯，一人份高蛋白蓋飯，平日晚餐好選擇。
+searchTitle: "水蓮雞肉蓋飯｜雞胸先炒，水蓮保脆的下鍋順序"
+description: "120 公克雞胸逆紋切薄片，先炒過盛起。蒜末爆香後下 150 公克水蓮，大火翻炒約 1 分鐘，雞肉再回鍋加醬油炒熟，連汁鋪飯。"
 coverImage: /images/recipes/water-lily-stem-chicken-rice-bowl.webp
 servings: 1
 prepTime: 8
@@ -19,6 +20,7 @@ scenarios:
 - 便當菜
 equipment:
 - 平底鍋
+- 食物溫度計
 tags:
 - 蓋飯
 - 高蛋白
@@ -29,7 +31,7 @@ steps:
 - 平底鍋開中火，下橄欖油 1 大匙，熱油後下雞胸肉鋪平，中火炒至表面變色（約 2 分鐘），先盛起備用。
 - 同鍋留底油，下蒜末小火爆香至微金黃（約 20 秒）。
 - 下水蓮轉大火快炒約 1 分鐘，保持脆度。
-- 雞胸肉回鍋，加醬油 1 大匙，大火拌炒約 1 分鐘至雞肉全熟、醬汁均勻裹附。
+- 雞胸肉回鍋，加醬油 1 大匙，大火拌炒約 1 分鐘至醬汁裹勻，從側邊量最厚肉片中心達 74°C 再起鍋，未達就續炒再測。
 - 試味調整後，將炒好的水蓮雞肉連汁蓋在白飯上即可享用。
 tips:
 - 雞胸肉不要炒太久，口感會比較嫩。
@@ -40,8 +42,8 @@ substitutions:
 faqs:
 - question: "水蓮什麼時候下鍋，才能保持脆口？"
   answer: "先將雞肉炒至表面變色後盛起；水蓮用大火快炒約 1 分鐘，再讓雞肉回鍋裹醬至熟。"
-- question: "水蓮與雞肉同炒蓋飯，如何保持水蓮翠綠脆口？"
-  answer: "水蓮切段洗淨瀝乾；先將雞肉炒至九分熟，轉大火下水蓮與少許米酒，快速大火翻炒 30 秒至顏色轉翠綠即起鍋，口感爽脆清香。"
+- question: "雞胸回鍋後還沒熟怎麼辦？"
+  answer: "如果水蓮已經炒脆而雞胸還沒熟，分開處理。雞胸繼續加熱到中心達 74°C，與生雞汁接觸過的菜也須徹底加熱。"
 
 relatedIngredients:
 - 水蓮
@@ -50,7 +52,12 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+references:
+- label: 熟度參考
+  name: FoodSafety.gov
+  url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  note: 雞肉最厚處中心達 74°C。
+updatedAt: "2026-12-12"
 ingredients:
 - name: 水蓮
   amount: "150"

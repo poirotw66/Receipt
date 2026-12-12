@@ -1,6 +1,7 @@
 ---
 title: "蒜香奶油鮮蝦麵"
-description: "蝦仁與蒜香奶油醬汁包裹義大利麵，濃潤不膩，是菜單上的經典海鮮麵。"
+searchTitle: "蒜香奶油鮮蝦麵｜用牛奶和煮麵水調奶油醬"
+description: "120 公克蝦仁和蒜末炒熟先盛起。同鍋加奶油 20 公克、牛奶 100 毫升，再用 3 到 4 大匙煮麵水調稠度，最後才把蝦仁和麵拌回去。"
 coverImage: /images/recipes/garlic-cream-shrimp-pasta.webp
 servings: 1
 prepTime: 8
@@ -80,7 +81,7 @@ steps:
 storage: "現做現吃；隔夜再加熱需補牛奶。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 
 

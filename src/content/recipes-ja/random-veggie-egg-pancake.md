@@ -15,7 +15,6 @@ carbs: 16
 category: "家庭料理"
 scenarios:
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - フライパン
 tags:
@@ -75,7 +74,7 @@ faqs:
   answer: "水気を切って少量ずつ炒め、フライパンの温度を保つと水っぽくなりにくいです。"
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 野菜と卵をまとめて食べられる、バランスのよい一人分メニューです。

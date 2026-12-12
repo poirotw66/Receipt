@@ -1,0 +1,69 @@
+---
+interface Props { servings: number; baking: boolean; hasEgg: boolean }
+const { servings, baking, hasEgg } = Astro.props;
+---
+<section class="portions" data-portions={servings} aria-label="調整備料人份" hidden>
+  <div class="row">
+    <h2>今天煮幾人份？</h2>
+    <button type="button" data-original>還原 {servings} 人份</button>
+  </div>
+  <div class="stepper">
+    <button type="button" data-less aria-label="減少一人份">−</button>
+    <output aria-live="polite">{servings} 人份</output>
+    <button type="button" data-more aria-label="增加一人份">＋</button>
+  </div>
+  <p>可選 1 至 12 人份。下方食材和調味料會一起換算。</p>
+  <div data-guidance hidden>
+    <p>原食譜為 {servings} 人份。調味先留一部分，鍋子太小就分批做，時間和火力不按比例增加。</p>
+    {hasEgg && <p>遇到半顆蛋，做蛋液時可打勻取一半。需要整顆煎或煮時可自行增減顆數。</p>}
+    {baking && <p>烘焙請依原配方與模具分批製作，換算量只供估算採買。</p>}
+    <a href="#method">去看原版做法 ↓</a>
+  </div>
+</section>
+<script>
+  import { portion } from "../lib/portion.js";
+  const picker = document.querySelector<HTMLElement>("[data-portions]");
+  if (picker) {
+    const original = Number(picker.dataset.portions);
+    const less = picker.querySelector<HTMLButtonElement>("[data-less]")!;
+    const more = picker.querySelector<HTMLButtonElement>("[data-more]")!;
+    const reset = picker.querySelector<HTMLButtonElement>("[data-original]")!;
+    const label = picker.querySelector("output")!;
+    const guidance = picker.querySelector<HTMLElement>("[data-guidance]")!;
+    const note = document.querySelector<HTMLElement>("[data-method-note]")!;
+    const items = document.querySelectorAll<HTMLElement>("#ingredients [data-amount]");
+    let people = original;
+    function update(count: number) {
+      people = Math.max(1, Math.min(12, count));
+      const changed = people !== original;
+      less.disabled = people === 1;
+      more.disabled = people === 12;
+      reset.disabled = !changed;
+      label.value = people + " 人份";
+      guidance.hidden = note.hidden = !changed;
+      note.querySelector("a")!.textContent = "查看 " + people + " 人份用量";
+      for (const item of items) {
+        const { name, amount, unit } = item.dataset;
+        item.textContent = portion(name!, amount!, unit!, original, people);
+      }
+    }
+    less.addEventListener("click", () => update(people - 1));
+    more.addEventListener("click", () => update(people + 1));
+    reset.addEventListener("click", () => update(original));
+    update(original);
+    picker.hidden = false;
+  }
+</script>
+<style>
+  .portions { background: var(--note); padding: clamp(.85rem, 3vw, 1.5rem); border-radius: var(--radius-md); }
+  .row, .stepper { display: flex; align-items: center; justify-content: space-between; gap: .5rem; flex-wrap: wrap; }
+  h2 { margin: 0; font-size: 1.2rem; }
+  button, a { color: var(--scallion-deep); font-weight: 700; }
+  button { background: none; border: 0; cursor: pointer; min-height: 44px; padding-inline: 0; }
+  button:disabled { cursor: default; opacity: .55; }
+  .stepper { margin: .5rem 0; }
+  .stepper button { width: 48px; height: 48px; font-size: 1.45rem; border: 1px solid var(--caramel-line); background: var(--porcelain); border-radius: 50%; }
+  output { font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+  p { font-size: .92rem; line-height: 1.65; margin: .5rem 0 0; }
+  a { display: inline-flex; align-items: center; min-height: 44px; }
+</style>

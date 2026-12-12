@@ -17,7 +17,6 @@ scenarios:
 - 도시락 반찬
 - 알뜰 요리
 - 냉장고 정리 요리
-- 10분 요리
 equipment:
 - 프라이팬
 ingredients:
@@ -72,7 +71,7 @@ relatedIngredients:
 - 마늘
 featured: true
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 햄 깍둡
 - 치즈 가담

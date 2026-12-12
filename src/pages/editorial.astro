@@ -1,0 +1,51 @@
+---
+import StaticArticleLayout from "../layouts/StaticArticleLayout.astro";
+import { contactEmail } from "../lib/site";
+import { getCollection } from "astro:content";
+import trials from "../data/kitchen-trials.json";
+const titles = new Map((await getCollection("recipes")).map(r => [r.slug, r.data.title]));
+---
+
+<StaticArticleLayout
+  title="一篇食譜怎麼寫成"
+  description="從食材用量、下鍋順序到封面圖片，這裡說明 Bloom Kitchen 如何整理食譜、標示試做紀錄，以及收到勘誤後怎麼處理。"
+  canonicalPath="/editorial/"
+  alternateLocales={["zh-TW"]}
+  eyebrow="編輯原則"
+  updatedAt="2026-12-12"
+>
+  <section>
+    <h2>誰負責這些食譜？</h2>
+    <p><a href="/about/#author">Bloom Kitchen</a> 以網站名義署名，負責選題、發布與更正。食譜使用 AI 生成草稿，部分翻譯和編修也有 AI 協助。本站沒有為這些食譜安排專業廚師或營養師背書。</p>
+  </section>
+  <section>
+    <h2>編修時看哪些地方？</h2>
+    <ol class="article-list">
+      <li>先看份量和器具。把食材表和步驟逐項對照，找出漏寫的配料、單位或準備工作。</li>
+      <li>再看下鍋順序。以<a href="/recipes/bento-stir-fried-cabbage/">便當炒高麗菜</a>為例，厚梗比薄葉慢熟。兩者分開放，看到鍋底已有水，就能決定要不要再加水。</li>
+      <li>最後檢查常見問題和替代食材。若改用不同鍋具或份量，時間可能改變。營養數值和料理時間都是估計值。</li>
+    </ol>
+    <p>舊文仍在逐篇複查。自動檢查能找出部分欄位缺漏，無法判斷實際口感或火候。</p>
+  </section>
+  <section>
+    <h2>哪些有實際下鍋？</h2>
+    <p>封面可能由 AI 生成，僅供擺盤與成品外觀參考。食譜若沒有附試做紀錄，請當作尚未驗證的料理提案。頁面更新日只代表文字或資料有改動。</p>
+    <p>公開試做結論前，會保留原始照片，記下日期、鍋具尺寸、食材實秤、各步耗時，以及遇到的問題和調整方式。試做結果只適用於記錄中的條件。</p>
+  </section>
+  <section id="trials" style="scroll-margin-top: 7rem">
+    <h2>小廚房試做計畫</h2>
+    <p>第一期從炒菜出水、豆腐翻面、蛋花形狀和炒飯結塊開始。以下料理都還在等實際試做。點菜名可查看觀察方法，邊煮邊記下結果並下載留存。</p>
+    <ol class="article-list">
+      {Object.entries(trials).map(([slug, [question]]) =>
+        <li><a href={`/recipes/${slug}/#trial`}>{titles.get(slug)}</a>　{question}</li>)}
+    </ol>
+    <p>想分享結果，可將紀錄與照片寄至 <a href={`mailto:${contactEmail}`}>{contactEmail}</a>。請先移除個人資訊。編輯核對內容並取得刊登同意後，才會以讀者試做的名義分享。</p>
+  </section>
+  <section id="corrections">
+    <h2>發現用量或步驟有誤？</h2>
+    <p>請把食譜網址、步驟編號和遇到的問題寄到 <a href={`mailto:${contactEmail}`}>{contactEmail}</a>。如果方便，也請附上用餐人數與鍋具大小，不必提供姓名或其他個人資料。</p>
+    <p>確認問題後會修正原頁、更新日期，並檢查相關指南和翻譯。尚未確認的讀者經驗不會直接列為本站試做結果。</p>
+    <h3>近期更正</h3>
+    <p><time datetime="2026-12-12">2026 年 12 月 12 日</time>　<a href="/recipes/bento-stir-fried-cabbage/">便當炒高麗菜</a>移除誤植的炒飯提示，補上厚梗、薄葉分開下鍋和瀝汁的時機。</p>
+  </section>
+</StaticArticleLayout>

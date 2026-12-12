@@ -15,7 +15,6 @@ carbs: 20
 category: "家常菜"
 scenarios:
 - 高タンパク料理
-- 10分でできる料理
 - 低脂質の料理
 equipment:
 - フライパン
@@ -71,7 +70,7 @@ relatedIngredients:
 - 卵
 featured: false
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - ハムの角切り
 - シュレッドチーズ

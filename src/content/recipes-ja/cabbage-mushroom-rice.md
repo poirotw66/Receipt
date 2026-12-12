@@ -5,8 +5,8 @@ description: 電気炊飯器で仕上げるキャベツときのこの炊き込�
 coverImage: /images/recipes/cabbage-mushroom-rice.webp
 servings: 3
 prepTime: 8
-cookTime: 25
-totalTime: 33
+cookTime: 35
+totalTime: 43
 difficulty: かんたん
 calories: 430
 protein: 12
@@ -17,7 +17,6 @@ scenarios:
 - お弁当向けのおかず
 - 節約料理
 - 電気鍋料理
-- 10分でできる料理
 equipment:
 - 電気炊飯器
 ingredients:
@@ -70,7 +69,7 @@ relatedIngredients:
 - きのこ
 featured: false
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 細切り肉
 - エビ

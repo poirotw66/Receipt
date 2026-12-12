@@ -15,7 +15,6 @@ carbs: 14
 category: "Main dish"
 scenarios:
 - Cooking for one
-- 10-minute meals
 equipment:
 - Skillet
 tags:
@@ -73,7 +72,7 @@ steps:
 storage: Best fresh; eggs toughen overnight.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 Easy ingredients and one of the friendliest lacto-ovo brunch plates on the menu.

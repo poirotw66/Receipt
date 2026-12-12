@@ -1,7 +1,8 @@
 ---
 title: 洋蔥番茄蛋炒飯
 slug: onion-tomato-egg-fried-rice
-description: 洋蔥番茄蛋炒飯一人份，15 分鐘完成，用常備蔬菜與白飯炒出酸甜開胃的一餐。
+searchTitle: "洋蔥番茄蛋炒飯｜番茄出汁後再下飯"
+description: "一碗飯配半顆洋蔥、一顆番茄和一顆蛋。先炒蛋，再炒洋蔥和番茄，等番茄出汁後才放飯，讓飯粒吸進酸甜的菜汁。"
 coverImage: /images/recipes/onion-tomato-egg-fried-rice.webp
 servings: 1
 prepTime: 7
@@ -15,7 +16,6 @@ carbs: 63
 category: "飯麵"
 scenarios:
 - 一人料理
-- 10 分鐘料理
 - 剩飯料理
 equipment:
 - 平底鍋
@@ -32,10 +32,11 @@ ingredients:
   amount: '1'
   unit: 顆
   isCore: true
-seasonings:
 - name: 番茄
   amount: '1'
   unit: 顆
+  isCore: true
+seasonings:
 - name: 食用油
   amount: '2'
   unit: 大匙
@@ -55,32 +56,41 @@ steps:
 - 同鍋補食用油 1 大匙，下洋蔥絲快炒 1～2 分鐘至透明出香。
 - 加入番茄丁，中火炒 2～3 分鐘至番茄軟爛、明顯出汁。
 - 倒入白飯，轉大火翻炒 2～3 分鐘，至粒粒分明並吸收番茄汁。
-- 倒回炒蛋，加入醬油 1 小匙，大火快炒 1 分鐘讓配料均勻混合；試味調整。
+- 放回炒蛋，淋醬油 1 小匙，翻炒到蛋液完全凝固、飯粒熱透。冷飯復熱中心要達 74°C。
 - 起鍋盛盤趁熱享用；可依喜好撒蔥花或火腿丁。
 tips:
-- 放涼的白飯較好炒，若是熱飯可先放涼 5 分鐘。
-- 冷飯或煮好的麵條下鍋前先攤開散熱，能減少結塊並讓醬汁更均勻附著。
-storage: 建議現吃；若需保存，冷藏 1 天內回鍋食用。
+- 想要蛋塊明顯，先把炒蛋盛起，用鍋鏟側邊分成一口大小，最後再回鍋。
+- 把洋蔥絲炒到透明再加番茄，這時洋蔥的甜味會融進番茄汁，配一小匙醬油就有味道。
+storage: 若用冷飯，限煮好後 1 小時內已分裝冷藏、未復熱過且未超過 24 小時的白飯。炒至中心達 74°C，這餐吃完，不再復熱。
 substitutions:
 - 可加青蔥增加香氣。
 faqs:
 - question: 番茄會讓炒飯太濕嗎？
-  answer: 番茄下鍋後可多炒 1 分鐘收汁，就不會太濕。
+  answer: 用鍋鏟劃開番茄汁，若汁水立刻淹回去，先敞鍋多煮一下，能短暫看見鍋底再加飯。
 - question: 一定要先炒蛋嗎？
   answer: 先炒蛋可保持顆粒感，也比較不會糊鍋。
-- question: "可以提前準備嗎？"
-  answer: "可以，煮好的主食與配料分開冷藏，食用前再加熱拌合，口感與風味會比混合後久放更好。"
+- question: "番茄皮一炒就捲起來，能先處理嗎？"
+  answer: "先把番茄切成幾瓣，平放在砧板上再切小丁。皮切得短，即使受熱捲起來也不會整條纏住飯粒。"
 relatedIngredients:
 - 白飯
 - 洋蔥
 - 雞蛋
 featured: true
 publishedAt: '2026-06-07'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 火腿丁
 - 起司絲
 - 蔥花
+references:
+- label: 熟飯保存
+  name: 英國食品標準局
+  url: https://www.food.gov.uk/print/pdf/node/4286#page=2
+  note: 熟飯儘速降溫，最好在 1 小時內冷藏。24 小時內吃完，只復熱一次。
+- label: 熟度與復熱
+  name: FoodSafety.gov
+  url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  note: 蛋料理及豬絞肉中心達 71°C，荷包蛋煎到蛋白和蛋黃都凝固。剩食復熱中心達 74°C。
 ---
 
 洋蔥番茄蛋炒飯酸甜開胃，是平日晚餐很順手的炒飯選擇。

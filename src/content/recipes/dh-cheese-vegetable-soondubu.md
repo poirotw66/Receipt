@@ -1,6 +1,7 @@
 ---
 title: 起司野菜鮮菇嫩豆腐煲
-description: 以高麗菜、香菇、嫩豆腐與兩種起司煮成的 2 人份韓式鍋物。
+searchTitle: "起司野菜鮮菇嫩豆腐煲｜高麗菜和鮮香菇煮出甜辣湯底"
+description: "兩人份用 100 克高麗菜和 3 朵鮮香菇，在韓式辣湯中煮到軟嫩。豆腐整匙舀入後沿鍋邊推湯，鋪切達起司和莫札瑞拉，蓋鍋把蛋煮熟。"
 coverImage: /images/recipes/dh-cheese-vegetable-soondubu.webp
 servings: 2
 prepTime: 20
@@ -50,7 +51,7 @@ faqs:
     answer: "善用昆布香菇高湯為底，先以香油小火爆香洋蔥、大蒜與韓式辣粉，再加入高湯燉煮，湯頭甘醇鮮香不輸葷湯。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 嫩豆腐
     amount: "1"

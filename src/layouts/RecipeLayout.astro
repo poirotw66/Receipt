@@ -25,7 +25,7 @@ const eligibleAlternateLocales = indexableRecipeLocales(
 ---
 
 <BaseLayout
-  title={recipe.data.title}
+  title={recipe.data.searchTitle ?? recipe.data.title}
   description={description}
   canonicalPath={canonicalPath}
   ogImage={recipe.data.coverImage}

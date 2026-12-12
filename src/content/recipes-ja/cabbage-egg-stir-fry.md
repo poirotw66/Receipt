@@ -17,7 +17,6 @@ scenarios:
 - お弁当向けのおかず
 - 節約料理
 - 冷蔵庫使い切り
-- 10分でできる料理
 equipment:
 - フライパン
 ingredients:
@@ -72,7 +71,7 @@ relatedIngredients:
 - にんにく
 featured: true
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - ハムの角切り
 - シュレッドチーズ

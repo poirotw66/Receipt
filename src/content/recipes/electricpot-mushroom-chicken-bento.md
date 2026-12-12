@@ -1,7 +1,8 @@
 ---
 title: 電鍋菇菇雞胸便當菜
 slug: electricpot-mushroom-chicken-bento
-description: 雞胸肉與菇類用電鍋一次蒸熟，調味簡單，適合提前分裝成工作日便當。
+searchTitle: "電鍋菇菇雞胸便當菜｜洋蔥墊底，菇和雞肉分層蒸"
+description: "兩份便當用雞胸肉 260 克、菇類 160 克。洋蔥切細鋪在盤底，菇放中間，雞胸厚片攤在上面。蒸熟拌勻後才加鹽試味。"
 coverImage: /images/recipes/electricpot-mushroom-chicken-bento.webp
 servings: 2
 prepTime: 10
@@ -71,7 +72,7 @@ relatedIngredients:
 - 洋蔥
 featured: false
 publishedAt: '2026-06-22'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 杏鮑菇
 - 玉米筍

@@ -16,7 +16,6 @@ category: "Rice & noodles"
 scenarios:
 - Use up the fridge
 - Cooking for one
-- 10-minute meals
 equipment:
 - Skillet
 tags:
@@ -77,7 +76,7 @@ faqs:
   answer: "Yes. Refrigerate the cooked starch and toppings separately, then reheat and combine just before serving for better texture."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 Flexible fried rice for ordinary weeknights.

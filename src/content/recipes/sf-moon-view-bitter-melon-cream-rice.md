@@ -1,6 +1,7 @@
 ---
 title: 苦瓜奶油蛋炒飯
-description: 以苦瓜、雞蛋和少量鮮奶油炒拌熟飯；蛋液炒至完全凝固且中心達 71°C。
+searchTitle: "苦瓜奶油蛋炒飯｜苦瓜汆燙後先炒乾"
+description: "苦瓜刮去白膜切薄片，燙 30 秒瀝乾，再炒 1 到 2 分鐘散去水氣。下飯炒鬆後推到鍋邊，留出位置把鮮奶油蛋液炒熟再拌飯。"
 coverImage: /images/recipes/sf-moon-view-bitter-melon-cream-rice.webp
 servings: 1
 prepTime: 10
@@ -44,7 +45,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-10-02
+updatedAt: 2026-12-12
 references:
   - label: 配方參考
     name: "Bitter Melon with Eggs — The Woks of Life"

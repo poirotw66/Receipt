@@ -1,7 +1,8 @@
 ---
 title: 紅蘿蔔雞胸飯
 slug: carrot-chicken-rice-bowl
-description: 紅蘿蔔雞胸飯把雞胸肉、紅蘿蔔和白飯組成簡單便當，蛋白質充足。
+searchTitle: "紅蘿蔔雞胸飯｜半條紅蘿蔔切多細才容易炒熟？"
+description: "紅蘿蔔切約半公分丁，先炒 2 分鐘，邊緣微軟就推到鍋邊。雞丁在中間攤平煎香，最後沿鍋邊淋醬油收汁，配兩碗白飯。"
 coverImage: /images/recipes/carrot-chicken-rice-bowl.webp
 servings: 2
 prepTime: 8
@@ -20,6 +21,7 @@ scenarios:
 - 電鍋料理
 equipment:
 - 平底鍋
+- 食物溫度計
 ingredients:
 - name: 雞胸肉
   amount: '2'
@@ -54,11 +56,11 @@ steps:
   - "將紅蘿蔔推至鍋邊，下雞丁攤平，中火煎炒 3～4 分鐘至表面金黃。"
   - "全部翻勻，再炒 1～2 分鐘；以食物溫度計確認最厚雞丁中心達 74°C，未達時續炒至達標。"
   - "淋剩餘醬油 1/2 大匙從鍋邊嗆入，大火快炒 30 秒收汁。"
-  - "試味後將雞肉與紅蘿蔔分裝於白飯上；放涼至室溫再蓋便當蓋（避免飯粒濕軟）。"
+  - "試味後將雞肉與紅蘿蔔分裝於白飯上。做便當時分裝淺盒，儘快冷藏。"
 tips:
   - "紅蘿蔔切小一點會比較快熟。"
   - "雞肉煎炒時先攤平，不急著翻動至底面上色；紅蘿蔔切約 0.5 公分丁，才能在雞肉熟透前軟化。"
-storage: 冷藏可保存 2 天，吃之前需充分加熱。
+storage: "飯菜分裝淺盒，最好在 1 小時內冷藏，24 小時內吃完。只復熱一次，確認飯菜中心都達 74°C。"
 substitutions:
 - 雞腿肉
 - 洋蔥
@@ -66,7 +68,7 @@ faqs:
   - question: "可以用電鍋加熱便當嗎？"
     answer: "可以，外鍋加半杯水蒸熱即可。"
   - question: "胡蘿蔔如何煮出自然甜味並去生澀味？"
-    answer: "胡蘿蔔切細絲後先以少許油中小火煸炒 2～3 分鐘，胡蘿蔔素遇油釋放後甜味大增且口感軟化，再與雞肉一同燜煮更入味。"
+    answer: "紅蘿蔔切約半公分丁，先用油炒 2 分鐘至邊緣略軟。推到鍋邊讓出位置煎雞丁，最後再翻勻。"
 
 relatedIngredients:
 - 雞胸肉
@@ -74,7 +76,7 @@ relatedIngredients:
 - 白飯
 featured: false
 publishedAt: '2026-05-29'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 杏鮑菇
 - 玉米筍

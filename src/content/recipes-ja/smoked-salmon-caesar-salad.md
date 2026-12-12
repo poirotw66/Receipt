@@ -15,7 +15,6 @@ carbs: 10
 category: "家庭料理"
 scenarios:
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - 小さなボウル
 tags:
@@ -70,7 +69,7 @@ steps:
 storage: できたてに。魚は翌日になると風味が落ちます。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 
 スモークサーモンシーザーサラダは夏や火を使いたくない昼食にぴったりです。

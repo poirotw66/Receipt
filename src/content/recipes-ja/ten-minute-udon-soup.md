@@ -1,7 +1,7 @@
 ---
 recipeId: ten-minute-udon-soup
-title: 10分うどんスープ
-description: うどんをかつお出汁ベースのスープで茹で、シンプルな具で温まる麺料理。10分で完成。
+title: かつおだしのうどん
+description: 用意したかつおだしで作る温かいうどん。下準備を含めて約13分です。
 coverImage: /images/recipes/ten-minute-udon-soup.webp
 servings: 1
 prepTime: 5
@@ -15,7 +15,6 @@ carbs: 62
 category: "ご飯・麺"
 scenarios:
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - 鍋
 tags:
@@ -68,7 +67,7 @@ faqs:
   answer: "粗熱を早く取り、密閉して冷蔵してください。翌日は十分に温め、葉物は食べる直前に加えます。"
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 寒い日に手早く温かい麺が食べたいときの定番です。

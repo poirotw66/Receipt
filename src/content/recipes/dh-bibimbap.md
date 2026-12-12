@@ -1,6 +1,7 @@
 ---
 title: 石燒拌飯
-description: 兩人份石燒拌飯：牛肉與蔬菜分開處理，再以石鍋烘出鍋巴；沒有石鍋也能用一般碗盛裝。
+searchTitle: "石燒拌飯｜牛肉和蔬菜分區鋪，鍋巴怎麼判斷？"
+description: "石鍋內壁刷一大匙芝麻油，鋪熱飯、炒熟的牛肉、蔬菜和煎蛋。中火約 3 至 5 分鐘，聽見滋滋聲又聞到烤米香就離火，再加韓國辣醬拌開。"
 coverImage: /images/recipes/dh-bibimbap.webp
 servings: 2
 prepTime: 20
@@ -57,7 +58,7 @@ faqs:
     answer: 以本食譜的 3～5 分鐘作為估計，並留意鍋底開始滋滋作響、出現烤米香時離火；鍋具與爐火會影響所需時間，持續加熱可能燒焦。
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 白米
     amount: '150'

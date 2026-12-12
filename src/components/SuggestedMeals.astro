@@ -1,0 +1,88 @@
+<section class="section section--soft" hidden id="suggested-meals" aria-labelledby="suggested-title">
+  <div class="container">
+    <p class="eyebrow">我的食譜</p>
+    <h2 id="suggested-title">下一餐，換個做法</h2>
+    <div class="choices">
+      <label><input type="checkbox" /> 15 分鐘內</label>
+      <button type="button" class="chip">換一批</button>
+    </div>
+    <p role="status"></p>
+    <div class="ideas"></div>
+    <small>只在這個瀏覽器比對主食材。可在「我的食譜」管理收藏與最近瀏覽。</small>
+  </div>
+</section>
+<script>
+  import { libraryKey, readLibrary } from "../lib/recipe-library.js";
+  import { suggestMeals } from "../lib/suggest-meals.js";
+  const area = document.querySelector<HTMLElement>("#suggested-meals");
+  if (area) {
+    const root = area;
+    const list = root.querySelector(".ideas")!;
+    const quick = root.querySelector("input")!;
+    const more = root.querySelector("button")!;
+    const status = root.querySelector("p[role]")!;
+    let catalog: Parameters<typeof suggestMeals>[0] | undefined;
+    let page = 0;
+    function draw() {
+      if (!catalog) return;
+      let state;
+      try { state = readLibrary(localStorage.getItem(libraryKey)); }
+      catch { root.hidden = true; return; }
+      const ranked = suggestMeals(catalog, state, quick.checked ? 15 : Infinity);
+      root.hidden = !ranked.length && (!quick.checked || !suggestMeals(catalog,state).length);
+      list.replaceChildren();
+      more.hidden = ranked.length <= 3;
+      if (page * 3 >= ranked.length) page = 0;
+      status.textContent = ranked.length ? "第 " + (page+1) + " 批，共 " + ranked.length + " 道符合偏好的料理" : "暫時沒有快手選擇，取消 15 分鐘限制試試。";
+      for (const {meal,reason} of ranked.slice(page*3,page*3+3)) {
+        const link = document.createElement("a");
+        link.href = "/recipes/" + meal.slug + "/";
+        const img = document.createElement("img");
+        img.src = "/thumbs/" + meal.slug + ".webp";
+        img.alt = "";
+        img.loading = "lazy";
+        const body = document.createElement("span");
+        const title = document.createElement("strong");
+        title.textContent = meal.title;
+        const why = document.createElement("small");
+        why.textContent = reason;
+        body.append(title, meal.minutes + " 分鐘 · " + meal.tool, why);
+        link.append(img,body);
+        list.append(link);
+      }
+    }
+    async function refresh() {
+      page = 0;
+      try {
+        const state = readLibrary(localStorage.getItem(libraryKey));
+        if (!state.saved.length && (state.paused || !state.recent.length)) { root.hidden = true; list.replaceChildren(); return; }
+        if (!catalog) {
+          const response = await fetch("/recipe-library.json");
+          if (!response.ok) return;
+          catalog = await response.json();
+        }
+        draw();
+      } catch { root.hidden = true; }
+    }
+    quick.onchange = () => { page = 0; draw(); };
+    more.onclick = () => { page++; draw(); };
+    window.addEventListener("library-change", refresh);
+    window.addEventListener("pageshow", e => { if (e.persisted) refresh(); });
+    window.addEventListener("storage", e => { if (!e.key || e.key === libraryKey) refresh(); });
+    refresh();
+  }
+</script>
+<style>
+  [hidden] { display: none; }
+  .choices, .choices label { display:flex; align-items:center; gap:.65rem; min-height:44px; }
+  .choices { justify-content:space-between; margin-top:.6rem; }
+  input { accent-color:var(--scallion-deep); width:1.2rem; height:1.2rem; }
+  .ideas { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin:1rem 0; }
+  .ideas :global(a) { display:flex; align-items:center; gap:.9rem; padding:.75rem; border-radius:14px; background:#fffdfa; color:inherit; text-decoration:none; border:1px solid var(--caramel-line); font-size:.9rem; }
+  .ideas :global(a:hover strong) { text-decoration:underline; }
+  .ideas :global(img) { width:30%; aspect-ratio:1; object-fit:cover; border-radius:10px; }
+  .ideas :global(strong), .ideas :global(small) { display:block; color:var(--scallion-deep); }
+  .ideas :global(strong) { font-size:1.08rem; }
+  .ideas :global(small) { font-size:.85rem; margin-top:.3rem; }
+  @media(max-width:900px){.ideas { grid-template-columns:1fr; gap:.5rem; } .ideas :global(img) { max-width:86px; }}
+</style>

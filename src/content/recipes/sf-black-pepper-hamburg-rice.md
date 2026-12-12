@@ -1,6 +1,7 @@
 ---
 title: 黑胡椒漢堡排飯
-description: 牛絞肉做成薄肉餅，以溫度計確認熟度；搭配黑胡椒醬炒飯與全熟蛋。使用預先煮熟的白飯，煮飯時間另計。
+searchTitle: "黑胡椒漢堡排飯｜牛絞肉捏多厚？同鍋煎蛋再炒飯"
+description: "牛絞肉整形成 1.5 公分厚的肉餅，中火煎上色再轉中小火煎熟。同鍋煎荷包蛋後，用黑胡椒醬和辣椒碎炒飯，撒起司再疊肉餅和蛋。"
 coverImage: /images/recipes/sf-black-pepper-hamburg-rice.webp
 servings: 1
 prepTime: 12
@@ -45,7 +46,7 @@ faqs:
     answer: "洋蔥碎以奶油小火炒軟，加入粗粒黑胡椒炒香，倒入牛排醬、醬油與高湯小火濃縮，最後加少許奶油乳化增加光澤。"
 featured: false
 publishedAt: '2026-06-09'
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 牛絞肉
   amount: '150'

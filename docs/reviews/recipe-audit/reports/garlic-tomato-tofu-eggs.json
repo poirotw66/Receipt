@@ -1,8 +1,9 @@
 {
   "slug": "garlic-tomato-tofu-eggs",
   "title": "蒜香番茄豆腐炒蛋",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "revision_note": "添加番茄偏乾時的做法，區分番茄出水和鍋底缺汁。"
 }

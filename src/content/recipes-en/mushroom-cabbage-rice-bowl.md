@@ -15,7 +15,6 @@ carbs: 65
 category: "Rice & noodles"
 scenarios:
 - Budget-friendly meals
-- 10-minute meals
 equipment:
 - Skillet
 ingredients:
@@ -73,7 +72,7 @@ relatedIngredients:
 - 白飯
 featured: false
 publishedAt: '2026-06-09'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - Shredded pork
 - Shrimp

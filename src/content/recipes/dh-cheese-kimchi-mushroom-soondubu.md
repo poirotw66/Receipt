@@ -1,6 +1,7 @@
 ---
 title: 起司泡菜鮮菇嫩豆腐煲
-description: 以韓式泡菜、香菇、嫩豆腐與兩種起司煮成的 2 人份鍋物。
+searchTitle: "起司泡菜鮮菇嫩豆腐煲｜泡菜和香菇要先煮多久？"
+description: "高湯 400 毫升配 100 克泡菜和 3 朵鮮香菇，蓋鍋煮 5 至 8 分鐘。等菇片柔軟、湯喝得到泡菜酸味，再大塊舀入豆腐，鋪兩種起司和蛋煮熟。"
 coverImage: /images/recipes/dh-cheese-kimchi-mushroom-soondubu.webp
 servings: 2
 prepTime: 20
@@ -50,7 +51,7 @@ faqs:
     answer: "泡菜提供酸香與辣勁，起司則提供溫潤奶香與鹹厚感。在湯滾起鍋前放上一片切達或莫札瑞拉起司，酸辣瞬時轉為柔順。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 嫩豆腐
     amount: "1"

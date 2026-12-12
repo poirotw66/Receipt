@@ -1,6 +1,7 @@
 ---
 title: 吃光光起司蛋雞肉飯
-description: "雞胸肉、花椰菜、雞蛋與切達起司拌炒熟白飯；雞肉以中心 74°C 確認熟度。"
+searchTitle: "吃光光起司蛋雞肉飯｜雞肉、花椰菜、蛋和起司的下鍋順序"
+description: "雞胸切約 1.5 公分丁，先炒熟盛出。花椰菜炒軟後加飯，把飯推到鍋邊另炒蛋。等蛋液凝固再拌勻，最後放回雞丁、拌入切達起司。"
 coverImage: /images/recipes/sf-cheesy-chicken-egg-rice.webp
 servings: 1
 prepTime: 12
@@ -43,7 +44,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 雞胸肉
     amount: "150"

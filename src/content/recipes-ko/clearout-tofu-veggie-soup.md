@@ -5,8 +5,8 @@ description: 두부에 양배추와 당근을 넣어 맑게 끓여 간단한 양
 coverImage: /images/recipes/clearout-tofu-veggie-soup.webp
 servings: 1
 prepTime: 8
-cookTime: 12
-totalTime: 20
+cookTime: 18
+totalTime: 26
 difficulty: 쉬움
 calories: 160
 protein: 12
@@ -15,7 +15,6 @@ carbs: 10
 category: "국·탕"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 냄비
 tags:
@@ -74,7 +73,7 @@ faqs:
   answer: "가능합니다. 빠르게 식혀 밀폐 냉장하고 다음 날 충분히 데우세요. 잎채소는 먹기 직전에 넣습니다."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 두부 채소 맑은 국은 맑고 달큰해 평일 저녁에 손쉽게 끓이기 좋습니다.

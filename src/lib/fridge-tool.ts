@@ -1,9 +1,7 @@
-import { getCollection } from "astro:content";
 import type { Locale } from "./i18n";
 import { defaultLocale, localePath, t } from "./i18n";
-import { preferenceDefinitions } from "./fridge.js";
+import { preferenceDefinitions, indexFridgeRecipes } from "./fridge.js";
 import {
-  getIngredientByName,
   getIngredientLabel,
   ingredientItems,
   type IngredientItem
@@ -12,67 +10,26 @@ import { listRecipesForLocale } from "./recipe-locale";
 
 const quickIngredientSlugs = ["egg", "tofu", "tomato", "chicken-breast", "cabbage", "mushroom"] as const;
 
-export function resolveIngredientNameToSlug(name: string): string | undefined {
-  const trimmed = name.trim();
-  if (!trimmed) {
-    return undefined;
-  }
-
-  const direct = getIngredientByName(trimmed);
-  if (direct) {
-    return direct.slug;
-  }
-
-  const byLabel = ingredientItems.find((item) =>
-    Object.values(item.labels ?? {}).some((label) => label === trimmed)
-  );
-  return byLabel?.slug;
-}
-
-export function recipeIngredientSlugs(ingredientNames: string[]): string[] {
-  const slugs: string[] = [];
-  for (const name of ingredientNames) {
-    const slug = resolveIngredientNameToSlug(name);
-    if (slug && !slugs.includes(slug)) {
-      slugs.push(slug);
-    }
-  }
-  return slugs;
-}
-
 export function buildLocalizedFridgeIngredients(locale: Locale) {
   return ingredientItems.map((item) => {
     const label = getIngredientLabel(item, locale);
-    const aliases =
-      locale === defaultLocale
-        ? item.aliases
-        : item.aliases.filter((alias) => alias !== item.name);
-
     return {
       slug: item.slug,
       name: label,
-      aliases: [label, ...aliases].filter((value, index, array) => array.indexOf(value) === index)
+      aliases: [...new Set([item.name, ...item.aliases, ...Object.values(item.labels ?? {})])]
     };
   });
 }
 
 function preferenceConfigForLocale(locale: Locale) {
-  const isZh = locale === defaultLocale;
   return {
-    quick: {
-      maxTime: 15,
-      scenarios: isZh ? ["10 分鐘料理"] : ["10-minute meals", "10 分鐘料理"]
-    },
+    quick: { maxTime: locale === defaultLocale ? 10 : 15 },
     protein: {
       minProtein: 20,
-      scenarios: isZh ? ["高蛋白料理"] : ["High-protein meals", "高蛋白料理"]
+      scenarios: ["高蛋白料理", "High-protein meals", "高たんぱく料理", "고단백 요리"]
     },
-    electricPot: {
-      equipment: isZh ? ["電鍋"] : ["Rice cooker", "電鍋"]
-    },
-    airFryer: {
-      equipment: isZh ? ["氣炸鍋"] : ["Air fryer", "氣炸鍋"]
-    }
+    electricPot: { equipment: ["電鍋", "Rice cooker", "炊飯器", "밥솥"] },
+    airFryer: { equipment: ["氣炸鍋", "Air fryer", "エアフライヤー", "ノンフライヤー", "에어프라이어"] }
   };
 }
 
@@ -88,13 +45,18 @@ export async function buildFridgeToolPayload(locale: Locale) {
     slug: recipe.slug,
     title: recipe.data.title,
     coverImage: recipe.data.coverImage,
-    description: recipe.data.description,
     totalTime: recipe.data.totalTime,
     protein: recipe.data.protein ?? 0,
     difficulty: recipe.data.difficulty,
     equipment: recipe.data.equipment,
     scenarios: recipe.data.scenarios,
-    ingredientSlugs: recipeIngredientSlugs(recipe.data.ingredients.map((item) => item.name))
+    ingredients: [...new Set([
+      ...recipe.data.ingredients.map(item => item.name),
+      // Some recipes list defining ingredients with the pantry items.
+      ...recipe.data.seasonings.map(item => item.name).filter(name =>
+        /松露|起司|雞蛋|牛奶|鮮奶油|優格|菇類|紅蘿蔔|^番茄$|cheese|truffle|^eggs?$|^milk$|heavy cream|yogurt|mushroom|carrot|^tomato$|トリュフ|チーズ|牛乳|生クリーム|ヨーグルト|^卵$|きのこ|にんじん|^トマト$|트러플|치즈|^계란$|우유|생크림|요거트|버섯|당근|^토마토$/i.test(name)
+      )
+    ])]
   }));
 
   const preferences = preferenceDefinitions.map((item) => ({
@@ -105,13 +67,16 @@ export async function buildFridgeToolPayload(locale: Locale) {
   return {
     locale,
     recipeBasePath: localePath(locale, "/recipes").replace(/\/$/, ""),
-    ingredients: localizedIngredients,
-    slugToName: Object.fromEntries(localizedIngredients.map((item) => [item.slug, item.name])),
-    recipes: recipeSummaries,
+    ...indexFridgeRecipes(localizedIngredients, recipeSummaries),
     preferences,
     preferenceConfig: preferenceConfigForLocale(locale),
     quickIngredients,
     strings: {
+      count: t(locale, "fridge.count"),
+      filteredOut: t(locale, "fridge.filteredOut"),
+      saveError: t(locale, "fridge.saveError"),
+      saved: t(locale, "fridge.saved"),
+      removed: t(locale, "fridge.removed"),
       minutes: t(locale, "fridge.minutes"),
       protein: t(locale, "fridge.protein"),
       matched: t(locale, "fridge.matched"),

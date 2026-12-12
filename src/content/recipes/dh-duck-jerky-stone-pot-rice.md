@@ -1,6 +1,7 @@
 ---
 title: 鴨賞石鍋飯
-description: 白飯鋪上鴨賞、高麗菜與青蔥後放入石鍋加熱至鍋巴，份量為 1 人份。
+searchTitle: "鴨賞石鍋飯｜高麗菜先燙再炒，鴨賞切薄片"
+description: "100 克高麗菜切絲汆燙 1 分鐘，瀝乾再炒，加入薄切鴨賞和青蔥快炒。把配料鋪到熱飯上，中火加熱石鍋約 4 至 6 分鐘，烘出金黃鍋巴。"
 coverImage: /images/recipes/dh-duck-jerky-stone-pot-rice.webp
 servings: 1
 prepTime: 20
@@ -48,7 +49,7 @@ faqs:
     answer: "蒜苗、洋蔥絲與清炒高麗菜最為對味，辛香清甜能中和鴨肉油脂，使整鍋拌飯多層次而不顯膩口。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 白米
     amount: "150"

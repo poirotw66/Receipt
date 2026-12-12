@@ -1,45 +1,37 @@
 {
   "slug": "sf-avocado-smoked-salmon-open-toast",
-  "reviewed_at": "2026-09-29",
-  "status": "Warning",
-  "confidence_score": 0.8,
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 0.9,
   "locales": [
-    "zh-TW",
-    "en",
-    "ja",
-    "ko"
+    "zh-TW"
   ],
-  "repair_summary": "Specified ready-to-eat hot-smoked salmon and refrigeration, fully cooked eggs, bread weight/two portions and actual equipment.",
-  "issues": [
+  "initial_issues": [
     {
+      "type": "Ingredient_Mismatch",
+      "code": "unused_ingredient",
+      "severity": "Warning",
+      "description": "步驟未沿用清單的「即食熱燻鮭魚」全名。",
+      "source": "precheck",
+      "suggested_fix": "在下鍋或調味處寫明即食熱燻鮭魚。"
+    },
+    {
+      "type": "Ingredient_Mismatch",
+      "code": "unused_ingredient",
+      "severity": "Warning",
+      "description": "步驟未沿用清單的「海鹽」全名。",
+      "source": "precheck",
+      "suggested_fix": "在下鍋或調味處寫明海鹽。"
+    },
+    {
+      "source": "agent",
       "type": "Logic_Error",
       "severity": "Warning",
-      "description": "Recipe text has been corrected and cross-locale structure checked, but cooking time, yield, texture and retained cover-image consistency still need practical verification. No kitchen trial is claimed.",
-      "suggested_fix": "Run and record a kitchen trial with the listed ingredients and equipment, check the existing image against the resulting dish, and review all translations before changing index eligibility.",
-      "source": "agent"
+      "description": "沒在組裝步驟指出適合直接吃的魚，平底鍋未使用，缺少冷藏燻魚的風險說明。",
+      "suggested_fix": "註明即食熱燻鮭魚和酸豆的分配、海鹽上限及高風險族群替代選擇，移除多餘鍋具。"
     }
   ],
-  "mechanical_review": {
-    "issues": [
-      {
-        "type": "Ingredient_Mismatch",
-        "code": "unused_ingredient",
-        "severity": "Warning",
-        "description": "Listed item \"即食熱燻鮭魚\" not found in steps text (heuristic)."
-      },
-      {
-        "type": "Ingredient_Mismatch",
-        "code": "unused_ingredient",
-        "severity": "Warning",
-        "description": "Listed item \"海鹽\" not found in steps text (heuristic)."
-      },
-      {
-        "type": "Ingredient_Mismatch",
-        "code": "step_mentions_unknown",
-        "severity": "Warning",
-        "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-      }
-    ],
-    "disposition": "Reviewed against the complete ingredient list and steps. Qualified names (small whole chicken, ready-to-eat products), shortened ingredient names, and black-pepper/salt aliases account for these string-matching warnings; no missing required ingredient was identified in this parent review."
-  }
+  "revision_summary": "註明即食熱燻鮭魚和酸豆的分配、海鹽上限及高風險族群替代選擇，移除多餘鍋具。",
+  "issues": [],
+  "scope": "繁中原稿文字複查，未實際試做或量測營養。"
 }

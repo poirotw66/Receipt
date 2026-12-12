@@ -1,6 +1,7 @@
 ---
 title: 水牛城辣烤雞翅
-description: 雞翅以烤箱烤熟後拌入奶油辣醬；雞肉最厚處須達 74°C。
+searchTitle: "水牛城辣烤雞翅｜230°C烤多久？奶油辣醬最後再拌"
+description: "雞翅擦乾後在網架上單層排開，烤 20 分鐘翻面，再烤約 15 到 20 分鐘。最厚處中心達 74°C 再放進乾淨大碗，拌上小火調好的蒜香奶油辣醬。"
 coverImage: /images/recipes/sf-buffalo-chicken-wings.webp
 servings: 2
 prepTime: 10
@@ -43,7 +44,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-09-29
+updatedAt: "2026-12-12"
 ingredients:
   - name: 雞翅
     amount: "500"

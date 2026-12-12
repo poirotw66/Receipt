@@ -1,6 +1,7 @@
 ---
 title: 舒肥雞藜麥花椰米碗
-description: 以包裝標示可即食的熟舒肥雞，搭配藜麥、花椰菜米與玉米；未開封雞肉依包裝保存。
+searchTitle: "舒肥雞藜麥花椰米碗｜藜麥和花椰米分開煮"
+description: "藜麥加 100 毫升水，小火加蓋煮約 15 分鐘。花椰菜米另和熟玉米炒軟，配上全熟即食舒肥雞切片，最後淋檸檬優格醬。"
 coverImage: /images/recipes/sf-sous-vide-chicken-quinoa-cauliflower-rice.webp
 servings: 1
 prepTime: 10
@@ -43,7 +44,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-09-29
+updatedAt: 2026-12-12
 references:
   - label: 配方參考
     name: "Chicken & Quinoa Bowl — Feel Good Foodie"

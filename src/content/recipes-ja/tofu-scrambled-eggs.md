@@ -15,7 +15,6 @@ carbs: 10
 category: "家庭料理"
 scenarios:
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - フライパン
 ingredients:
@@ -75,7 +74,7 @@ relatedIngredients:
 - 青ねぎ
 featured: true
 publishedAt: '2026-05-20'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - ハムの角切り
 - シュレッドチーズ

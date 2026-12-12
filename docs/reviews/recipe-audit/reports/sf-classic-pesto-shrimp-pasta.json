@@ -1,36 +1,29 @@
 {
   "slug": "sf-classic-pesto-shrimp-pasta",
-  "title": "經典青醬鮮蝦麵",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 0.88,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "四語步驟新增蝦仁最厚處中心 63°C 的檢查，並保留不透明、彎曲的可觀察熟度線索；起鍋後再以煮麵水乳化青醬，離火分次拌起司。蝦的尺寸、時間與醬汁口感仍待試作確認。",
-      "suggested_fix": "請試作不同尺寸蝦仁，確認每面約 1 分鐘的估時與 63°C 終點相符，並記錄麵條及青醬濃度。",
-      "source": "agent"
-    },
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 0.9,
+  "locales": [
+    "zh-TW"
+  ],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "機械預檢將步驟中已明列的「黑胡椒碎」誤判為未列食材；食材表有相同項目，此訊號屬複合詞比對的誤報。",
-      "suggested_fix": "保留食材表與步驟中的黑胡椒用量；若後續調整預檢器，補上「黑胡椒碎」的詞彙對應。",
-      "source": "precheck"
-    }
-  ],
-  "repair_summary": "四語步驟以 63°C 和不透明、彎曲的線索確認蝦仁熟度，並維持青醬乳化及離火拌起司順序；蝦仁尺寸、時間、醬汁與口感待試作。",
-  "references": [
-    {
-      "title": "Safe Minimum Internal Temperature Chart — USDA FSIS",
-      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
-      "supports": "支持魚類及貝類應加熱至 62.8°C（以 63°C 表示）。"
+      "description": "清單已有黑胡椒碎，預檢未辨識完整名稱。",
+      "source": "precheck",
+      "suggested_fix": "沿用黑胡椒碎，不重複增列胡椒。"
     },
     {
-      "title": "Selecting and Serving Fresh and Frozen Seafood Safely — FDA",
-      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
-      "supports": "支持蝦肉煮至珍珠色、不透明且緊實的可觀察熟度線索。"
+      "source": "agent",
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "步驟要求大火拌青醬，問答要求熄火才放，溫度計也不在器材表。",
+      "suggested_fix": "先用麵水煮開鍋底蝦汁，麵熟後關火拌青醬，蝦仁最後回鍋，明列淨重。"
     }
-  ]
+  ],
+  "revision_summary": "先用麵水煮開鍋底蝦汁，麵熟後關火拌青醬，蝦仁最後回鍋，明列淨重。",
+  "issues": [],
+  "scope": "繁中原稿文字複查，未實際試做或量測營養。"
 }

@@ -1,7 +1,8 @@
 ---
 title: 電鍋雞胸便當菜
 slug: steamed-chicken-bento
-description: 電鍋蒸雞胸便當菜一人份，30 分鐘可分裝帶走，適合工作日準備高蛋白便當。
+searchTitle: "電鍋雞胸便當菜｜兩片雞胸怎麼排、外鍋放多少水？"
+description: "耐熱盤底鋪青花菜和鴻喜菇，雞胸留縫平放，外鍋加一杯水。開關跳起後燜 5 分鐘，量最厚處中心達 74°C 再切片分兩盒。"
 coverImage: /images/recipes/steamed-chicken-bento.webp
 servings: 2
 prepTime: 8
@@ -76,7 +77,7 @@ relatedIngredients:
 - 青花菜
 featured: true
 publishedAt: '2026-05-27'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 杏鮑菇
 - 玉米筍

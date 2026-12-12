@@ -1,6 +1,7 @@
 ---
 title: 蜂蜜蒜香韓式炸雞
-description: 去骨雞腿肉裹粉油炸至中心 74°C，再與蜂蜜蒜味醬拌勻。
+searchTitle: "蜂蜜蒜香韓式炸雞｜蜂蜜蒜味醬怎麼拌才保留脆皮？"
+description: "去骨雞腿用鹽和胡椒冷藏醃 30 分鐘，芝麻油留著炒洋蔥和蔥段。等 3 大匙蜂蜜蒜味醬煮到微稠，關火再放入炸雞快速翻拌。"
 coverImage: /images/recipes/dh-honey-garlic-korean-fried-chicken.webp
 servings: 2
 prepTime: 30
@@ -49,7 +50,7 @@ faqs:
     answer: 分批油炸並在關火後才拌醬；醬汁最好等到上桌前再與雞肉混合。
 featured: false
 publishedAt: 2026-06-03
-updatedAt: 2026-09-29
+updatedAt: "2026-12-12"
 ingredients:
   - name: 去骨雞腿肉
     amount: "250"

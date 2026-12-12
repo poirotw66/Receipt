@@ -1,0 +1,76 @@
+---
+import { getEntry } from "astro:content";
+import guides from "../../data/kitchen-guides.json";
+import StaticArticleLayout from "../../layouts/StaticArticleLayout.astro";
+
+const path = "/guides/cabbage-five-meals/";
+const guide = guides.find(item => item.path === path)!;
+const notes: Record<string, string> = {
+  "bento-stir-fried-cabbage": "先挑大片外葉，葉片撕大塊、厚梗斜切。當便當配菜，另外配飯和主菜。",
+  "garlic-beef-cabbage-stirfry": "中層厚葉切成一口大小，牛肉先炒好盛出，菜梗軟了再合炒，配飯吃。",
+  "budget-cabbage-noodle-soup": "把大小不一的葉片切成相近的寬度，先煮菜再下麵。這一餐用掉一份麵和一根蔥。",
+  "clearout-tofu-veggie-soup": "厚梗切薄片和紅蘿蔔一起煮，最後才下豆腐。當配湯，可搭前一餐剩下的主食。",
+  "fridge-bottom-soup-noodles": "菜心附近的小片嫩葉切絲，用另一份麵，加一顆蛋做成蛋花湯麵。"
+};
+const meals = await Promise.all(guide.recipes.map(async slug => {
+  const data = (await getEntry("recipes", slug))?.data;
+  const cabbage = data?.ingredients.find(item => item.name === "高麗菜");
+  if (!data || data.servings !== 1 || !cabbage || !["克", "公克"].includes(cabbage.unit) ||
+      !Number.isSafeInteger(Number(cabbage.amount)) || Number(cabbage.amount) <= 0 || !notes[slug]) {
+    throw new Error("請核對單人份高麗菜用量及料理說明 " + slug);
+  }
+  return { slug, title: data.title, grams: Number(cabbage.amount) };
+}));
+const total = meals.reduce((sum, meal) => sum + meal.grams, 0);
+---
+<StaticArticleLayout
+  title={guide.title}
+  description={`一人份的五道菜共用 ${total} 公克高麗菜。先去掉硬芯和受損外葉再秤，看看手上的菜夠做哪幾餐。這份安排包含配菜和湯，主食可以另外搭配。`}
+  canonicalPath={path}
+  alternateLocales={["zh-TW"]}
+  eyebrow="一人份菜單"
+  updatedAt="2026-12-12"
+>
+  <section>
+    <h2>買菜前，先算家裡有多少</h2>
+    <p>除了高麗菜，準備牛肉 120 公克、豆腐半盒、紅蘿蔔三分之一根、雞蛋一顆、麵條兩份、青蔥兩根和蒜頭六瓣。油、鹽、醬油與白胡椒先看看家裡有沒有。</p>
+    <form class="weigh" data-total={total} hidden>
+      <label for="weight">手邊的高麗菜淨重（公克）</label>
+      <input id="weight" type="number" min="0" step="1" required value={total} />
+      <button class="button" type="submit">算算還差多少</button>
+      <output for="weight" aria-live="polite"></output>
+    </form>
+    <p>如果只有 310 公克，選第 3、4、5 餐就剛好。葉片不用一次切完，照每餐份量取用即可。</p>
+  </section>
+  {meals.map((meal, index) => (
+    <section>
+      <h2>第 {index + 1} 餐 · <a href={`/recipes/${meal.slug}/`}>{meal.title}</a></h2>
+      <p><strong>高麗菜 {meal.grams} 公克</strong>　{notes[meal.slug]}</p>
+    </section>
+  ))}
+  <section>
+    <h2>還剩幾片菜葉？</h2>
+    <p>有蛋就試試快炒，還剩半盒豆腐也能煮湯。按下去會先帶入高麗菜、雞蛋與豆腐，拿掉手邊沒有的食材就能重新配菜。</p>
+    <a class="button note" rel="nofollow" href="/tools/fridge-recipe/?ingredients=高麗菜,雞蛋,豆腐#fridge-results">用剩料找下一餐</a>
+  </section>
+  <p>查看<a href="/ingredients/cabbage/">高麗菜</a>、<a href="/ingredients/beef/">牛肉</a>、<a href="/ingredients/tofu/">豆腐</a>的保存方式和其他料理。</p>
+  <p class="caption"><a href="/about/" rel="author">Bloom Kitchen</a> 編寫，AI 協助整理。<a href="/editorial/">編輯與試做原則</a> · <a href="/contact/">回報問題</a></p>
+</StaticArticleLayout>
+<script>
+  const form = document.querySelector<HTMLFormElement>(".weigh")!;
+  const weight = form.querySelector("input")!;
+  const result = form.querySelector("output")!;
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    const rest = weight.valueAsNumber - Number(form.dataset.total);
+    result.value = rest < 0 ? `五餐還差 ${-rest} 公克。` : rest > 0 ? `五餐後還剩 ${rest} 公克。` : "剛好夠做五餐。";
+  });
+  weight.addEventListener("input", () => { result.value = ""; });
+  form.hidden = false;
+</script>
+<style>
+  .weigh:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); background: var(--note); padding: var(--space-4); border-radius: var(--radius-md); margin: var(--space-4) 0; }
+  label, output { flex-basis: 100%; color: var(--scallion-deep); font-weight: 600; }
+  input { width: 8rem; max-width: 100%; font: inherit; padding: var(--space-2); border: 1px solid var(--caramel-line); border-radius: var(--radius-sm); }
+  output:empty { display: none; }
+</style>

@@ -1,6 +1,7 @@
 ---
 title: 肉桂蜜桃派
-description: 使用兩片解凍派皮與新鮮蜜桃，做成一個約 20 公分的雙層派。果汁以玉米澱粉收稠，完全放涼後再切六片。
+searchTitle: "肉桂蜜桃派｜雙層派切開不流餡的關鍵"
+description: "500 克蜜桃拌入 20 克玉米澱粉，烤到排氣口持續冒泡至少 5 分鐘。出爐後先散熱再冷藏，至少留 2 小時讓內餡完全冷卻定型。"
 coverImage: /images/recipes/sf-country-cinnamon-peach-pie.webp
 servings: 6
 prepTime: 25
@@ -62,7 +63,7 @@ faqs:
     answer: "派皮頂層刷少許蛋液上色，若烘烤過半時頂層顏色已夠深，可鬆鬆蓋上一張鋁箔紙防焦，並將烤盤移至烤箱中下層。"
 featured: false
 publishedAt: '2026-06-09'
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 新鮮蜜桃（去皮、去核後）
   amount: '500'

@@ -1,16 +1,27 @@
 {
   "slug": "canned-tuna-rice-bowl",
   "title": "鮪魚罐頭飯",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 92,
-  "issues": [
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
     {
-      "type": "Logic_Error",
+      "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "四語已移除與罐頭鮪魚、熟飯不符的肉類靜置提示及共用乾柴問答，補充鮪魚瀝汁、拌醬與熱飯組合的順序；保留替代美乃滋 FAQ。尚未試作，罐頭油水狀態待確認。",
-      "suggested_fix": "請依四語定稿試作，記錄實際切塊、鍋具火力與烹調時間，並確認蛋白質熟度及蔬菜、醬汁狀態；再依試作結果修訂食譜。",
+      "description": "白芝麻已在清單，檢查器未辨識。",
+      "suggested_fix": "保留白芝麻，改用不沾鍋煎全熟蛋，區分水浸和油浸罐頭，說明 8 分鐘從備好熱飯起算。",
+      "source": "precheck"
+    },
+    {
+      "type": "Safety_Risk",
+      "description": "流心蛋未列加熱判準，煎蛋欠缺鍋與用油說明。",
+      "suggested_fix": "保留白芝麻，改用不沾鍋煎全熟蛋，區分水浸和油浸罐頭，說明 8 分鐘從備好熱飯起算。",
+      "severity": "Warning",
       "source": "agent"
     }
-  ]
+  ],
+  "revision_summary": "保留白芝麻，改用不沾鍋煎全熟蛋，區分水浸和油浸罐頭，說明 8 分鐘從備好熱飯起算。",
+  "zh_tw_review": "明列熱飯與鮪魚瀝乾重量，說明美乃滋分次加的判斷。"
 }

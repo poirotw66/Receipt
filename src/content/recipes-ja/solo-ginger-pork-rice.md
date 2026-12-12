@@ -15,7 +15,6 @@ carbs: 52
 category: "ご飯・麺"
 scenarios:
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - フライパン
 tags:
@@ -68,7 +67,7 @@ faqs:
   answer: "煮汁が濃くなり、ひき肉に絡んだら火を止めます。鍋底が乾くまで煮詰めず、煮汁ごとご飯にかけます。"
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 
 しょうが細切り肉そぼろ丼は、一人暮らしの定番丼のひとつです。

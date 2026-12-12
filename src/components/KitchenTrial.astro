@@ -1,0 +1,48 @@
+---
+import trials from "../data/kitchen-trials.json";
+import type { CollectionEntry } from "astro:content";
+interface Props { recipe: CollectionEntry<"recipes"> }
+const {recipe: {slug, data}} = Astro.props;
+const [question, observation] = trials[slug as keyof typeof trials];
+const fields = ["試做日期", "鍋具、內徑與火力", "實際份數與成品重量", ...[...data.ingredients,...data.seasonings].map(i => i.name + "實際用量"), "備料時間", ...data.steps.map((_,i) => "步驟 " + (i+1) + " 耗時與變動"), "總耗時（含等待）", "觀察結果、口感與遇到的問題", "這次如何調整、下次想改什麼", "過程與成品原始照片檔名"];
+---
+<section class="article trial" id="trial">
+  <p class="eyebrow">小廚房試做計畫 · 待試做</p>
+  <h2>{question}</h2>
+  <p>{observation}</p>
+  <details>
+    <summary>填寫我的試做紀錄</summary>
+    <p>只在本頁填寫，離開前請下載。照片請自行保留，這裡只記檔名。資料不會上傳或公開。</p>
+    <div data-trial={slug} data-title={data.title}>
+      {fields.map((field,i) => <label>{field}
+        {i >= fields.length-3 ? <textarea rows="3" autocomplete="off"></textarea> :
+        <input type={i===0?"date":"text"} autocomplete="off" />}
+      </label>)}
+      <button class="button" type="button">下載紀錄（文字檔）</button>
+    </div>
+  </details>
+  <a href="/editorial/#trials">查看本期試做清單與紀錄原則 →</a>
+</section>
+<script>
+  const sheet = document.querySelector<HTMLElement>("[data-trial]");
+  if (sheet) sheet.querySelector("button")!.onclick = () => {
+    const lines = [...sheet.querySelectorAll("label")].map(label =>
+      label.textContent!.trim() + "　" + (label.querySelector("input,textarea") as HTMLInputElement).value.trim());
+    const trial = sheet.closest("section")!;
+    const file = new Blob(["\uFEFF", [sheet.dataset.title, location.pathname, trial.querySelector("h2")!.textContent,
+      trial.querySelector("h2 + p")!.textContent, ...lines].join("\r\n")], {type:"text/plain;charset=utf-8"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(file);
+    a.download = sheet.dataset.trial + "-" + (sheet.querySelector("input")!.value || "trial") + ".txt";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 30000);
+  };
+</script>
+<style>
+  .trial { background: #fff7e8; border-left: 4px solid var(--caramel-line); padding: 1.25rem; margin-block: 2rem; scroll-margin-top: 7rem; }
+  .trial h2 { font-size: 1.35rem; margin: .4rem 0; }
+  .trial summary, .trial a { color: var(--scallion-deep); font-weight: 600; cursor: pointer; display: block; padding-block: .7rem; }
+  .trial summary { display: list-item; }
+  .trial label { display: block; margin: .8rem 0; }
+  .trial input, .trial textarea { display:block; width:100%; min-height:44px; padding:.5rem; font:inherit; font-size:1rem; border-radius:8px; border:1px solid #b89d7c; background:white; }
+</style>

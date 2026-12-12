@@ -1,8 +1,18 @@
 {
   "slug": "garlic-egg-cabbage-bento-side",
   "title": "蒜香蛋炒高麗菜便當菜",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "提前準備問答說明主食與配料混合，這道菜只有高麗菜與蛋。",
+      "suggested_fix": "改答提前切菜時菜梗、菜葉如何分開備料。",
+      "source": "agent"
+    }
+  ],
+  "revision_note": "先炒梗後炒葉，舀去菜汁再加蛋。分列炒菜及煎蛋用油。"
 }

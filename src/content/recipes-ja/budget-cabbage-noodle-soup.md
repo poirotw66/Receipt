@@ -5,8 +5,8 @@ description: キャベツと麺を煮込んだスープ麺。材料が安くボ�
 coverImage: /images/recipes/budget-cabbage-noodle-soup.webp
 servings: 1
 prepTime: 6
-cookTime: 10
-totalTime: 16
+cookTime: 15
+totalTime: 21
 difficulty: かんたん
 calories: 360
 protein: 10
@@ -15,7 +15,6 @@ carbs: 58
 category: "ご飯・麺"
 scenarios:
 - 節約料理
-- 10分でできる料理
 equipment:
 - 鍋
 ingredients:
@@ -68,7 +67,7 @@ relatedIngredients:
 - キャベツ
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 溶き卵1個分
 - 豆腐100g

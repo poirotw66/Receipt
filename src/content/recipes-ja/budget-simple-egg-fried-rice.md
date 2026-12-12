@@ -16,7 +16,6 @@ category: "ご飯・麺"
 scenarios:
 - 節約料理
 - 残りご飯料理
-- 10分でできる料理
 equipment:
 - フライパン
 ingredients:
@@ -63,7 +62,7 @@ relatedIngredients:
 - 卵
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - ねぎのみじん切り
 - ハムの角切り

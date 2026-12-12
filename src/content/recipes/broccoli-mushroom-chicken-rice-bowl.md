@@ -1,7 +1,8 @@
 ---
 title: 青花菜菇菇雞胸飯
 slug: broccoli-mushroom-chicken-rice-bowl
-description: 雞胸肉、青花菜與菇類一次炒好，直接配飯就是完整一餐。
+searchTitle: "青花菜菇菇雞胸飯｜兩人份雞丁和配菜怎麼分？"
+description: "兩碗飯配雞胸肉 220 公克、青花菜 140 公克和菇類 120 公克。雞丁切成約 1.5 公分，攤平煎香再下菇，青花菜最後入鍋保持翠綠。"
 coverImage: /images/recipes/broccoli-mushroom-chicken-rice-bowl.webp
 servings: 2
 prepTime: 10
@@ -18,6 +19,7 @@ scenarios:
 - 便當菜
 equipment:
 - 平底鍋
+- 食物溫度計
 ingredients:
 - name: 雞胸肉
   amount: '220'
@@ -55,18 +57,18 @@ steps:
   - "平底鍋中火熱橄欖油 1大匙，下雞丁攤平，煎 2 分鐘至底面金黃，翻面再炒 1～2 分鐘；以食物溫度計確認最大雞丁中心達 74°C，未達時續炒至達標。"
   - "加入菇類與蒜末中火炒 2 分鐘至略軟出水。"
   - "倒入青花菜與剩餘醬油 1小匙，大火快炒 1～2 分鐘至青花菜翠綠、醬汁裹勻。"
-  - "試味後將雞肉與蔬菜分裝於白飯上；做便當請放涼至室溫再蓋蓋，避免飯粒潮軟。"
+  - "試味後將雞肉與蔬菜分裝於白飯上。做便當時分裝淺盒，儘快冷藏。"
 tips:
   - "青花菜可先汆燙 30 秒縮短炒製時間。"
   - "雞丁攤成單層煎上色再翻動；若青花菜先汆燙，瀝乾後再下鍋，避免水分讓雞肉難以煎香。"
-storage: 可冷藏 1 到 2 天。
+storage: "飯菜分裝淺盒，最好在 1 小時內冷藏，24 小時內吃完。只復熱一次，確認飯菜中心都達 74°C。"
 substitutions:
 - 雞胸可改鮭魚丁。
 faqs:
   - question: "可以不用菇類嗎？"
     answer: "可以，多加青花菜也可以。"
   - question: "雞肉與蔬菜放在蓋飯上，醬汁比例該如何拿捏？"
-    answer: "醬汁以日式柴魚醬油、味醂與水以 2:1:2 比例調配，炒熟雞肉與蔬菜後淋入煮滾，留少許湯汁澆在熱白飯上，每口飯都能均勻沾附美味。"
+    answer: "兩碗飯共用 2 小匙醬油。一小匙先抓醃雞丁，剩下的一小匙等青花菜下鍋後再淋，讓菇汁和醬油均勻裹住蔬菜。"
 
 relatedIngredients:
 - 雞胸肉
@@ -74,7 +76,7 @@ relatedIngredients:
 - 菇類
 featured: false
 publishedAt: '2026-07-08'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 杏鮑菇
 - 玉米筍

@@ -1,7 +1,8 @@
 ---
 title: 水蓮炒蝦仁
 slug: water-lily-stem-shrimp-stirfry
-description: 蝦仁鮮甜搭配水蓮爽脆，高蛋白又清爽的一人份主菜。
+searchTitle: "水蓮炒蝦仁｜蝦仁和水蓮分開炒的時機"
+description: "120 公克蝦仁擦乾後單層鋪開，兩面轉粉紅先盛出。用同一口鍋爆香蒜末，大火炒 180 公克水蓮約 1 分鐘，再倒回蝦仁拌炒至熟透。"
 coverImage: /images/recipes/water-lily-stem-shrimp-stirfry.webp
 servings: 1
 prepTime: 8
@@ -15,7 +16,6 @@ carbs: 9
 category: "主菜"
 scenarios:
 - 高蛋白料理
-- 10 分鐘料理
 - 減脂料理
 equipment:
 - 平底鍋
@@ -29,7 +29,7 @@ steps:
 - 鹽 1/4 小匙與白胡椒少許先備在旁，方便起鍋前快速調味。
 - 平底鍋開中大火，下橄欖油 1 大匙，蝦仁攤開單層，中火炒至兩面轉粉紅後先盛起。
 - 同鍋補少許油（若需要），下蒜末爆香約 10 秒，再下水蓮大火快炒約 1 分鐘。
-- 蝦仁回鍋，撒入鹽與白胡椒，大火翻拌約 30 秒至均勻入味即可起鍋。
+- 蝦仁回鍋，撒入鹽與白胡椒，大火翻拌約 30 秒後剖開最大一隻蝦仁，確認中心呈珍珠白且完全不透明，若仍透明就續炒再檢查。
 tips:
 - 蝦仁可先用少許米酒去腥。
 storage: 現做現吃；蝦仁隔夜口感會變硬。
@@ -38,9 +38,9 @@ substitutions:
 - 雞胸肉
 faqs:
 - question: "蝦仁為什麼先炒好盛起，最後才回鍋？"
-  answer: "蝦仁兩面轉粉紅就先盛出，水蓮炒好後再回鍋快速拌 30 秒，避免蝦仁在鍋中久炒。"
+  answer: "蝦仁兩面轉粉紅就先盛出，水蓮炒好後再回鍋翻拌至中心完全不透明，避免蝦仁在鍋中久炒。"
 - question: "如何讓水蓮炒蝦仁鮮甜美味且不帶泥沙？"
-  answer: "水蓮根部易藏細沙，洗淨後切除根部 1 公分；蝦仁開背去腸泥先煎熟備用；大火蒜油快炒水蓮 20 秒後倒回蝦仁翻炒 10 秒，爽脆鮮美。"
+  answer: "先把根梗分成幾小束，邊沖水邊用指腹輕搓，洗好再切段瀝乾。蝦仁去腸泥後吸乾表面水分，分開炒才不會讓菜泡在湯汁裡。"
 
 relatedIngredients:
 - 水蓮
@@ -49,7 +49,12 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+references:
+- label: 熟度參考
+  name: FoodSafety.gov
+  url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  note: 蝦肉煮至珍珠白且不透明。
+updatedAt: "2026-12-12"
 ingredients:
 - name: 水蓮
   amount: "180"

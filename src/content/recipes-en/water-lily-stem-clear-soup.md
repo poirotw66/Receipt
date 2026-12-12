@@ -15,7 +15,6 @@ carbs: 7
 category: "Soup"
 scenarios:
 - Meatless meals
-- 10-minute meals
 - "Light & lean meals"
 equipment:
 - Pot
@@ -52,7 +51,7 @@ customAdditions:
 - Sesame oil
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ingredients:
 - name: Water dropwort
   amount: "150"

@@ -1,6 +1,7 @@
 ---
 title: "蠔油牛肉蓋飯"
-description: "牛肉片以蠔油快炒，蓋在白飯上，滑嫩下飯，一人份剛好。"
+searchTitle: "蠔油牛肉蓋飯｜蠔油和水怎麼調才好拌？"
+description: "蠔油和水各兩大匙，先在小碗調勻。150 公克薄牛肉逆紋切、抓醃 10 分鐘，快炒後先盛出，等醬汁滾了再回鍋翻到全熟。"
 coverImage: /images/recipes/solo-oyster-sauce-beef-rice.webp
 servings: 1
 prepTime: 10
@@ -14,7 +15,6 @@ carbs: 50
 category: "主菜"
 scenarios:
 - 一人料理
-- 10 分鐘料理
 equipment:
 - 平底鍋
 tags:
@@ -77,7 +77,7 @@ faqs:
   answer: "牛肉先炒到約八分熟就盛起；蠔油汁煮滾後才倒回牛肉，快速翻拌至全熟、醬汁裹勻。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 
 蠔油牛肉蓋飯是外食族在家也能快速重現的經典。

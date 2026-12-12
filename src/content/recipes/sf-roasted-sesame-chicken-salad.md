@@ -1,6 +1,7 @@
 ---
 title: 焙煎芝麻雞肉沙拉
-description: 煎熟雞胸搭配生菜、小黃瓜、番茄與焙煎芝麻醬；雞肉中心須達 74°C。
+searchTitle: "焙煎芝麻雞肉沙拉｜厚薄不一的雞胸怎麼煎？"
+description: "雞胸從側面片開或輕拍到厚度一致，中火煎約 5 到 7 分鐘再翻面，最厚處中心至少達 74°C。靜置後切片，鋪在拌好芝麻醬的蔬菜上。"
 coverImage: /images/recipes/sf-roasted-sesame-chicken-salad.webp
 servings: 1
 prepTime: 15
@@ -43,7 +44,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-09-29
+updatedAt: 2026-12-12
 ingredients:
   - name: 去皮雞胸肉
     amount: "150"

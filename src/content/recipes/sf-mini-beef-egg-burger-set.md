@@ -1,6 +1,7 @@
 ---
 title: 迷你牛肉蛋堡
-description: 兩個迷你牛肉堡搭配全熟煎蛋；牛絞肉中心需達 71°C。
+searchTitle: "迷你牛肉蛋堡｜肉餅怎麼塑形才合麵包？"
+description: "牛絞肉加半顆打散的蛋、洋蔥末和麵包粉，拌勻就停手。分兩份輕壓得比麵包稍大，中央按出淺凹，每片都煎到中心達 71°C。"
 coverImage: /images/recipes/sf-mini-beef-egg-burger-set.webp
 servings: 1
 prepTime: 10
@@ -42,7 +43,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-09-29
+updatedAt: 2026-12-12
 references:
   - label: 配方參考
     name: "Mini Beef Burgers — Foodland Ontario"

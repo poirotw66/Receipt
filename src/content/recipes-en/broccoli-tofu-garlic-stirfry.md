@@ -14,7 +14,6 @@ fat: 11
 carbs: 18
 category: "Home cooking"
 scenarios:
-- 10-minute meals
 - "Light & lean meals"
 equipment:
 - Skillet
@@ -71,7 +70,7 @@ relatedIngredients:
 - 蒜頭
 featured: false
 publishedAt: '2026-07-04'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - Shredded pork
 - Shrimp

@@ -15,7 +15,6 @@ carbs: 22
 category: "Main dish"
 scenarios:
 - Cooking for one
-- 10-minute meals
 equipment:
 - Skillet
 tags:
@@ -73,7 +72,7 @@ steps:
 storage: Eat the same day; use opened salmon promptly.
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 
 Barely any stove time—ideal for rushed mornings.

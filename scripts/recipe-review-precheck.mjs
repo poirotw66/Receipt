@@ -9,14 +9,15 @@ const outFile = join(outDir, "latest-precheck.json");
 const args = process.argv.slice(2);
 const slugFlag = args.indexOf("--slug");
 const singleSlug = slugFlag >= 0 ? args[slugFlag + 1] : null;
-const shouldWrite = args.includes("--write") || !args.includes("--stdout-only");
+// A spot check must never replace the full inventory in latest-precheck.json.
+const shouldWrite = !singleSlug && (args.includes("--write") || !args.includes("--stdout-only"));
 
 /**
  * @param {string} source
  */
 function parseFrontmatter(source) {
   const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-  return match ? match[1] : "";
+  return match ? match[1].replace(/\r\n/g, "\n") : "";
 }
 
 /**
@@ -43,14 +44,7 @@ function parseNumber(fm, key) {
  * @param {string} fm
  */
 function parseStringListItems(fm, key) {
-  const block = fm.match(new RegExp(`^${key}:\\n([\\s\\S]*?)(?=^[a-zA-Z_]+:|$)`, "m"));
-  if (!block) return [];
-  const items = [];
-  for (const line of block[1].split("\n")) {
-    const m = line.match(/^\s*-\s+(.+)$/);
-    if (m) items.push(m[1].trim().replace(/^['"]|['"]$/g, ""));
-  }
-  return items;
+  return parseListSection(fm, key).map(item => item.replace(/^['"]|['"]$/g, ""));
 }
 
 /**
@@ -124,10 +118,12 @@ const ALIAS_MAP = {
   蒜頭: ["蒜", "蒜末", "蒜頭", "蒜香", "蒜泥"],
   橄欖油: ["油", "橄欖油"],
   食用油: ["油", "食用油"],
+  炸油: ["炸油", "倒入足量油", "倒入足量的油"],
   青花菜: ["青花菜", "花椰菜", "西蘭花"],
   鹽: ["鹽", "鹹"],
   胡椒: ["胡椒", "黑胡椒", "胡椒粉"],
   黑胡椒: ["胡椒", "黑胡椒", "胡椒粉"],
+  白胡椒: ["胡椒", "白胡椒", "白胡椒粉"],
   醬油: ["醬油", "醬"],
   鮭魚: ["鮭魚", "鮭"],
   韓式芝麻油: ["芝麻", "芝麻油", "韓式芝麻油"],
@@ -252,7 +248,8 @@ function precheckFile(file) {
   for (const token of garnishTokens) {
     if (stepsText.includes(token) && !knownOptional.has(token)) {
       const inLists =
-        allNamed.some((n) => nameAppearsInText(token, n)) ||
+        allNamed.some((n) => nameAppearsInText(token, n) ||
+          (["黑胡椒碎", "白芝麻", "黑芝麻"].includes(n) && n.includes(token) && stepsText.includes(n))) ||
         customAdditions.some((c) => c.includes(token) || token.includes(c));
       if (!inLists) {
         mechanical_issues.push({
@@ -297,7 +294,7 @@ if (singleSlug && files.length === 0) {
 
 const results = files.map(precheckFile);
 const summary = {
-  generated_at: new Date().toISOString().slice(0, 10),
+  generated_at: new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Taipei" }).format(new Date()),
   recipe_count: results.length,
   pass: results.filter((r) => r.status === "Pass").length,
   warning: results.filter((r) => r.status === "Warning").length,

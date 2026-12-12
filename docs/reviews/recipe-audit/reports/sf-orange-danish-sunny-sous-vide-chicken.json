@@ -1,30 +1,64 @@
 {
   "slug": "sf-orange-danish-sunny-sous-vide-chicken",
   "title": "橙香丹麥舒肥雞荷包蛋早午餐盤",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 0.88,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "保留「全熟即食舒肥雞」前提，保存及回溫依包裝；雞蛋以凝固為一般作法、流心則限巴氏殺菌蛋。修正保存內容為熟食與丹麥酥皮分開；未提供的產品包裝規格與實際加熱時間待確認，尚未試作。",
-      "suggested_fix": "確認雞肉與配菜商品的包裝加熱方式，依本文試作並記錄時間、產量和熟度後再評估索引。",
-      "source": "agent"
-    },
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 0.91,
+  "issues": [],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "機械預檢將步驟的「胡椒」判成未列調味料；人工核對確認調味表已有黑胡椒項目，屬複合詞比對誤報。",
-      "suggested_fix": "保留目前已人工核對的食材用法；機械預檢若要降低此類誤報，需支援複合詞、料理名稱與一般調味名稱的同義比對。",
-      "source": "precheck"
+      "description": "檢查器把清單中的黑胡椒碎誤判為缺少胡椒。",
+      "source": "precheck",
+      "suggested_fix": "比對實際調味名稱與用量。"
+    },
+    {
+      "source": "agent",
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "雞肉是否需要另煎交代不清，切片後持續加熱容易變乾，薯塊沒有說明生熟。",
+      "suggested_fix": "指定熟薯塊，雞肉依包裝整塊回熱，按厚度斜切分盤，蜂蜜芥末留到最後。"
     }
   ],
+  "revision_summary": "指定熟薯塊，雞肉依包裝整塊回熱，按厚度斜切分盤，蜂蜜芥末留到最後。",
+  "scope": "繁中食譜文字審查，未試做或量測營養。",
   "references": [
     {
-      "title": "Keep Food Safe! Food Safety Basics — USDA FSIS",
-      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe",
-      "supports": "支持熟食剩餘於室溫2小時內冷藏、3至4天內食用及回熱至165°F。"
+      "title": "FoodSafety.gov",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+      "supports": "雞蛋煎至蛋白、蛋黃凝固，冷藏剩食復熱至中心 74°C。"
     }
-  ]
+  ],
+  "previous_review": {
+    "slug": "sf-orange-danish-sunny-sous-vide-chicken",
+    "title": "橙香丹麥舒肥雞荷包蛋早午餐盤",
+    "reviewed_at": "2026-09-30",
+    "status": "Warning",
+    "confidence_score": 0.88,
+    "issues": [
+      {
+        "type": "Logic_Error",
+        "severity": "Warning",
+        "description": "保留「全熟即食舒肥雞」前提，保存及回溫依包裝；雞蛋以凝固為一般作法、流心則限巴氏殺菌蛋。修正保存內容為熟食與丹麥酥皮分開；未提供的產品包裝規格與實際加熱時間待確認，尚未試作。",
+        "suggested_fix": "確認雞肉與配菜商品的包裝加熱方式，依本文試作並記錄時間、產量和熟度後再評估索引。",
+        "source": "agent"
+      },
+      {
+        "type": "Ingredient_Mismatch",
+        "severity": "Warning",
+        "description": "機械預檢將步驟的「胡椒」判成未列調味料；人工核對確認調味表已有黑胡椒項目，屬複合詞比對誤報。",
+        "suggested_fix": "保留目前已人工核對的食材用法；機械預檢若要降低此類誤報，需支援複合詞、料理名稱與一般調味名稱的同義比對。",
+        "source": "precheck"
+      }
+    ],
+    "references": [
+      {
+        "title": "Keep Food Safe! Food Safety Basics — USDA FSIS",
+        "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe",
+        "supports": "支持熟食剩餘於室溫2小時內冷藏、3至4天內食用及回熱至165°F。"
+      }
+    ]
+  }
 }

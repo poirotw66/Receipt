@@ -1,7 +1,8 @@
 ---
 title: 洋蔥香煎鮭魚排
 slug: onion-salmon-pan-steak
-description: 鮭魚排先煎出表皮香氣，再和洋蔥一起收汁，做法簡單但有餐廳感。
+searchTitle: "洋蔥香煎鮭魚排｜魚皮先煎多久？同鍋炒青花菜"
+description: "240 克鮭魚兩面吸乾，魚皮朝下先煎約 3 到 4 分鐘，金黃再翻面。魚排暫時盛出，炒香洋蔥和青花菜後讓魚回鍋，淋醬汁煮熟。"
 coverImage: /images/recipes/onion-salmon-pan-steak.webp
 servings: 2
 prepTime: 8
@@ -74,7 +75,7 @@ relatedIngredients:
 - 青花菜
 featured: false
 publishedAt: '2026-06-18'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 青蔥
 - 蒜末

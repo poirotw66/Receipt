@@ -1,6 +1,7 @@
 ---
 title: 檸香櫛瓜煎魚菲力
-description: "白肉魚菲力煎至中心 63°C，搭配同鍋煎櫛瓜與檸檬奶油醬，完成一人份主餐。"
+searchTitle: "檸香櫛瓜煎魚菲力｜白肉魚和櫛瓜如何共用一口鍋？"
+description: "白肉魚先用中火煎，每面約 3 到 4 分鐘，煎熟後盛起。原鍋煎半公分厚的櫛瓜片，兩面微黃後轉小火融化奶油、拌檸檬汁，淋回魚排。"
 coverImage: /images/recipes/sf-campfire-lemon-zucchini-fish-fillet.webp
 servings: 1
 prepTime: 10
@@ -34,7 +35,7 @@ relatedIngredients:
   - 檸檬
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 白肉魚菲力
     amount: "180"

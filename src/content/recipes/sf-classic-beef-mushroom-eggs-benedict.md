@@ -1,11 +1,12 @@
 ---
 title: 經典牛肉奶油炒菇班尼蛋
-description: "烤歐包依序搭配奶油炒菇、煎牛肉與水波蛋，最後淋上自製荷蘭醬，再以海鹽和黑胡椒調味。"
+searchTitle: "經典牛肉奶油炒菇班尼蛋｜隔水打荷蘭醬的離火時機"
+description: "兩顆巴氏殺菌蛋黃加入檸檬汁隔水攪打，出現紋路就離火，細細拌進 45 公克融化奶油。歐包依序疊上炒菇、牛排片和水波蛋，再淋荷蘭醬。"
 coverImage: /images/recipes/sf-classic-beef-mushroom-eggs-benedict.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 35
+totalTime: 55
 difficulty: 中等
 calories: 620
 protein: 34
@@ -18,68 +19,63 @@ equipment:
   - 平底鍋
   - 小湯鍋
   - 烤箱
+  - 食物溫度計
+  - 漏勺
+  - 耐熱碗
+  - 打蛋器
 tags:
   - 早午餐
-intro: "先烤歐包並炒乾蘑菇、煎牛肉；水波蛋最後製作，再將配料疊上麵包並淋荷蘭醬。"
+intro: 兩人各一片歐包。先將 57 公克無鹽奶油分成烤麵包 5 公克、炒菇 7 公克與荷蘭醬 45 公克。荷蘭醬要用巴氏殺菌蛋黃，買不到就省略醬汁。
 steps:
-  - 歐包 2 份橫切，切面抹烤麵包用奶油 適量，以 180°C 烤箱烤 5～7 分鐘至表面金黃微脆。
-  - 平底鍋中火加入 橄欖油 1/2 大匙，倒入蘑菇 120 公克，拌炒至出水後轉小火收乾，撒 海鹽 1/6 小匙、黑胡椒碎少許，起鍋保溫。
-  - 牛肉 160 公克用廚房紙巾吸乾；同鍋補 橄欖油 1/2 大匙，中高火兩面各煎 1.5～2 分鐘至表面上色、中心仍嫩，切片保溫。
-  - 湯鍋燒滾水加 1 大匙白醋，轉小火，用湯匙攪出漩渦後打入雞蛋 2 顆，小火燙煮約 3 分鐘至蛋白凝固、蛋黃流心，撈起瀝乾。
-  - "依下列方法製作荷蘭醬：將蛋黃 2 顆與檸檬汁 1.5 小匙打至顏色變淺、質地濃稠；隔水加熱並持續快速攪拌，碗底不可碰到鍋中微滾的水。離火後一邊攪拌、一邊緩慢加入融化但不燙的無鹽奶油 57 公克，攪至均勻濃稠並能在表面留下短暫紋路；以少許海鹽、卡宴辣椒調味，放在溫暖處。為降低未全熟蛋黃風險，使用巴氏殺菌蛋黃。"
-  - 烤好的歐包兩片分裝於盤中：依序疊上奶油炒菇、牛肉片、水波蛋 2 顆。
-  - 淋上溫熱荷蘭醬，撒 海鹽 1/3 小匙、黑胡椒碎 1/4 小匙，趁熱上桌。
+  - 歐包兩片薄抹無鹽奶油 5 公克，放入預熱的 180°C 烤箱烤 5～7 分鐘。醬汁用的 45 公克奶油另外隔水融化，保持溫熱。
+  - 蘑菇 120 公克切片。平底鍋以半大匙橄欖油中火炒至菇汁收乾，加無鹽奶油 7 公克和一半黑胡椒碎拌勻盛起。
+  - 牛肉用整塊原切牛排 160 公克，擦乾後用剩下半大匙橄欖油中火煎至兩面上色。以溫度計確認最厚處中心至少 63°C，移到乾淨盤中靜置至少 3 分鐘再切片。
+  - 小湯鍋煮滾水，加白醋 1 大匙轉小火，雞蛋逐顆打入小杯再滑入鍋中。蛋白與蛋黃都凝固後用漏勺撈起瀝乾。
+  - 倒掉醋水，換清水加熱至微滾。耐熱碗中放巴氏殺菌蛋黃 2 顆和檸檬汁 1.5 小匙，架在鍋口隔水攪打，碗底不碰水。打至有紋路就離火，邊打邊細細淋入融化的奶油，拌入卡宴辣椒和少量海鹽。
+  - 歐包分放兩盤，依序疊上奶油炒菇、牛肉片和一顆水波蛋。
+  - 淋荷蘭醬，撒剩餘黑胡椒碎，試味後酌加海鹽，兩份連醬的海鹽合計不超過 1/3 小匙。
 tips:
-  - "牛肉下鍋前先擦乾；蘑菇炒出水分後再收乾，依步驟保溫備用。"
-storage: 建議現做現吃；剩食請於烹調後 2 小時內冷藏，並在 3～4 天內食用。冷藏剩食回熱時應加熱至中心
-  74°C。含生菜、酥炸食材或半熟蛋的組合，請分開保存以維持口感。
-substitutions:
-  - 歐包
-  - 綜合生菜
+  - 若醬汁出現油珠，先停止倒奶油，離火攪拌至均勻再慢慢加。
+storage: 荷蘭醬與蛋現做現吃。要帶便當只預備熟牛肉與炒菇，儘快冷藏，復熱至中心 74°C，麵包另裝。
+substitutions: []
 relatedIngredients:
   - 歐包
   - 牛肉
   - 奶油炒菇
   - 水波蛋
-customAdditions:
-  - 水波蛋加一顆
-  - 巴薩米克另外放
+customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 歐包
-    amount: "2"
-    unit: 份
+    amount: '2'
+    unit: 片
     isCore: true
   - name: 牛肉
-    amount: "160"
+    amount: '160'
     unit: 公克
     isCore: true
   - name: 蘑菇
-    amount: "120"
+    amount: '120'
     unit: 公克
     isCore: true
   - name: 雞蛋
-    amount: "2"
+    amount: '2'
     unit: 顆
     isCore: true
-  - name: 蛋黃
-    amount: "2"
+  - name: 巴氏殺菌蛋黃
+    amount: '2'
     unit: 顆
     isCore: true
   - name: 無鹽奶油
-    amount: "57"
+    amount: '57'
     unit: 公克
     isCore: true
   - name: 檸檬汁
-    amount: "1.5"
+    amount: '1.5'
     unit: 小匙
     isCore: true
-  - name: 烤麵包用奶油
-    amount: 適量
-    unit: ""
-    isCore: false
 seasonings:
   - name: 橄欖油
     amount: "1"
@@ -97,9 +93,17 @@ seasonings:
     amount: "1"
     unit: 大匙
 faqs:
-  - question: "牛肉班尼蛋的水波蛋何時做好，如何避免麵包沾到多餘水分？"
-    answer: "水波蛋約煮 3 分鐘僅供參考，水溫與同鍋蛋數會影響時間；看蛋白凝固、蛋黃仍流動時撈起瀝乾，再疊上保溫牛肉。蘑菇先收乾。一般雞蛋請煮至蛋黃凝固；要流心請用巴氏殺菌蛋。"
-  - question: "荷蘭醬（Hollandaise）如何攪打才能濃稠滑順不易油水分離？"
-    answer: "蛋黃隔溫水（水溫約 60°C 不滾沸）打發至泛白濃稠，一邊快速攪打一邊極緩慢滴入澄清溫熱無鹽奶油，最後加入少許檸檬汁與辣椒粉調味。"
-
+  - question: 只有普通雞蛋能做嗎？
+    answer: 水波蛋煮到蛋白與蛋黃全熟，省略荷蘭醬。另淋一點材料表的檸檬汁提味。
+  - question: 歐包底部為什麼會濕？
+    answer: 先收乾菇汁，牛排靜置後切片，盤底的肉汁留在盤中。水波蛋瀝乾再疊。
+references:
+  - label: 食材熟度
+    name: FoodSafety.gov
+    url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+    note: 整塊牛排中心至少 63°C 並靜置 3 分鐘。
+  - label: 蛋品安全
+    name: 美國食品藥物管理局
+    url: https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety
+    note: 未充分加熱的蛋醬使用巴氏殺菌蛋品。
 ---

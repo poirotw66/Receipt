@@ -1,6 +1,7 @@
 ---
 title: 洋蔥白醬韓式炸雞
-description: 雞腿肉裹粉油炸後拌入洋蔥白醬，份量為 2 人份。
+searchTitle: "洋蔥白醬韓式炸雞｜洋蔥絲怎麼炒，白醬才能裹住雞塊？"
+description: "半顆洋蔥切絲，和蔥段用芝麻油小火炒約 1 分鐘。倒入 3 大匙洋蔥白奶油醬，攪到稍微濃稠就關火，再把複炸好的雞塊拌進去。"
 coverImage: /images/recipes/dh-creamy-onion-korean-fried-chicken.webp
 servings: 2
 prepTime: 35
@@ -50,7 +51,7 @@ faqs:
     answer: "洋蔥逆紋切極細絲後，浸泡冰開水 10～15 分鐘並瀝乾，能大幅減低嗆辣味並增添爽脆口感。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 去骨雞腿肉
     amount: "250"

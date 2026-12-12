@@ -1,7 +1,8 @@
 ---
 title: 青蔥菇菇蛋煎盤
 slug: scallion-mushroom-egg-pan
-description: 把菇類煎香後和青蔥蛋液結合，香氣明顯，做法簡潔。
+searchTitle: "青蔥菇菇蛋煎盤｜不翻面怎麼煎熟整張菇蛋？"
+description: "菇片 130 克平鋪煎香，兩顆蛋拌一半蔥花，沿菇片縫隙淋入。小火加蓋約 2 分鐘後檢查最厚處，蛋液完全凝固再滑到盤中切塊。"
 coverImage: /images/recipes/scallion-mushroom-egg-pan.webp
 servings: 1
 prepTime: 6
@@ -15,7 +16,6 @@ carbs: 9
 category: "家常菜"
 scenarios:
 - 一人料理
-- 10 分鐘料理
 equipment:
 - 平底鍋
 ingredients:
@@ -48,29 +48,34 @@ intro: 先把菇類表面煎到微焦，再下蛋液，能吃到更濃的菇香�
 steps:
 - 菇類 130 克切片；雞蛋 2 顆打散加鹽少許；青蔥 1 支切蔥花（留一半最後撒）。
 - 平底鍋中火熱橄欖油 1 大匙，下菇類鋪平，不要堆疊，煎 2～3 分鐘至一面金黃再翻面。
-- 菇類炒至微焦出香後鋪平，將蔥花拌入蛋液，均勻倒入鍋中。
-- 蓋鍋小火悶 2 分鐘至蛋液表面凝固（中心仍略嫩）；或開蓋用鏟輕推成厚蛋餅。
-- 淋醬油 0.5 小匙，對折或切塊起鍋；表面應帶蔥香、菇片焦香明顯。
+- 把煎香的菇片鋪平，取一半蔥花拌入蛋液，沿著菇片之間的空隙均勻淋入。
+- 加蓋小火燜約 2 分鐘，掀蓋檢查最厚處。若中心仍有蛋液流動，加蓋續煎至完全凝固、中心達 71°C。
+- 沿鍋邊淋入醬油 1/2 小匙，讓蛋餅滑到盤中，撒上剩下的一半蔥花再切塊。
 tips:
 - 菇類不要一次堆太多，才容易上色。
-- 蔬菜下鍋前盡量瀝乾，避免鍋內水分過多而變成燜煮，口感會更清脆。
+- 菇片煎好後，用鍋鏟把重疊的菇片撥開。每片之間留出細縫，蛋液就能流到鍋底，切塊時比較不會沿著菇片散開。
 storage: 可冷藏 1 天，回鍋後口感會偏乾。
 substitutions:
 - 可加入洋蔥絲增加甜味。
 faqs:
 - question: 可以不翻面嗎？
-  answer: 可以，蓋鍋悶熟也可。
+  answer: 可以。轉小火加蓋讓熱氣傳到表面，掀蓋時把蓋子向外斜，避免冷凝水滴進蛋餅。
 - question: 能配飯嗎？
   answer: 很適合配白飯或糙米飯。
-- question: "蔬菜出水時怎麼辦？"
-  answer: "先把食材表面水分瀝乾，並分批下鍋保留鍋面溫度，就能減少出水與軟爛。"
+- question: "為什麼青蔥要留一半到起鍋才撒？"
+  answer: "第一半拌進蛋液，切開每塊都吃得到蔥。另一半等盛盤再撒，能保留蔥花的脆感，和煎過的菇片搭在一起更有層次。"
 relatedIngredients:
 - 菇類
 - 雞蛋
 - 青蔥
 featured: false
 publishedAt: '2026-07-03'
-updatedAt: "2026-07-30"
+references:
+- label: 安全熟度
+  name: FoodSafety.gov
+  url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  note: 蛋料理中心達 71°C，剩食復熱至 74°C。
+updatedAt: "2026-12-12"
 customAdditions:
 - 火腿丁
 - 起司絲

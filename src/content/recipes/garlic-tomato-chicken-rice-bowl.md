@@ -1,7 +1,8 @@
 ---
 title: 蒜香番茄雞胸飯
 slug: garlic-tomato-chicken-rice-bowl
-description: 雞胸肉配番茄和蒜香醬汁，拌飯後酸鹹平衡，適合一人快手主食。
+searchTitle: "蒜香番茄雞胸飯｜一顆番茄怎麼炒出拌飯醬汁？"
+description: "番茄和兩瓣蒜末先炒到果肉略軟出汁，再放入雞胸丁 130 公克。醬油分成兩份，一份醃雞丁，另一份最後用來收汁，連肉帶汁澆上白飯。"
 coverImage: /images/recipes/garlic-tomato-chicken-rice-bowl.webp
 servings: 1
 prepTime: 8
@@ -53,7 +54,7 @@ steps:
 - 雞丁以醬油 0.75小匙 抓拌，靜置 5～10 分鐘入味（醬油 0.75小匙 留炒製用）。
 - 平底鍋中火熱橄欖油 1大匙，下蒜末炒香 30 秒。
 - 加入番茄塊中火炒 2～3 分鐘至略軟出汁。
-- 下雞丁攤平，中火煎炒 3～4 分鐘至表面金黃、中心熟透（切開無粉紅血水）。
+- 下雞丁攤平，中火煎炒 3～4 分鐘至表面金黃、中心熟透（以食物溫度計確認最厚雞丁中心達 74°C）。
 - 淋剩餘醬油 0.75小匙，大火快炒 30 秒至醬汁略稠、裹在肉上。
 - 以鹽少許試味，雞肉連番茄汁淋在白飯上，趁熱拌食。
 tips:
@@ -74,7 +75,7 @@ relatedIngredients:
 - 白飯
 featured: false
 publishedAt: '2026-07-06'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 杏鮑菇
 - 玉米筍

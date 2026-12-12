@@ -15,7 +15,6 @@ carbs: 22
 category: "メイン"
 scenarios:
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - フライパン
 tags:
@@ -70,7 +69,7 @@ steps:
 storage: できたてに。開封後のサーモンは当日使い切りがおすすめ。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 
 スモークサーモンブランチはコンロをほとんど使わず、忙しい朝にも向きます。

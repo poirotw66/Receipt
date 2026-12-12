@@ -1,46 +1,85 @@
 {
   "slug": "sf-sichuan-chicken-mushroom-eggs-benedict",
   "title": "台胃口水雞奶油炒菇班尼蛋",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 0.88,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "為回應本篇班尼蛋未列荷蘭醬的結構缺口，新增四語自製荷蘭醬配方：依 Tyler Florence 的 Food Network 四人份配方縮為兩人份，使用蛋黃 2 顆、檸檬汁 1.5 小匙、無鹽奶油 57 公克及少許調味；補上隔水快速攪打、緩慢乳化奶油、濃稠紋路判斷與保溫方式，並將原列橄欖油改配炒菇使用、補列麵包用奶油及水波蛋白醋。醬汁與流心蛋均提醒使用巴氏殺菌蛋。此版本未經廚房試作，實際產量、操作時間與口感仍待確認，故維持 Warning。",
-      "suggested_fix": "請料理者試作本次按來源縮放的荷蘭醬，確認乳化狀態、成醬量與保溫時間能配合兩人份水波蛋及麵包上桌；同時記錄備料、烹調時間與實際產量，再更新文章與審查狀態。",
-      "source": "agent"
-    },
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 0.91,
+  "issues": [],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "機械預檢未將步驟中的「胡椒」對應到配料「黑胡椒碎」；人工核對確認為同一調味料，屬複合詞比對誤報。",
-      "suggested_fix": "配料與步驟已人工核對一致，無需更改食譜；此項為名稱詞形比對誤報，必要時再調整預檢的同義詞規則。",
-      "source": "precheck"
+      "description": "檢查器把清單中的黑胡椒碎誤判為缺少胡椒。",
+      "source": "precheck",
+      "suggested_fix": "比對實際調味名稱與用量。"
+    },
+    {
+      "source": "agent",
+      "type": "Safety_Risk",
+      "severity": "Warning",
+      "description": "原本把流心當作一般蛋預設，口水雞只回溫，海鹽與辣椒重複添加。",
+      "suggested_fix": "明列全熟口水雞、復熱溫度、蛋醬用巴氏殺菌蛋黃，統一辣椒與鹽用量。"
     }
   ],
-  "repair_summary": "為回應本篇班尼蛋未列荷蘭醬的結構缺口，新增四語自製荷蘭醬配方：依 Tyler Florence 的 Food Network 四人份配方縮為兩人份，使用蛋黃 2 顆、檸檬汁 1.5 小匙、無鹽奶油 57 公克及少許調味；補上隔水快速攪打、緩慢乳化奶油、濃稠紋路判斷與保溫方式，並將原列橄欖油改配炒菇使用、補列麵包用奶油及水波蛋白醋。醬汁與流心蛋均提醒使用巴氏殺菌蛋。此版本未經廚房試作，實際產量、操作時間與口感仍待確認，故維持 Warning。",
+  "revision_summary": "明列全熟口水雞、復熱溫度、蛋醬用巴氏殺菌蛋黃，統一辣椒與鹽用量。",
+  "scope": "繁中食譜文字審查，未試做或量測營養。",
   "references": [
     {
-      "title": "本篇配方步驟（蘑菇先收乾、口水雞回溫、水波蛋另鍋完成）",
-      "path": "src/content/recipes/sf-sichuan-chicken-mushroom-eggs-benedict.md",
-      "supports": "FAQ 中的配料順序與辣椒碎份量。"
+      "title": "美國 FDA",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+      "supports": "一般雞蛋煮到蛋白和蛋黃凝固。未充分加熱的蛋醬需用巴氏殺菌蛋品。"
     },
     {
-      "title": "Leftovers and Food Safety — USDA FSIS",
-      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
-      "supports": "冷藏剩菜回熱至中心 165°F（74°C）。"
-    },
-    {
-      "title": "Shell Eggs from Farm to Table — USDA FSIS",
-      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
-      "supports": "一般雞蛋應煮至蛋白、蛋黃凝固；未全熟食譜可使用巴氏殺菌蛋。"
-    },
-    {
-      "title": "Hollandaise Sauce — Tyler Florence, Food Network",
-      "url": "https://www.foodnetwork.com/recipes/tyler-florence/hollandaise-sauce-recipe-1910043",
-      "supports": "來源配方產量 1 cup，原料為 4 顆蛋黃、1 大匙檸檬汁、1/2 cup 無鹽奶油及少許鹽與卡宴辣椒；此篇採其半量供 2 人份使用，乳化方式與濃稠度判斷依來源方法整理。"
+      "title": "FoodSafety.gov",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+      "supports": "冷藏剩雞肉復熱至中心 74°C。"
     }
-  ]
+  ],
+  "previous_review": {
+    "slug": "sf-sichuan-chicken-mushroom-eggs-benedict",
+    "title": "台胃口水雞奶油炒菇班尼蛋",
+    "reviewed_at": "2026-09-30",
+    "status": "Warning",
+    "confidence_score": 0.88,
+    "issues": [
+      {
+        "type": "Logic_Error",
+        "severity": "Warning",
+        "description": "為回應本篇班尼蛋未列荷蘭醬的結構缺口，新增四語自製荷蘭醬配方：依 Tyler Florence 的 Food Network 四人份配方縮為兩人份，使用蛋黃 2 顆、檸檬汁 1.5 小匙、無鹽奶油 57 公克及少許調味；補上隔水快速攪打、緩慢乳化奶油、濃稠紋路判斷與保溫方式，並將原列橄欖油改配炒菇使用、補列麵包用奶油及水波蛋白醋。醬汁與流心蛋均提醒使用巴氏殺菌蛋。此版本未經廚房試作，實際產量、操作時間與口感仍待確認，故維持 Warning。",
+        "suggested_fix": "請料理者試作本次按來源縮放的荷蘭醬，確認乳化狀態、成醬量與保溫時間能配合兩人份水波蛋及麵包上桌；同時記錄備料、烹調時間與實際產量，再更新文章與審查狀態。",
+        "source": "agent"
+      },
+      {
+        "type": "Ingredient_Mismatch",
+        "severity": "Warning",
+        "description": "機械預檢未將步驟中的「胡椒」對應到配料「黑胡椒碎」；人工核對確認為同一調味料，屬複合詞比對誤報。",
+        "suggested_fix": "配料與步驟已人工核對一致，無需更改食譜；此項為名稱詞形比對誤報，必要時再調整預檢的同義詞規則。",
+        "source": "precheck"
+      }
+    ],
+    "repair_summary": "為回應本篇班尼蛋未列荷蘭醬的結構缺口，新增四語自製荷蘭醬配方：依 Tyler Florence 的 Food Network 四人份配方縮為兩人份，使用蛋黃 2 顆、檸檬汁 1.5 小匙、無鹽奶油 57 公克及少許調味；補上隔水快速攪打、緩慢乳化奶油、濃稠紋路判斷與保溫方式，並將原列橄欖油改配炒菇使用、補列麵包用奶油及水波蛋白醋。醬汁與流心蛋均提醒使用巴氏殺菌蛋。此版本未經廚房試作，實際產量、操作時間與口感仍待確認，故維持 Warning。",
+    "references": [
+      {
+        "title": "本篇配方步驟（蘑菇先收乾、口水雞回溫、水波蛋另鍋完成）",
+        "path": "src/content/recipes/sf-sichuan-chicken-mushroom-eggs-benedict.md",
+        "supports": "FAQ 中的配料順序與辣椒碎份量。"
+      },
+      {
+        "title": "Leftovers and Food Safety — USDA FSIS",
+        "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
+        "supports": "冷藏剩菜回熱至中心 165°F（74°C）。"
+      },
+      {
+        "title": "Shell Eggs from Farm to Table — USDA FSIS",
+        "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+        "supports": "一般雞蛋應煮至蛋白、蛋黃凝固；未全熟食譜可使用巴氏殺菌蛋。"
+      },
+      {
+        "title": "Hollandaise Sauce — Tyler Florence, Food Network",
+        "url": "https://www.foodnetwork.com/recipes/tyler-florence/hollandaise-sauce-recipe-1910043",
+        "supports": "來源配方產量 1 cup，原料為 4 顆蛋黃、1 大匙檸檬汁、1/2 cup 無鹽奶油及少許鹽與卡宴辣椒；此篇採其半量供 2 人份使用，乳化方式與濃稠度判斷依來源方法整理。"
+      }
+    ]
+  }
 }

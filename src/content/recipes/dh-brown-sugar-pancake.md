@@ -1,6 +1,7 @@
 ---
 title: 韓式爆漿黑糖餅
-description: 「韓式爆漿黑糖餅」的家常食材與烹調步驟，份量為 2 人份。
+searchTitle: "韓式爆漿黑糖餅｜四張餅的肉桂堅果餡怎麼包？"
+description: "50 克黑糖粉配半小匙肉桂粉和 20 克堅果碎，均分四份。麵團鬆弛 15 分鐘後包餡，捏緊收口再壓成約 1 公分厚，中小火煎到兩面金黃。"
 coverImage: /images/recipes/dh-brown-sugar-pancake.webp
 servings: 2
 prepTime: 30
@@ -46,7 +47,7 @@ faqs:
     answer: "手上與操作檯面塗抹少許植物油（手粉防黏），利用油脂潤滑防黏，包餡動作更順手且不破皮。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-12"
 ingredients:
   - name: 中筋麵粉
     amount: '150'

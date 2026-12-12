@@ -1,4 +1,5 @@
 ---
+import sharp from "sharp";
 interface Props {
   src: string;
   alt: string;
@@ -7,16 +8,20 @@ interface Props {
 
 const { src, alt, large = false } = Astro.props;
 const classNames = large ? "recipe-image recipe-image--large" : "recipe-image";
+const size = large ? await sharp("public" + src).metadata() : null;
+const thumbnail = src.replace("/images/recipes/", "/thumbs/");
 ---
 
 <div class={classNames}>
   <img
     src={src}
+    srcset={!large && thumbnail !== src ? `${thumbnail} 400w, ${src} 800w` : undefined}
+    sizes={!large && thumbnail !== src ? "(max-width: 510px) calc(100vw - 32px), (max-width: 740px) 45vw, 265px" : undefined}
     alt={alt}
     loading={large ? "eager" : "lazy"}
     fetchpriority={large ? "high" : "auto"}
     decoding="async"
-    width="800"
-    height="600"
+    width={size?.width ?? 800}
+    height={size?.height ?? 600}
   />
 </div>

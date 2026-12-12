@@ -3,9 +3,16 @@ const homeSearchError = document.querySelector("[data-home-search-error]");
 
 const splitIngredientInput = (value) =>
   value
-    .split(/[,\n\u3001\uFF0C/]+/)
+    .split(/[,;；\n\u3001\uFF0C/]+/)
     .map((item) => item.trim())
     .filter(Boolean);
+
+homeSearchForm?.addEventListener("input", ({ target }) => {
+  if (target instanceof HTMLInputElement && homeSearchError instanceof HTMLElement) {
+    homeSearchError.hidden = true;
+    target.removeAttribute("aria-invalid");
+  }
+});
 
 homeSearchForm?.addEventListener("submit", (event) => {
   event.preventDefault();

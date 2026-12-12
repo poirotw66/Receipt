@@ -1,8 +1,18 @@
 {
   "slug": "electricpot-tofu-egg-bento-side",
   "title": "電鍋豆腐蛋便當菜",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Ingredient_Mismatch",
+      "severity": "Warning",
+      "description": "蛋液中要加兩大匙冷水，備料欄漏列。提前準備問答提及本菜沒有的主食。",
+      "suggested_fix": "分列蛋液用水與外鍋水，改答蒸蛋如何分裝。",
+      "source": "agent"
+    }
+  ],
+  "revision_note": "先調蛋液再拌豆腐，區分滲水與未熟，補上續蒸方法。"
 }

@@ -1,6 +1,7 @@
 ---
 title: 藍帶豬排起司堡
-description: 薄豬里肌包入火腿和起司，裹粉煎上色後烤熟再夾入漢堡；豬肉與內餡中心均須達 74°C。
+searchTitle: "藍帶豬排起司堡｜火腿起司怎麼包？先煎後烤的做法"
+description: "豬里肌拍成約 1 公分厚，火腿起司放中央，對折壓緊再裹粉。每面先煎約 2 分鐘，轉入 200°C 烤箱續烤，分別量豬肉和夾餡中心的溫度。"
 coverImage: /images/recipes/sf-asahi-cordon-bleu-pork-burger.webp
 servings: 1
 prepTime: 20
@@ -45,7 +46,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-09-29
+updatedAt: "2026-12-12"
 ingredients:
   - name: 豬里肌薄片
     amount: "180"

@@ -15,7 +15,6 @@ carbs: 8
 category: "スープ"
 scenarios:
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - 小さな鍋
 tags:
@@ -64,7 +63,7 @@ faqs:
   answer: "粗熱を早く取り、密閉して冷蔵してください。翌日は十分に温め、葉物は食べる直前に加えます。"
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 味噌たまごスープは、手早く温かい一杯が欲しいときの定番です。

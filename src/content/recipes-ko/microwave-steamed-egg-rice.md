@@ -15,7 +15,6 @@ carbs: 54
 category: "밥·면"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 전기밥솥
 tags:
@@ -66,7 +65,7 @@ faqs:
   answer: "가능합니다. 밥이나 면과 속재료를 따로 냉장한 뒤 먹기 직전에 데워 섞으면 식감이 좋습니다."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 자취방에서 가장 게으르지만 안정적인 한 끼 중 하나입니다.

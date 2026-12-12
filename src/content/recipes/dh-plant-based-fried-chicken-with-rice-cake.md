@@ -1,6 +1,7 @@
 ---
 title: 植物肉炸雞辣炒年糕
-description: 植物肉雞塊與年糕拌入蜂蜜辣醬，煮至年糕柔軟、醬汁濃稠。
+searchTitle: "植物肉炸雞辣炒年糕｜雞塊和年糕各半的甜辣醬比例"
+description: "植物肉雞塊和韓式年糕各 150 克，醬汁用 1.5 大匙辣椒醬、一大匙蜂蜜、蒜末和水調開。雞塊先煎，再放年糕燜煮，每隔一兩分鐘翻拌。"
 coverImage: /images/recipes/dh-plant-based-fried-chicken-with-rice-cake.webp
 servings: 2
 prepTime: 15
@@ -46,7 +47,7 @@ faqs:
   answer: 依產品標示處理；多數即食素雞塊只需加熱，但不同品牌要求不同。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-12"
 ingredients:
 - name: 植物肉雞塊
   amount: '150'

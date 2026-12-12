@@ -5,8 +5,8 @@ description: Tofu with cabbage and carrot in a clear soup—light seasoning, gen
 coverImage: /images/recipes/clearout-tofu-veggie-soup.webp
 servings: 1
 prepTime: 8
-cookTime: 12
-totalTime: 20
+cookTime: 18
+totalTime: 26
 difficulty: Easy
 calories: 160
 protein: 12
@@ -15,7 +15,6 @@ carbs: 10
 category: "Soup"
 scenarios:
 - Cooking for one
-- 10-minute meals
 equipment:
 - Stockpot
 tags:
@@ -74,7 +73,7 @@ faqs:
   answer: "Yes. Cool it promptly, refrigerate it sealed, and reheat thoroughly the next day; add leafy greens just before serving."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 Clear tofu vegetable soup is an easy light dinner when you want something warm.

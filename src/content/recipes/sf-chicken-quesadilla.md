@@ -1,6 +1,7 @@
 ---
 title: 雞肉起司酥餅
-description: "玉米薄餅包入 180 公克雞胸肉、起司絲與莎莎醬，煎至餅皮金黃、起司融化，搭配酪梨醬和酸奶油。"
+searchTitle: "雞肉起司酥餅｜玉米薄餅只鋪半面，怎麼對折煎酥？"
+description: "兩張玉米薄餅各取半面鋪熟雞肉、20 公克起司絲和一大匙莎莎醬。對折後中小火每面煎約 2 到 3 分鐘，餅皮金黃、起司融化就切三角塊。"
 coverImage: /images/recipes/sf-chicken-quesadilla.webp
 servings: 2
 prepTime: 15
@@ -37,7 +38,7 @@ relatedIngredients:
   - 莎莎醬
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 玉米薄餅
     amount: "2"

@@ -1,6 +1,7 @@
 ---
 title: 墨西哥辣椒起司牛肉堡
-description: 牛絞肉肉餅搭配起司、墨西哥辣椒與生菜；肉餅中心需達 71°C。
+searchTitle: "墨西哥辣椒起司牛肉堡｜醃辣椒怎麼夾才不濕軟？"
+description: "酸黃瓜和醃墨西哥辣椒先瀝汁，麵包切面朝下烘烤。約 2 公分厚的牛肉餅翻面再放辣味傑克起司，確認肉心達 71°C 後夾入麵包。"
 coverImage: /images/recipes/sf-spicy-mexican-firecracker-burger.webp
 servings: 1
 prepTime: 10
@@ -43,7 +44,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-10-02
+updatedAt: 2026-12-12
 references:
   - label: 配方參考
     name: "Southwestern Pickled Jalapeño Burger — Food Network"

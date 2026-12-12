@@ -15,7 +15,6 @@ carbs: 16
 category: "Home cooking"
 scenarios:
 - Cooking for one
-- 10-minute meals
 equipment:
 - Skillet
 tags:
@@ -75,7 +74,7 @@ faqs:
   answer: "Drain them well and cook in batches so the pan stays hot instead of turning the vegetables soft and watery."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 A balanced solo meal with minimal shopping.

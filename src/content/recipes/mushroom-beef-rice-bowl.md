@@ -1,7 +1,8 @@
 ---
 title: 香菇牛肉蓋飯
 slug: mushroom-beef-rice-bowl
-description: 菇類與牛肉一起炒出鮮甜醬汁，蓋在白飯上簡單又有層次。
+searchTitle: "香菇牛肉蓋飯｜牛肉切丁，菇汁怎麼留來拌飯？"
+description: "菇片 80 公克先炒到出水、邊緣微焦，再加牛肉丁 100 公克煎炒。補 60 毫升水小火燉，開蓋後淋醬油短暫收汁，連汁澆飯。"
 coverImage: /images/recipes/mushroom-beef-rice-bowl.webp
 servings: 1
 prepTime: 8
@@ -76,7 +77,7 @@ relatedIngredients:
 - 白飯
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 青蔥
 - 辣椒

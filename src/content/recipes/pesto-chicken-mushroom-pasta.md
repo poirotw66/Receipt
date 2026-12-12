@@ -1,7 +1,8 @@
 ---
 title: 青蔥蒜香雞肉菇類義大利麵
 slug: pesto-chicken-mushroom-pasta
-description: 菇類與雞胸肉搭配青醬義大利麵，香氣清新又有嚼勁，一人份也能吃得很滿足。
+searchTitle: "青蔥蒜香雞肉菇類義大利麵｜先炒菇還是雞肉？"
+description: "菇片 80 公克先炒約 2 到 3 分鐘，等菇汁收乾再放雞胸條煎上色。兩根青蔥取蔥綠，搭蒜末和起司粉打成醬泥拌麵。"
 coverImage: /images/recipes/pesto-chicken-mushroom-pasta.webp
 servings: 1
 prepTime: 9
@@ -84,7 +85,7 @@ relatedIngredients:
 - 菇類
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 培根
 - 鮮奶油

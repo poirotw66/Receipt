@@ -16,7 +16,6 @@ category: "家庭料理"
 scenarios:
 - 節約料理
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - フライパン
 tags:
@@ -49,7 +48,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 水蓮
   amount: '180'

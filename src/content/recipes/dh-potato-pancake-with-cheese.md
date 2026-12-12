@@ -1,6 +1,7 @@
 ---
 title: 起司馬鈴薯煎餅
-description: 刨絲馬鈴薯與熟火腿、香腸拌成兩張小煎餅，起鍋前加莫札瑞拉起司融化。
+searchTitle: "起司馬鈴薯煎餅｜兩顆馬鈴薯做兩張餅，起司何時撒？"
+description: "馬鈴薯刨細絲，泡水 5 分鐘後瀝乾按乾。拌入麵糊分兩次攤成約 18 公分的圓餅，每張煎熟才撒 30 克莫札瑞拉，蓋鍋約 1 分鐘讓起司融化。"
 coverImage: /images/recipes/dh-potato-pancake-with-cheese.webp
 servings: 2
 prepTime: 18
@@ -50,7 +51,7 @@ faqs:
   answer: 此配方使用熟香腸；若更換生肉，需先另行煮熟並確認安全熟度。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-12"
 ingredients:
 - name: 馬鈴薯
   amount: '2'

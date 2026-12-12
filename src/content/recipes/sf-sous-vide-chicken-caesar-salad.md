@@ -1,6 +1,7 @@
 ---
 title: 經典舒肥雞凱薩沙拉
-description: "全熟舒肥雞片搭配凱薩醬拌蘿蔓、麵包丁與帕瑪森起司。"
+searchTitle: "經典舒肥雞凱薩沙拉｜麵包丁怎麼保持酥脆？"
+description: "選標示全熟可即食的舒肥雞。蘿蔓先充分脫水、拌醬再分兩盤，鋪上雞肉片，麵包丁和帕瑪森起司等上桌前才撒。"
 coverImage: /images/recipes/sf-sous-vide-chicken-caesar-salad.webp
 servings: 2
 prepTime: 15
@@ -38,7 +39,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 蘿蔓生菜
     amount: "120"

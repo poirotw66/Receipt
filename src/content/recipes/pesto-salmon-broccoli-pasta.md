@@ -1,7 +1,8 @@
 ---
 title: 青蔥蒜香鮭魚青花義大利麵
 slug: pesto-salmon-broccoli-pasta
-description: 鮭魚、青花菜與青醬義大利麵一起拌炒，海鮮與蔬菜兼具，營養與風味都更完整。
+searchTitle: "青蔥蒜香鮭魚青花義大利麵｜魚塊最後才回鍋"
+description: "鮭魚和青花菜各 100 公克。魚塊先煎到兩面金黃盛起，青花菜和麵條先拌勻青蔥醬，再輕輕翻入鮭魚，起鍋淋一小匙檸檬汁。"
 coverImage: /images/recipes/pesto-salmon-broccoli-pasta.webp
 servings: 1
 prepTime: 10
@@ -65,7 +66,7 @@ steps:
 - 湯鍋加足量水大火煮滾，加少許鹽，下義大利麵 80 公克煮至彈牙（al dente），瀝乾保留半杯煮麵水。
 - 平底鍋中高火，下橄欖油 1.5 大匙，鮭魚單層放入，煎至兩面金黃（約 4 分鐘，輕柔翻面避免碎裂），盛出備用。
 - 同鍋放入青花菜快炒 1 分鐘，關小火，加入麵條、青醬泥與 3～4 大匙煮麵水。
-- 轉大火輕柔快拌 1～2 分鐘，至麵條裹醬；放回鮭魚輕拌，淋檸檬汁 1 小匙。
+- 轉大火輕柔快拌 1～2 分鐘，至麵條裹醬；放回鮭魚輕拌，確認最厚魚塊中心達 63°C 後，淋檸檬汁 1 小匙。
 - 起鍋盛盤趁熱享用。
 tips:
 - 鮭魚最後才回鍋，拌炒動作要輕，才能保持完整魚塊。
@@ -86,7 +87,7 @@ relatedIngredients:
 - 青花菜
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 培根
 - 鮮奶油

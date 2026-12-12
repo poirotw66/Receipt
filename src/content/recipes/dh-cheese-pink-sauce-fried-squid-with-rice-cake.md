@@ -1,6 +1,7 @@
 ---
 title: 起司玫瑰醬魷魚年糕
-description: 透抽與韓式年糕以玫瑰醬燉炒，最後加入莫札瑞拉起司，份量為 2 人份。
+searchTitle: "起司玫瑰醬魷魚年糕｜年糕煮軟、透抽不久燜的順序"
+description: "透抽切圈炒到捲曲熟透，先和洋蔥盛出。年糕用 150 毫升玫瑰醬和 100 毫升高湯燜煮，開蓋才放回透抽，起鍋前拌入莫札瑞拉起司絲。"
 coverImage: /images/recipes/dh-cheese-pink-sauce-fried-squid-with-rice-cake.webp
 servings: 2
 prepTime: 22
@@ -46,7 +47,7 @@ faqs:
     answer: "乾年糕先泡溫水 10 分鐘，下鍋後保持中小火煮約 4～5 分鐘，期間需適度以鏟子推動翻勻，熟透後再加起司熄火燜融。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 透抽
     amount: "150"

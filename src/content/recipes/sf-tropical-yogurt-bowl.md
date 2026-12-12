@@ -1,6 +1,7 @@
 ---
 title: 熱帶水果優格碗
-description: 以原味優格為底，搭配芒果、香蕉、鳳梨、燕麥脆片與少量蜂蜜。
+searchTitle: "熱帶水果優格碗｜芒果鳳梨怎麼鋪，燕麥脆片才不軟？"
+description: "180 公克原味優格配芒果、鳳梨和半根香蕉。先瀝去切果多餘的汁液，留一角乾爽的位置，吃之前再加 25 公克燕麥脆片。"
 coverImage: /images/recipes/sf-tropical-yogurt-bowl.webp
 servings: 1
 prepTime: 10
@@ -37,11 +38,11 @@ references:
     name: Washing Food — USDA FSIS
     url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food
     note: USDA FSIS 建議為品質與食安，立即冷藏切好的水果等食材。
-intro: 這款冷食水果碗以原味優格為主體，水果與燕麥脆片增加口感；不加入橄欖油或鹽。
+intro: "這份時間以手邊有容易分切的小份水果估算。若要處理整顆鳳梨，削皮、去目和切芯要另留時間。想帶出門就把脆片另外裝，吃的時候再撒。"
 steps:
   - 先以流動清水洗淨芒果、香蕉和鳳梨表面，再用乾淨紙巾擦乾；用乾淨的刀和砧板將芒果、鳳梨切成一口大小，香蕉切片。切好的水果儘快冷藏，或直接組碗並立即食用。
-  - 將原味優格舀入碗中，鋪上芒果、香蕉和鳳梨。
-  - 食用前撒燕麥脆片並淋少量蜂蜜，立即享用以保持脆片口感。
+  - 將無糖原味優格 180 公克舀入碗中。瀝去多餘果汁，分區鋪上芒果 100 公克、鳳梨 80 公克和半根香蕉的切片。
+  - 食用前在水果上淋蜂蜜 1 小匙，在另一側撒燕麥脆片 25 公克，立即享用以保持脆片口感。
 tips:
   - 若水果和優格先組好，燕麥脆片會吸水變軟；建議食用前才加入。
 storage: 優格與切好的水果保持冷藏，切果後當天食用；組碗後立即享用，燕麥脆片分開保存。
@@ -55,12 +56,12 @@ customAdditions: []
 faqs:
   - question: 可以用冷凍水果嗎？
     answer: 可以，先在冰箱解凍並瀝掉多餘水分，再放到優格上；燕麥脆片仍在食用前加入。
-  - question: "熱帶水果優格碗如何擺出層次分明的網美賣相？"
-    answer: "希臘優格作為厚實基底，水果（芒果、奇異果、香蕉）切均勻薄片沿碗緣放射狀排列；中間灑上燕麥脆片、奇亞籽與少許蜂蜜點綴。"
+  - question: 芒果和鳳梨切好後一直出汁，怎麼擺才不會把優格拌稀？
+    answer: 先用湯匙把果肉舀起，讓多餘果汁留在小碗裡。沿著碗邊分區放芒果、鳳梨和香蕉，別來回攪拌。脆片留到開吃前再撒。
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-10-02
+updatedAt: "2026-12-12"
 ingredients:
   - name: 無糖原味優格
     amount: "180"

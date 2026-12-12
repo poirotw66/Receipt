@@ -1,7 +1,8 @@
 ---
 title: 洋蔥牛肉片
 slug: onion-beef-slices
-description: 洋蔥甜香搭配薄牛肉片快炒，醬汁濃郁，很適合配白飯。
+searchTitle: "洋蔥牛肉片｜逆紋切多薄？蠔油醬汁何時加？"
+description: "150 公克牛肉逆紋切成約 3 毫米薄片。洋蔥先炒到邊緣微焦，推到一旁再把牛肉單層鋪開。肉片翻炒變色後才倒蠔油醬汁，快速炒熟。"
 coverImage: /images/recipes/onion-beef-slices.webp
 servings: 1
 prepTime: 8
@@ -65,7 +66,7 @@ relatedIngredients:
 - 洋蔥
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 青蔥
 - 辣椒

@@ -1,7 +1,8 @@
 ---
 title: 蒜香豆腐雞胸主菜
 slug: garlic-tofu-chicken-pan-main
-description: 把雞胸肉和豆腐同鍋煎炒，蒜香與醬香融合，是高蛋白的家常主菜。
+searchTitle: "蒜香豆腐雞胸主菜｜半盒豆腐先煎，雞丁怎麼排？"
+description: "雞胸肉 220 克切成約 2 公分丁，拌蒜末和醬油。趁醃肉時把豆腐煎到兩面微黃盛起，騰出鍋面攤平雞丁，翻面後再加豆腐拌炒。"
 coverImage: /images/recipes/garlic-tofu-chicken-pan-main.webp
 servings: 2
 prepTime: 9
@@ -51,7 +52,7 @@ steps:
 - 平底鍋中火熱 橄欖油 1 大匙，豆腐單層下鍋，每面煎 1.5～2 分鐘至微金黃，盛出備用。
 - 同鍋補 橄欖油 0.5 大匙，雞胸丁攤平，中火煎 2 分鐘至表面變白、底部微焦。
 - 翻面續煎 1～2 分鐘，下豆腐回鍋，大火翻炒 1 分鐘讓蒜香釋出。
-- 中心無粉紅生肉、豆腐熱透即可起鍋；試味後補 鹽 少許 調整。
+- 用食物溫度計確認最厚雞丁中心達 74°C、豆腐熱透即可起鍋；試味後補 鹽 少許 調整。
 tips:
 - 雞胸塊不要切太大，熟度較容易控制。
 
@@ -70,7 +71,7 @@ relatedIngredients:
 - 蒜頭
 featured: false
 publishedAt: '2026-07-09'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 杏鮑菇
 - 玉米筍

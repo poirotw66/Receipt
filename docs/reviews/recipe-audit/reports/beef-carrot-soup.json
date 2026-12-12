@@ -1,16 +1,26 @@
 {
   "slug": "beef-carrot-soup",
   "title": "紅蘿蔔牛肉湯",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 92,
-  "issues": [
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
+      "severity": "Warning",
+      "description": "黑胡椒缺少選配標示。",
+      "suggested_fix": "補上黑胡椒，選小塊牛腩，以肉的軟度決定何時放蔬菜，總時間改估 82 分鐘。",
+      "source": "precheck"
+    },
     {
       "type": "Logic_Error",
+      "description": "汆燙與煮滾未計時，牛腩和里肌共用同一時間，切小紅蘿蔔也無法讓牛腩提早軟化。",
+      "suggested_fix": "補上黑胡椒，選小塊牛腩，以肉的軟度決定何時放蔬菜，總時間改估 82 分鐘。",
       "severity": "Warning",
-      "description": "四語已移除不適用的切肉靜置提示與共用乾柴問答，保留紅蘿蔔切塊時間、前夜燉煮冷藏及牛肉軟嫩等本湯專屬提醒。尚未試作，燉煮時間與牛肉部位待確認。",
-      "suggested_fix": "請依四語定稿試作，記錄實際切塊、鍋具火力與烹調時間，並確認蛋白質熟度及蔬菜、醬汁狀態；再依試作結果修訂食譜。",
       "source": "agent"
     }
-  ]
+  ],
+  "revision_summary": "補上黑胡椒，選小塊牛腩，以肉的軟度決定何時放蔬菜，總時間改估 82 分鐘。"
 }

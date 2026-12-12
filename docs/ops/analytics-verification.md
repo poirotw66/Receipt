@@ -13,6 +13,10 @@
 
 | 事件 | 觸發時機 | 主要參數 |
 | --- | --- | --- |
+| `guide_recipe_click` | 指南連到繁中食譜 | `guide_slug`, `recipe_slug` |
+| `guide_fridge_click` | 指南連到冰箱工具 | `guide_slug` |
+| `fridge_results_view` | 有推薦卡的結果區首次進入可視範圍，含預填食材的入口，每次載入至多一次 | `result_count` |
+| `fridge_recipe_click` | 點擊冰箱結果內的食譜卡 | `recipe_slug`，同時保留原卡片事件 |
 | `recipe_card_click` | 點擊任一食譜卡 | `recipe_slug`, `link_url` |
 | `fridge_search` | 主動送出冰箱食材 | 食材、命中、偏好與結果數量 |
 | `language_change` | 切換網站語言 | `target_locale`, `target_path` |

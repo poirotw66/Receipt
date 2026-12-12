@@ -15,7 +15,6 @@ carbs: 18
 category: "Soup"
 scenarios:
 - Budget-friendly meals
-- 10-minute meals
 equipment:
 - Stockpot
 ingredients:
@@ -75,7 +74,7 @@ relatedIngredients:
 - 洋蔥
 featured: false
 publishedAt: '2026-07-12'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - Fish balls
 - Tofu

@@ -1,7 +1,8 @@
 ---
 title: 蒜頭高麗菜豆腐煮
 slug: garlic-cabbage-tofu-braise
-description: 把高麗菜與豆腐用蒜頭和少量醬油燉煮，清爽但有飽足感，適合平日晚餐。
+searchTitle: "蒜頭高麗菜豆腐煮｜一盒豆腐只加兩大匙水怎麼燜？"
+description: "高麗菜 220 克先和蒜末炒到邊緣微透，放豆腐和醬油後補兩大匙水。蓋鍋小火燉 8 到 10 分鐘，讓菜汁慢慢滲出，最後開蓋收汁。"
 coverImage: /images/recipes/garlic-cabbage-tofu-braise.webp
 servings: 2
 prepTime: 8
@@ -15,7 +16,6 @@ carbs: 19
 category: "家常菜"
 scenarios:
 - 省錢料理
-- 10 分鐘料理
 equipment:
 - 湯鍋
 ingredients:
@@ -32,6 +32,9 @@ ingredients:
   unit: 瓣
   isCore: true
 seasonings:
+- name: 水
+  amount: "2"
+  unit: 大匙
 - name: 橄欖油
   amount: '1'
   unit: 小匙
@@ -54,8 +57,8 @@ steps:
 - 開蓋中火收汁 1～2 分鐘，以鹽試味；高麗菜應軟而不爛、豆腐完整即可起鍋。
 tips:
 - 豆腐可先乾煎再下鍋，口感會更扎實。
-- 蔬菜下鍋前盡量瀝乾，避免鍋內水分過多而變成燜煮，口感會更清脆。
-storage: 冷藏可放 1 天，建議小火回溫避免豆腐碎裂。
+- 把厚梗鋪在鍋底、葉片和豆腐放上層。燉煮時輕晃湯鍋，再把鍋邊的蒜香醬汁舀到豆腐上，豆腐較不易碎。
+storage: "豆腐和少量湯汁一起分裝淺盒，儘快冷藏，建議隔天內吃完。小火加熱，讓中心達 74°C。"
 substitutions:
 - 可加少量菇類提升鮮味。
 faqs:
@@ -63,15 +66,15 @@ faqs:
   answer: 不一定，但蒜頭能讓整體味道更立體。
 - question: 可以配飯嗎？
   answer: 可以，湯汁拌飯很適合。
-- question: "蔬菜出水時怎麼辦？"
-  answer: "先把食材表面水分瀝乾，並分批下鍋保留鍋面溫度，就能減少出水與軟爛。"
+- question: "只加兩大匙水，燉到一半快乾鍋怎麼辦？"
+  answer: "先轉小火，沿鍋邊補一大匙熱水再蓋鍋。若梗已軟透、豆腐也熱了，就不用再開大火收汁，先試鹹淡。"
 relatedIngredients:
 - 高麗菜
 - 豆腐
 - 蒜頭
 featured: false
 publishedAt: '2026-06-06'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 肉絲
 - 蝦仁

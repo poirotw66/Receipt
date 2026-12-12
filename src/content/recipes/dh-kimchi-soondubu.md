@@ -1,6 +1,7 @@
 ---
 title: 泡菜豬肉嫩豆腐煲
-description: 泡菜、豬肉片與嫩豆腐煮成的 2 人份韓式湯鍋，雞蛋煮至全熟。
+searchTitle: "泡菜豬肉嫩豆腐煲｜先炒豬肉還是先煮泡菜？"
+description: "蒜末、洋蔥和辣椒醬炒香後，豬肉薄片先翻炒約 2 至 3 分鐘。倒入高湯和醬油煮滾才加泡菜，等豬肉煮熟入味再下嫩豆腐。"
 coverImage: /images/recipes/dh-kimchi-soondubu.webp
 servings: 2
 prepTime: 20
@@ -48,7 +49,7 @@ faqs:
     answer: 確認雞蛋中心達71°C，且蛋白與蛋黃完全凝固後再食用。
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 嫩豆腐
     amount: "1"

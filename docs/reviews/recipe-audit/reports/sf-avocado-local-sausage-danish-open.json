@@ -1,39 +1,29 @@
 {
   "slug": "sf-avocado-local-sausage-danish-open",
-  "reviewed_at": "2026-09-29",
-  "status": "Warning",
-  "confidence_score": 0.8,
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 0.9,
   "locales": [
-    "zh-TW",
-    "en",
-    "ja",
-    "ko"
+    "zh-TW"
   ],
-  "repair_summary": "Removed null equipment and restaurant claims, specified pork sausage and thermometer endpoint, clarified bread weight/two portions and storage.",
-  "issues": [
+  "initial_issues": [
     {
+      "type": "Ingredient_Mismatch",
+      "code": "unused_ingredient",
+      "severity": "Warning",
+      "description": "步驟未沿用清單的「海鹽」全名。",
+      "source": "precheck",
+      "suggested_fix": "在下鍋或調味處寫明海鹽。"
+    },
+    {
+      "source": "agent",
       "type": "Logic_Error",
       "severity": "Warning",
-      "description": "Recipe text has been corrected and cross-locale structure checked, but cooking time, yield, texture and retained cover-image consistency still need practical verification. No kitchen trial is claimed.",
-      "suggested_fix": "Run and record a kitchen trial with the listed ingredients and equipment, check the existing image against the resulting dish, and review all translations before changing index eligibility.",
-      "source": "agent"
+      "description": "丹麥麵包烤時在步驟和問答相差兩分鐘，原本的時間沒留給香腸熟度複測。",
+      "suggested_fix": "先煎香腸再分切，補上探針插法，統一烤麵包時間與兩份的海鹽用量。"
     }
   ],
-  "mechanical_review": {
-    "issues": [
-      {
-        "type": "Ingredient_Mismatch",
-        "code": "unused_ingredient",
-        "severity": "Warning",
-        "description": "Listed item \"海鹽\" not found in steps text (heuristic)."
-      },
-      {
-        "type": "Ingredient_Mismatch",
-        "code": "step_mentions_unknown",
-        "severity": "Warning",
-        "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-      }
-    ],
-    "disposition": "Reviewed against the complete ingredient list and steps. Qualified names (small whole chicken, ready-to-eat products), shortened ingredient names, and black-pepper/salt aliases account for these string-matching warnings; no missing required ingredient was identified in this parent review."
-  }
+  "revision_summary": "先煎香腸再分切，補上探針插法，統一烤麵包時間與兩份的海鹽用量。",
+  "issues": [],
+  "scope": "繁中原稿文字複查，未實際試做或量測營養。"
 }

@@ -1,0 +1,83 @@
+<button class="library-open" hidden type="button" aria-haspopup="dialog" aria-label="我的食譜，收藏與最近瀏覽" title="收藏與最近瀏覽">
+  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+    <path d="M12 21 3.6 12.6A5.6 5.6 0 0 1 12 5.2a5.6 5.6 0 0 1 8.4 7.4Z"/>
+  </svg>
+  <span>我的食譜</span>
+</button>
+<span role="status" class="library-toast" hidden></span>
+<dialog class="library" aria-labelledby="library-title">
+  <div class="library-top">
+    <h2 id="library-title">我的食譜</h2>
+    <form method="dialog"><button>關閉</button></form>
+  </div>
+  <div class="library-tabs">
+    <button type="button" data-shelf="saved" aria-pressed="true">我的收藏</button>
+    <button type="button" data-shelf="recent" aria-pressed="false">最近瀏覽</button>
+  </div>
+  <div class="library-content">
+    <p data-library-notice role="status"></p>
+    <div data-history-actions hidden>
+      <button type="button" data-tracking>暫停記錄</button>
+      <button type="button" data-clear>清空最近瀏覽</button>
+    </div>
+    <p data-library-empty></p>
+    <ul data-library-list></ul>
+    <a href="/recipes/" class="library-browse">瀏覽全部食譜 →</a>
+  </div>
+</dialog>
+<script>
+  import { initLibrary } from "../lib/recipe-library-client";
+  initLibrary();
+</script>
+<style is:global>
+  .library-open:not([hidden]), .recipe-heart, .library button, .library-browse {
+    display: inline-flex; align-items: center; justify-content: center; gap: .35rem;
+    background: var(--porcelain); border: 1px solid var(--bran-line); border-radius: var(--radius-md);
+    min-width: 44px; min-height: 44px; color: var(--scallion-deep); cursor: pointer;
+    font-weight: 600; padding: .35rem .7rem; line-height: 1.4; white-space: nowrap;
+  }
+  .recipe-heart:hover, .library-open:hover, .library button:hover { border-color: var(--caramel-line); }
+  .recipe-card > .recipe-heart {
+    position: absolute; top: .65rem; right: .65rem; border-radius: 50%;
+    padding: 0; box-shadow: 0 2px 9px #3a322c24;
+  }
+  .fridge-result-card > .recipe-heart { left: .5rem; right: auto; }
+  .recipe-heart[aria-pressed=true] { color: #a7372b; }
+  .recipe-heart[aria-pressed=true] svg, .library-open.has-saved svg { fill: var(--tomato); stroke: #a7372b; }
+  .library-toast:not([hidden]) {
+    position: fixed; top: calc(100% + .5rem); left: 50%; transform: translateX(-50%);
+    background: var(--scallion-deep); color: white; padding: .6rem 1rem;
+    border-radius: var(--radius-md); width: max-content; max-width: 90vw; pointer-events: none;
+  }
+  .library {
+    padding: 0; background: var(--rice); color: var(--soy-ink); border: none; border-radius: var(--radius-lg);
+    width: min(32rem, 96vw); max-width: 96vw; max-height: 88dvh; box-shadow: var(--shadow-lg); text-align: left;
+  }
+  .library[open] { display: flex; flex-direction: column; }
+  body:has(.library[open], .food-photo[open]) { overflow: hidden; }
+  .library::backdrop { background: rgb(43 33 23 / .55); }
+  .library-top, .library-tabs, .library [data-history-actions]:not([hidden]), .library li {
+    display: flex; align-items: center; justify-content: space-between; gap: .5rem;
+  }
+  .library-top { padding: 1rem 1rem .6rem; }
+  .library-top h2 { margin: 0; font: 700 1.5rem var(--font-display); }
+  .library-tabs { padding-inline: 1rem; border-bottom: 1px solid var(--bran-line); }
+  .library-tabs button { flex: 1; border: 0; border-radius: 0; background: none; border-bottom: 3px solid transparent; }
+  .library-tabs [aria-pressed=true] { border-color: var(--scallion); color: var(--soy-ink); }
+  .library-content { overflow: auto; overscroll-behavior: contain; padding: 0 1rem 1rem; }
+  .library [data-library-notice] { color: var(--mushroom); font-size: .9rem; }
+  .library [data-history-actions] { flex-wrap: wrap; }
+  .library button:disabled { opacity: .6; cursor: default; }
+  .library ul { list-style: none; margin: .6rem 0; padding: 0; }
+  .library li { padding: .7rem 0; border-bottom: 1px solid var(--bran-line); }
+  .library li a { display: flex; gap: .7rem; flex: 1; align-items: center; text-decoration: none; line-height: 1.45; }
+  .library li a:hover strong { text-decoration: underline; }
+  .library li img { object-fit: cover; width: 72px; height: 72px; flex: none; border-radius: 8px; }
+  .library small { display: block; color: var(--mushroom); margin-top: .3rem; }
+  .library-browse { width: 100%; background: var(--scallion-deep); color: white; text-decoration: none; }
+  @media (min-width: 480px) and (max-width: 1150px) {
+    .library-open span { display: none; }
+    .library-open:not([hidden]) { padding: 0; }
+  }
+  @media print { .recipe-heart, .library-open:not([hidden]), .library[open] { display: none; } }
+</style>

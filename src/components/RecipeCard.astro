@@ -39,9 +39,10 @@ if (recipe.slug.startsWith("sf-")) {
   data-recipe-time={String(recipe.data.totalTime)}
   data-recipe-equipment={equipmentText}
   data-brand={brand}
+  data-save-card={locale === "zh-TW" ? recipe.slug : undefined}
 >
   <a class="recipe-card__link" href={recipeHref}>
-    <RecipeImage src={recipe.data.coverImage} alt={`${recipe.data.title}成品圖`} />
+    <RecipeImage src={recipe.data.coverImage} alt={locale === "zh-TW" ? `${recipe.data.title}料理示意圖` : recipe.data.title} />
     <div class="card-body">
       <div class="recipe-card__facts" aria-label="快速資訊">
         <span class="chip chip-emphasis">{highlights.timeLabel}</span>

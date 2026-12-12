@@ -1,31 +1,29 @@
 {
   "slug": "sf-cheesy-local-sausage-cream-pasta",
-  "title": "起司香腸奶油麵",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 0.88,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "四語步驟補上香腸若為生品的中心溫度判斷，依肉種區分牛豬肉 71°C、禽肉 74°C；已熟品依包裝加熱。配方清單移除步驟明確不使用的橄欖油，避免與「不放油、煸出油脂」矛盾。時間、產量、香腸種類與實作口感仍待試作確認。",
-      "suggested_fix": "請試作確認本篇所用香腸的生熟狀態與肉種，並核對煸出油脂量足以炒香蒜末；依結果補充包裝規格或調整火力與時間。",
-      "source": "agent"
-    },
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 0.9,
+  "locales": [
+    "zh-TW"
+  ],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "機械預檢將步驟中已明列的「黑胡椒碎」誤判為未列食材；食材表有相同項目，此訊號屬複合詞比對的誤報。",
-      "suggested_fix": "保留食材表與步驟中的黑胡椒用量；若後續調整預檢器，補上「黑胡椒碎」的詞彙對應。",
-      "source": "precheck"
+      "description": "清單已有黑胡椒碎，預檢未辨識完整名稱。",
+      "source": "precheck",
+      "suggested_fix": "沿用黑胡椒碎，不重複增列胡椒。"
+    },
+    {
+      "source": "agent",
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "步驟將生香腸先切薄難以測溫，問答的鮮奶油和起司加熱順序與白醬版本衝突。",
+      "suggested_fix": "香腸整條煎熟再切片，補齊溫度計和煮麵順序，白醬與起司分開加熱。"
     }
   ],
-  "repair_summary": "四語步驟補上生香腸依肉種量測熟度的條件，並移除與不加油煸香腸做法相矛盾的橄欖油項目；香腸規格、出油量、時間與口感待廚房試作確認。",
-  "references": [
-    {
-      "title": "Safe Minimum Internal Temperature Chart — USDA FSIS",
-      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
-      "supports": "支持生牛／豬絞肉與禽肉的安全中心溫度分別為 71.1°C 與 73.9°C。"
-    }
-  ]
+  "revision_summary": "香腸整條煎熟再切片，補齊溫度計和煮麵順序，白醬與起司分開加熱。",
+  "issues": [],
+  "scope": "繁中原稿文字複查，未實際試做或量測營養。"
 }

@@ -15,7 +15,6 @@ carbs: 7
 category: "국·탕"
 scenarios:
 - 무고기 요리
-- 10분 요리
 - 다이어트 요리
 equipment:
 - 냄비
@@ -49,7 +48,7 @@ customAdditions:
 - 참기름
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 미나리
   amount: "150"

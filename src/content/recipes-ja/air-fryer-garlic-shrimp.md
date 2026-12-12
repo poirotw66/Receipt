@@ -15,7 +15,6 @@ carbs: 4
 category: "主菜"
 scenarios:
 - ノンフライヤー料理
-- 10分でできる料理
 equipment:
 - エアフライヤー
 tags:
@@ -72,7 +71,7 @@ faqs:
   answer: "表示時間で一度確認し、最も厚い部分の火通りを見ます。必要なら2～3分ずつ追加してください。"
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 下ごしらえから20分以内で仕上がる、平日の夕食向きメニューです。

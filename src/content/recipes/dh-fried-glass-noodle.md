@@ -1,6 +1,7 @@
 ---
 title: 蔬菜韓式炒冬粉
-description: 以韓式地瓜冬粉、菠菜、胡蘿蔔、洋蔥與鮮木耳做成兩人份配菜；冬粉浸泡時間已列入備料時間。
+searchTitle: "蔬菜韓式炒冬粉｜地瓜冬粉泡多久，菠菜何時放？"
+description: "韓式地瓜冬粉先泡冷水約 40 分鐘，依包裝煮軟剪短。洋蔥和紅蘿蔔先炒，再加木耳，等菠菜剛變軟就放冬粉和調味汁快炒。"
 coverImage: /images/recipes/dh-fried-glass-noodle.webp
 servings: 2
 prepTime: 45
@@ -47,7 +48,7 @@ faqs:
 
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 韓式地瓜冬粉（乾）
   amount: '100'

@@ -1,95 +1,102 @@
 ---
 title: 西班牙辣炒海陸飯
-description: "番紅花飯搭配蝦、蛤蜊、香腸和起司；以辣椒、海鹽與黑胡椒調味，分次拌入高湯。"
+searchTitle: "西班牙辣炒海陸飯｜番紅花飯偏硬怎麼補高湯？"
+description: "用 220 公克熟番紅花飯，沿鍋邊一次只淋一大匙高湯，拌到積液消失再試飯粒。等飯炒鬆才放回煎蝦、熟香腸和蒸蛤蜊。"
 coverImage: /images/recipes/sf-spicy-spanish-surf-and-turf-rice.webp
 servings: 1
 prepTime: 18
-cookTime: 18
-totalTime: 36
+cookTime: 25
+totalTime: 43
 difficulty: 中等
-calories: 630
-protein: 35
-fat: 21
-carbs: 75
 category: "飯麵"
 scenarios:
-  - 一人料理
-  - 高蛋白料理
+- 一人料理
+- 高蛋白料理
 equipment:
-  - 平底鍋
-  - 湯鍋
+- 平底鍋
+- 湯鍋
+- 蒸架
+- 食物溫度計
 tags:
-  - 主餐飯麵
-intro: "先煸香腸並炒香香料，再加入蛤蜊與蝦煮至蛤蜊開殼、蝦肉不透明；海鮮取出後，用鍋底汁拌炒番紅花飯並分次加入高湯。"
+- 主餐飯麵
+intro: 用已煮好的番紅花飯做單人炒飯。蛤蜊另鍋蒸，炒飯時只補需要的高湯，免得整盤飯泡在湯裡。
 steps:
-  - "備料：蛤蜊 400 公克吐沙洗淨；蝦 120 公克去殼留尾；香腸 140 公克切厚片；起司 40 公克刨絲；番紅花飯 220 公克備妥；高湯 200 毫升加熱保溫。"
-  - "平底鍋中火下橄欖油 1 大匙，煸香腸約 2 分鐘至出油、邊緣微焦；加入辣椒碎 1/2 小匙、海鹽 1/3 小匙、黑胡椒碎 1/4 小匙炒香。"
-  - "下蛤蜊與蝦，加蓋以中火煮約 3～4 分鐘；蛤蜊一開殼就先夾出，未開殼者丟棄。蝦煮至肉色不透明、以食物溫度計量測最厚處中心達 63°C 再取出；若未達溫，續煮並再測。鍋底汁留用。"
-  - "加入番紅花飯 220 公克與鍋底汁拌炒約 1 分鐘。"
-  - "熱高湯以每次約半杓分次加入，持續推拌 3～4 回、約 6 分鐘，讓米飯吸收；材料表列出 200 毫升，實際吸收量需試作確認。"
-  - "將蛤蜊、蝦與香腸回鍋，大火快炒約 1 分鐘拌勻，避免海鮮持續久煮。"
-  - "關火後加入起司 40 公克拌至半融，讓番紅花飯均勻裹上食材。"
-  - "盛盤趁熱上桌。"
+- 準備熱的熟番紅花飯 220 公克。全熟香腸 50 公克切片，起司 15 公克刨絲。已吐沙的帶殼蛤蜊 150 公克洗淨，丟棄破殼或已開口的。蝦去殼後取 70 公克，去腸泥、擦乾。處理生鮮後洗手並清洗砧板。
+- 附蓋湯鍋放蒸架，加水至架下煮滾。蒸氣充足後放上蛤蜊，加蓋蒸 4 至 9 分鐘，取出開殼且肉已熟的蛤蜊，仍閉合的丟棄。
+- 平底鍋中火熱橄欖油 1 大匙，先煎香腸至邊緣微焦，盛出。蝦攤平煎至兩面變色、最厚處呈珍珠白且完全不透明，移到乾淨盤子。
+- 用鍋底油小火炒香辣椒碎 1/2 小匙與黑胡椒碎 1/4 小匙。加入番紅花飯，轉中火用鍋鏟背壓散飯團。
+- 高湯備 60 毫升，若米粒偏硬，沿鍋邊一次淋 1 大匙，拌到看不見積液再決定是否加下一匙。
+- 米粒鬆開後，放回熟香腸、蝦和蛤蜊，翻拌至整鍋熱透。
+- 關火拌入起司，利用餘溫融化。試味後若偏淡才加少許海鹽。
+- 盛盤時把蛤蜊排在飯面，趁米粒仍分明時上桌。
 tips:
-  - "蝦按食材清單使用 120 公克；蛤蜊先吐沙洗淨，煮至殼打開、蝦肉不透明後取出，避免持續加熱。"
-  - "保留鍋底汁拌炒番紅花飯；高湯 200 毫升先加熱，再按約半杓分次加入，米飯吸收後再續加。"
-  - "起司在關火後拌入；海鮮取出後最後回鍋翻拌，照步驟縮短再次加熱時間。"
-storage: "現做現吃較合適；剩食於 2 小時內冷藏，食用前回熱至中心 74°C。"
+- 蝦和香腸先盛出，等飯收乾才放回去，避免蝦在鍋裡反覆加熱。
+storage: 海鮮和飯分開保存。熟飯分裝淺盒，1 小時內冷藏，24 小時內吃完。只復熱一次，中心加熱至 74°C。
 substitutions:
-  - 義大利麵
-  - 香米
+- 熟白飯
 relatedIngredients:
-  - 番紅花飯
-  - 蝦
-  - 蛤蜊
-  - 香腸
-customAdditions:
-  - 辣椒碎加量
-  - 自製辣醬
+- 番紅花飯
+- 蝦
+- 蛤蜊
+- 香腸
+customAdditions: []
 featured: false
-publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+publishedAt: 2026-06-09
+updatedAt: 2026-12-12
 ingredients:
-  - name: 番紅花飯
-    amount: "220"
-    unit: 公克
-    isCore: true
-  - name: 蝦
-    amount: "120"
-    unit: 公克
-    isCore: true
-  - name: 高湯
-    amount: "200"
-    unit: 毫升
-    isCore: false
-  - name: 蛤蜊
-    amount: "400"
-    unit: 公克
-    isCore: true
-  - name: 香腸
-    amount: "140"
-    unit: 公克
-    isCore: true
-  - name: 起司
-    amount: "40"
-    unit: 公克
-    isCore: false
+- name: 番紅花飯
+  amount: "220"
+  unit: 公克
+  isCore: true
+- name: 蝦
+  amount: "70"
+  unit: 公克
+  isCore: true
+- name: 高湯
+  amount: "60"
+  unit: 毫升
+  isCore: false
+- name: 蛤蜊
+  amount: "150"
+  unit: 公克
+  isCore: true
+- name: 全熟香腸
+  amount: "50"
+  unit: 公克
+  isCore: true
+- name: 起司
+  amount: "15"
+  unit: 公克
+  isCore: false
 seasonings:
-  - name: 橄欖油
-    amount: "1"
-    unit: 大匙
-  - name: 海鹽
-    amount: 1/3
-    unit: 小匙
-  - name: 黑胡椒碎
-    amount: 1/4
-    unit: 小匙
-  - name: 辣椒碎
-    amount: 1/2
-    unit: 小匙
+- name: 橄欖油
+  amount: "1"
+  unit: 大匙
+- name: 海鹽
+  amount: 少許
+  unit: ""
+- name: 黑胡椒碎
+  amount: 1/4
+  unit: 小匙
+- name: 辣椒碎
+  amount: 1/2
+  unit: 小匙
 faqs:
-  - question: "海鮮何時可以先取出？"
-    answer: "依步驟，蛤蜊殼打開且蝦肉不透明時取出海鮮，再用鍋底汁處理番紅花飯；這樣也避免海鮮留在鍋中一起吸收高湯。"
-  - question: "高湯要一次全部倒入嗎？"
-    answer: "不用。步驟指示以約半杓分次加入，讓米飯吸收後再續加；材料表列 200 毫升，實際吸收量需試作確認。"
+- question: 能用生香腸嗎？
+  answer: 這裡的短煎只為全熟香腸上色。若買到生香腸，請先按包裝指示完全煮熟，再切片使用。
+- question: 鍋底已經有湯怎麼辦？
+  answer: 先停加高湯，把飯攤薄，中火敞鍋讓水分蒸發。鍋鏟推開飯時鍋底沒有液體流回，就可以加回配料。
+references:
+- label: 熟度與復熱
+  name: FoodSafety.gov
+  url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  note: 剩食復熱時，中心需達 74°C。
+- label: 帶殼貝類
+  name: 美國 CDC
+  url: https://www.cdc.gov/vibrio/prevention/index.html
+  note: 鍋內已有蒸氣才放入帶殼蛤蜊，蒸 4 至 9 分鐘。煮後仍閉合的丟棄。
+- label: 熟飯保存
+  name: 英國食品標準局
+  url: https://www.food.gov.uk/sites/default/files/media/document/sfbb-childminders-pack-reheating.pdf#page=2
+  note: 熟飯儘快降溫冷藏，24 小時內用完，只復熱一次。
 ---

@@ -1,6 +1,7 @@
 ---
 title: "煙燻鮭魚凱薩沙拉"
-description: "冷燻鮭魚搭配凱薩醬與爽脆生菜，免開大火也能完成一道精緻沙拉。"
+searchTitle: "煙燻鮭魚凱薩沙拉｜用熟蛋黃自調凱薩醬"
+description: "一顆熟蛋黃搗碎，加入蒜末、檸檬汁和起司粉，慢慢拌入兩大匙橄欖油。先用三分之二的醬拌乾爽生菜，再鋪 100 公克煙燻鮭魚。"
 coverImage: /images/recipes/smoked-salmon-caesar-salad.webp
 servings: 1
 prepTime: 8
@@ -14,7 +15,6 @@ carbs: 10
 category: "家常菜"
 scenarios:
 - 一人料理
-- 10 分鐘料理
 equipment:
 - 小碗
 tags:
@@ -72,7 +72,7 @@ steps:
 storage: "現拌現吃；魚片隔夜風味會下降。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 ---
 

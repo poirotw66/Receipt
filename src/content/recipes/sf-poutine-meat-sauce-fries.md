@@ -1,6 +1,7 @@
 ---
 title: 普丁肉醬薯條
-description: "冷凍薯條依包裝方式直接烹調，再拌起司醬並分次淋上肉汁醬與起司凝乳。"
+searchTitle: "普丁肉醬薯條｜起司凝乳和肉汁先放哪個？"
+description: "250 公克熱薯條先拌兩大匙起司醬，薄薄裹住表面。鋪上 100 公克起司凝乳，再分次淋入 150 毫升溫熱牛肉肉汁醬，趁脆上桌。"
 coverImage: /images/recipes/sf-poutine-meat-sauce-fries.webp
 servings: 2
 prepTime: 18
@@ -38,7 +39,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 冷凍薯條
     amount: "250"

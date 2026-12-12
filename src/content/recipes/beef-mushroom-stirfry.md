@@ -1,7 +1,8 @@
 ---
 title: 牛肉炒香菇
 slug: beef-mushroom-stirfry
-description: 牛肉與菇類大火快炒，鮮味足、步驟短，配飯或單吃都合適。
+searchTitle: "牛肉炒香菇｜香菇先炒乾，牛肉絲再下鍋"
+description: "100 公克菇片出水後繼續炒 2 至 3 分鐘，表面略乾就先盛出。牛肉逆紋切絲，大火炒至變色再倒回香菇，最後淋黑胡椒醬油炒熟。"
 coverImage: /images/recipes/beef-mushroom-stirfry.webp
 servings: 1
 prepTime: 7
@@ -67,7 +68,7 @@ relatedIngredients:
 - 菇類
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 青蔥
 - 辣椒

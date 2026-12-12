@@ -15,7 +15,6 @@ carbs: 11
 category: "Home cooking"
 scenarios:
 - Bento-friendly dishes
-- 10-minute meals
 equipment:
 - Skillet
 tags:
@@ -48,7 +47,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ingredients:
 - name: Water dropwort
   amount: "200"

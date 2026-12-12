@@ -17,7 +17,6 @@ scenarios:
 - Use up the fridge
 - Leftover rice meals
 - Cooking for one
-- 10-minute meals
 equipment:
 - Skillet
 tags:
@@ -74,7 +73,7 @@ faqs:
 
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 Home-style egg fried rice is fragrant, fast, and one of the easiest weeknight wins.

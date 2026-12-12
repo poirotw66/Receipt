@@ -15,7 +15,6 @@ carbs: 50
 category: "主菜"
 scenarios:
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - フライパン
 tags:
@@ -78,7 +77,7 @@ faqs:
   answer: "牛肉は8割ほど火を通したら取り出します。ソースが煮立ってから戻し、火が通って絡むまで手早く混ぜます。"
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 
 オイスターソース牛肉丼は、外食の味を家で手早く再現できる定番です。

@@ -1,6 +1,8 @@
 ---
+import guides from "../data/kitchen-guides.json";
 import RecipeCard from "./RecipeCard.astro";
 import DinnerPicker from "./DinnerPicker.astro";
+import SuggestedMeals from "./SuggestedMeals.astro";
 import { localePath, type Locale } from "../lib/i18n";
 import { getHomePage } from "../i18n/home-page";
 import { listRecipesForLocale } from "../lib/recipe-locale";
@@ -23,6 +25,13 @@ interface Props {
 const { locale } = Astro.props;
 const content = getHomePage(locale);
 const allRecipes = await listRecipesForLocale(locale);
+const usedCovers = new Set<string>();
+const guideLinks = locale === "zh-TW" ? guides.map((guide) => {
+  const covers = guide.recipes.map((slug) => allRecipes.find((recipe) => recipe.slug === slug)?.data.coverImage);
+  const cover = covers.find((image) => image && !usedCovers.has(image)) ?? covers[0];
+  if (cover) usedCovers.add(cover);
+  return { ...guide, cover };
+}) : [];
 const quickIngredients = getPopularIngredients(allRecipes, 6);
 const featuredScenarios = scenarioItems.slice(0, 6);
 const popularIngredients = getPopularIngredients(allRecipes, 8);
@@ -52,7 +61,7 @@ const topicHubsInlineLinks = content.topicHubsInlineLinkRefs
   .filter((link): link is NonNullable<typeof link> => Boolean(link));
 ---
 
-<section class="hero home-decision">
+<section class="hero home-decision" lang={locale}>
   <div class="container home-decision__layout">
     <div class="home-decision__search">
     <div class="hero-intro">
@@ -76,6 +85,7 @@ const topicHubsInlineLinks = content.topicHubsInlineLinkRefs
           <input
             name="ingredients"
             type="search"
+            enterkeyhint="search"
             placeholder={content.searchPlaceholder}
             autocomplete="off"
             aria-describedby="home-search-error"
@@ -99,10 +109,47 @@ const topicHubsInlineLinks = content.topicHubsInlineLinkRefs
         }
       </div>
     </div>
+    {locale === "zh-TW" && (
+      <nav class="meal-links" aria-label="晚餐與料理工具">
+        <a href="#dinner-title">晚餐推薦</a>
+        <a href="/weekly-menu/">一週菜單</a>
+        <a href="#kitchen-guides">料理指南</a>
+      </nav>
+    )}
     </div>
     <DinnerPicker recipes={allRecipes} locale={locale} />
   </div>
 </section>
+
+{locale === "zh-TW" && (
+  <SuggestedMeals />
+)}
+{locale === "zh-TW" && (
+  <section class="section" aria-labelledby="kitchen-guides">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">小廚房筆記</p>
+        <h2 id="kitchen-guides">備料與下鍋指南</h2>
+      </div>
+      <ul class="guide-list">
+        {guideLinks.map(guide => (
+          <li>
+            <a href={guide.path}>
+              {guide.cover && <img src={guide.cover} alt="" width="72" height="64" loading="lazy" decoding="async" />}
+              <span>
+                <strong>{guide.title}</strong>
+                <small>搭配 {guide.recipes.length} 道食譜</small>
+              </span>
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16">
+                <path d="M5 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
 
 <section class="section">
   <div class="container">
@@ -214,11 +261,34 @@ const topicHubsInlineLinks = content.topicHubsInlineLinkRefs
   .search-form .button { min-height: 48px; border-radius: 6px; }
   .chip-row { margin-top: 16px; }
   .chip.note { background: var(--porcelain); border-color: var(--caramel-line); color: var(--soy-ink); }
+  .search-form .field { min-width: 0; }
+  .search-form input { min-width: 0; font-size: 1rem; min-height: 48px; }
+  .home-decision[lang="zh-TW"] .search-form { grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 8px; }
+  .home-decision[lang="zh-TW"] .button { padding-inline: 16px; }
+  .meal-links { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 12px; border-top: 1px solid var(--caramel-line); }
+  .meal-links a { display: grid; place-items: center; min-height: 48px; color: var(--scallion-deep); font-weight: 600; }
+  .meal-links a:hover, .guide-list a:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+  #kitchen-guides, .home-decision :global(#dinner-title) { scroll-margin-top: 8rem; }
+  .guide-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; padding: 0; margin: 0; list-style: none; }
+  .guide-list li { border-top: 1px solid var(--bran-line); }
+  .guide-list a { display: flex; align-items: center; gap: 14px; padding: 14px 0; height: 100%; color: var(--soy-ink); text-decoration: none; }
+  .guide-list img { flex: none; width: 72px; height: 64px; object-fit: cover; border-radius: 6px; }
+  .guide-list strong { text-wrap: pretty; }
+  .guide-list small { display: block; margin-top: 4px; font-size: .875rem; color: var(--mushroom); }
+  .guide-list svg { margin-left: auto; flex: none; color: var(--scallion-deep); }
   @media (max-width: 719px) {
+    .guide-list { grid-template-columns: minmax(0, 1fr); }
+    .guide-list a { gap: 10px; }
+    .chip.note { min-height: 44px; }
+    .home-decision[lang="zh-TW"] .chip-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 12px; }
+    .home-decision[lang="zh-TW"] .chip { justify-content: center; padding-inline: 4px; }
+    .home-decision[lang="zh-TW"] .button { padding-inline: 12px; }
+    .home-decision[lang="zh-TW"] .page-copy { margin-top: 6px; }
+    .meal-links { font-size: .94rem; }
     .home-decision { padding: 24px 0; }
-    .home-decision__layout { grid-template-columns: 1fr; gap: 28px; }
+    .home-decision__layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
     .hero-intro { margin-bottom: 20px; }
-    .page-title { font-size: 1.9rem; }
+    .page-title { font-size: clamp(1.5rem, 7.6vw, 1.9rem); }
     .page-copy { font-size: .9rem; }
     .search-panel { padding-top: 16px; }
   }

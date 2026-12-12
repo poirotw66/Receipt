@@ -1,7 +1,8 @@
 ---
 title: 水蓮貢丸湯麵
 slug: water-lily-stem-fish-ball-noodles
-description: 水蓮配貢丸與麵條，湯頭清甜，十分鐘完成飽足的一碗麵。
+searchTitle: "水蓮貢丸湯麵｜六顆貢丸配多少湯？"
+description: "用 700 毫升水煮六顆貢丸，再放一份麵條按包裝時間煮。120 公克水蓮留到最後 1 分鐘才加，關火撒蔥花，麵和菜梗都保留口感。"
 coverImage: /images/recipes/water-lily-stem-fish-ball-noodles.webp
 servings: 1
 prepTime: 5
@@ -14,7 +15,6 @@ fat: 12
 carbs: 58
 category: "飯麵"
 scenarios:
-- 10 分鐘料理
 - 省錢料理
 - 宵夜料理
 equipment:
@@ -26,7 +26,7 @@ intro: 貢丸與麵條先煮熟，水蓮最後才下，脆度與湯頭會比較�
 steps:
 - 水蓮 120 公克洗淨後切約 5 公分長段。青蔥 1 根洗淨切蔥花，分開備用。
 - 湯鍋倒入水 700 毫升，大火煮至滾沸。
-- 下貢丸 6 顆，轉中火煮至全部浮起（約 3～4 分鐘）。
+- 選用熟貢丸 6 顆，轉中火依包裝指示煮至中心熱透，約 3～4 分鐘後先檢查。
 - 下麵條 1 份，依包裝建議時間煮至彈牙（通常 3～5 分鐘）。
 - 下水蓮，煮 1 分鐘至轉翠綠仍帶脆。
 - 加鹽 1/2 小匙與白胡椒少許調味，輕輕攪拌均勻。
@@ -40,8 +40,8 @@ substitutions:
 faqs:
 - question: "怎麼煮才不會讓水蓮和麵條一起煮軟？"
   answer: "麵條依包裝時間煮至彈牙，水蓮最後只煮約 1 分鐘；關火後再撒蔥花。"
-- question: "水蓮魚丸湯麵的麵條與配料下鍋順序？"
-  answer: "高湯煮滾先下魚丸煮至浮起；麵條另外煮熟撈入碗中；高湯鍋起鍋前下水蓮燙 15 秒，將熱湯、魚丸與翠綠水蓮一同澆在麵上。"
+- question: "貢丸浮起就可以放麵嗎？"
+  answer: "先看熟貢丸包裝的加熱時間，確認中心也熱透再放麵。冷凍貢丸若需更長時間，提早下鍋，避免麵條跟著煮太久。"
 
 relatedIngredients:
 - 水蓮
@@ -52,7 +52,7 @@ customAdditions:
 - 醬油
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 水蓮
   amount: "120"

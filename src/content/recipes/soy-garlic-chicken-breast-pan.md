@@ -1,7 +1,8 @@
 ---
 title: 醬香蒜煎雞胸
 slug: soy-garlic-chicken-breast-pan
-description: 雞胸肉用蒜頭和醬油簡單調味後乾煎，鹹香扎實，適合搭菜或做便當主菜。
+searchTitle: "醬香蒜煎雞胸｜雞胸切丁後多久翻面？"
+description: "260 克雞胸切成約 2 公分丁，拌蒜味醃料靜置 5 到 10 分鐘。下鍋鋪成一層，先煎約 2 分鐘等底部金黃再翻，最後加洋蔥絲炒熟收汁。"
 coverImage: /images/recipes/soy-garlic-chicken-breast-pan.webp
 servings: 2
 prepTime: 8
@@ -18,6 +19,7 @@ scenarios:
 - 便當菜
 equipment:
 - 平底鍋
+- 食物溫度計
 ingredients:
 - name: 雞胸肉
   amount: '260'
@@ -50,7 +52,7 @@ steps:
 - 雞胸丁拌入醃料，抓勻靜置 5～10 分鐘。
 - 平底鍋中大火熱 橄欖油 1 大匙，雞胸丁單層下鍋，靜置 2 分鐘至底部金黃、表面變白。
 - 翻面續煎 1～2 分鐘，下洋蔥絲翻炒 1 分鐘至透明。
-- 轉大火快炒 1～2 分鐘，中心無粉紅生肉、肉汁略收乾即可起鍋。
+- 轉大火快炒 1～2 分鐘，量最大塊雞丁中心，達 74°C 才起鍋，未達就續煎再測。
 - 試味後補 鹽 少許 調整，趁熱上桌。
 tips:
 - 煎雞胸時先不要一直翻面，較容易上色。
@@ -70,7 +72,12 @@ relatedIngredients:
 - 洋蔥
 featured: false
 publishedAt: '2026-06-17'
-updatedAt: "2026-09-30"
+references:
+- label: 熟度參考
+  name: FoodSafety.gov
+  url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  note: 雞肉最厚處中心達 74°C。
+updatedAt: "2026-12-12"
 customAdditions:
 - 杏鮑菇
 - 玉米筍

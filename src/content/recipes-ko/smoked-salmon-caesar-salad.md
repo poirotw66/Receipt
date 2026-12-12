@@ -15,7 +15,6 @@ carbs: 10
 category: "집밥"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 작은 그릇
 tags:
@@ -70,7 +69,7 @@ steps:
 storage: 바로 버무려 드세요. 연어는 하룻밤 지나면 맛이 떨어집니다.
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 
 훈제 연어 시저 샐러드는 여름이나 불 피우기 싫은 점심에 잘 어울립니다.

@@ -16,7 +16,6 @@ category: "밥·면"
 scenarios:
 - 알뜰 요리
 - 야식
-- 10분 요리
 equipment:
 - 냄비
 tags:
@@ -49,7 +48,7 @@ customAdditions:
 - 간장
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 미나리
   amount: "120"

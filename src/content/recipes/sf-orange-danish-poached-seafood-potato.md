@@ -1,6 +1,7 @@
 ---
 title: 橙香丹麥海鮮水波蛋薯盤
-description: "橙香丹麥搭配煎蝦、現炒鮮菇、香煎馬鈴薯與水波蛋的兩人份家常改編；未試作，非連鎖名店原配方。"
+searchTitle: "橙香丹麥海鮮水波蛋薯盤｜煎蝦、炒菇、薯丁共用一鍋"
+description: "先把薯丁煮到筷子能穿過，瀝乾備用。平底鍋先炒乾蘑菇，再單層煎蝦，最後鋪平薯丁煎出金黃底色，配兩顆水波蛋。"
 coverImage: /images/recipes/sf-orange-danish-poached-seafood-potato.webp
 servings: 2
 prepTime: 15
@@ -46,7 +47,7 @@ customAdditions:
   - 巴薩米克另外放
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-12"
 ingredients:
   - name: "市售橙香丹麥"
     amount: "2"

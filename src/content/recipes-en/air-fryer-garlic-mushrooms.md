@@ -15,7 +15,6 @@ carbs: 8
 category: "Home cooking"
 scenarios:
 - Air fryer meals
-- 10-minute meals
 equipment:
 - Air fryer
 tags:
@@ -71,7 +70,7 @@ faqs:
   answer: "Start with the stated time and check the thickest piece. Add 2–3 minutes at a time rather than extending the cook in one large jump."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 Low fuss, big aroma—a renter-friendly side from the air fryer.

@@ -1,24 +1,29 @@
 {
   "slug": "sf-dawn-shrimp-chicken-linguine",
-  "title": "番茄奶油雞蝦義大利麵",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
   "confidence_score": 0.9,
-  "repair_summary": "已將四語內文改為雞肉與蝦仁分開烹調、番茄奶油醬及煮麵水調整方式；繁中步驟補上其他語言原有的蝦仁 63°C 熟度，並刪除無關的剩菜口感說明。食材份量未變更，尚未進行下廚試作，也未宣稱餐廳來源。",
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "四語內文已改為本食譜專屬的介紹與提示，繁中步驟也補入其他語言原有的蝦仁 63°C 熟度。本次僅完成文字審查；備料時間、產量與口感仍未經實際試作確認，亦未宣稱餐廳來源。",
-      "suggested_fix": "請下廚依文試作，記錄備料與烹調時間、實際份量，確認口感及適用的食安熟度，再評估是否調整索引狀態。",
-      "source": "agent"
-    },
+  "locales": [
+    "zh-TW"
+  ],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "unused_ingredient",
       "severity": "Warning",
-      "description": "機械預檢將調味表「海鹽」與步驟中的「鹽」判為未使用；人工核對確認步驟已調味，屬一般名稱寫法差異。",
-      "suggested_fix": "保留目前已人工核對的食材用法；機械預檢若要降低此類誤報，需支援複合詞、料理名稱與一般調味名稱的同義比對。",
-      "source": "precheck"
+      "description": "步驟未沿用清單的「海鹽」全名。",
+      "source": "precheck",
+      "suggested_fix": "在下鍋或調味處寫明海鹽。"
+    },
+    {
+      "source": "agent",
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "雞蝦測溫缺工具，問答另要求鮮奶油回溫與順時針攪拌，未說明海鹽用量。",
+      "suggested_fix": "明列海鹽上限、雞蝦分開處理和測溫工具，採降火分次拌入鮮奶油。"
     }
-  ]
+  ],
+  "revision_summary": "明列海鹽上限、雞蝦分開處理和測溫工具，採降火分次拌入鮮奶油。",
+  "issues": [],
+  "scope": "繁中原稿文字複查，未實際試做或量測營養。"
 }

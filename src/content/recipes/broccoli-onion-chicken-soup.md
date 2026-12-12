@@ -1,7 +1,8 @@
 ---
 title: 青花菜洋蔥雞湯
 slug: broccoli-onion-chicken-soup
-description: 雞胸肉和洋蔥先煮出湯底，再放青花菜提味，做成一鍋清爽又有蛋白質的家常湯。
+searchTitle: "青花菜洋蔥雞湯｜雞胸切薄片，湯底先煮出洋蔥甜味"
+description: "兩人份用水 700 毫升和半顆洋蔥，先和蒜片小火煮約 5 分鐘。洋蔥透明後再下雞胸薄片，最後才放青花菜，煮到梗部微軟就調味。"
 coverImage: /images/recipes/broccoli-onion-chicken-soup.webp
 servings: 2
 prepTime: 9
@@ -70,7 +71,7 @@ relatedIngredients:
 - 青花菜
 featured: false
 publishedAt: '2026-06-21'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 貢丸
 - 豆腐

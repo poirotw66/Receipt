@@ -15,7 +15,6 @@ carbs: 48
 category: "副菜"
 scenarios:
 - ノンフライヤー料理
-- 10分でできる料理
 equipment:
 - エアフライヤー
 tags:
@@ -60,7 +59,7 @@ faqs:
   answer: "表示時間で一度確認し、最も厚い部分の火通りを見ます。必要なら2～3分ずつ追加してください。"
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 香りのよいハニーサツマイモは、一人の夕食で軽めの主食にしたいときにも合います。

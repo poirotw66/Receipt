@@ -1,7 +1,7 @@
 {
   "slug": "sf-brownie-ice-cream",
   "title": "布朗尼冰淇淋",
-  "reviewed_at": "2026-09-30",
+  "reviewed_at": "2026-12-12",
   "status": "Warning",
   "confidence_score": 0.9,
   "issues": [
@@ -12,5 +12,6 @@
       "suggested_fix": "請由實際下廚者依文操作，記錄備料及回烤時間、份量與成品狀態，再依試作證據修訂內容及評估索引狀態。",
       "source": "agent"
     }
-  ]
+  ],
+  "zh_tw_review": "統一回烤時間，說明預熱另計，實際回烤時間仍待試做。"
 }

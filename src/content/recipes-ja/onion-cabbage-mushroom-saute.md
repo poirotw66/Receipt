@@ -15,7 +15,6 @@ carbs: 28
 category: "家庭料理"
 scenarios:
 - 節約料理
-- 10分でできる料理
 equipment:
 - フライパン
 ingredients:
@@ -74,7 +73,7 @@ relatedIngredients:
 - きのこ
 featured: false
 publishedAt: '2026-07-05'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 細切り肉
 - エビ

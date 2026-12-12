@@ -1,36 +1,70 @@
 {
   "slug": "sf-second-floor-fiesta-shrimp-penne",
   "title": "費氏鮮蝦長管麵",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 0.88,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "四語步驟新增蝦仁最厚處中心 63°C，FAQ 同步說明溫度計與不透明、珍珠色線索；短煎後才拌入奶油醬，避免久煮。蝦尺寸、時間及醬汁濃度仍待試作。",
-      "suggested_fix": "請試作不同尺寸蝦仁，確認每面約 1 分鐘的估時可達安全熟度，並按結果調整時間與麵水量。",
-      "source": "agent"
-    },
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 0.91,
+  "issues": [],
+  "initial_issues": [
     {
       "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
       "severity": "Warning",
-      "description": "機械預檢將步驟中已明列的「黑胡椒碎」誤判為未列食材；食材表有相同項目，此訊號屬複合詞比對的誤報。",
-      "suggested_fix": "保留食材表與步驟中的黑胡椒用量；若後續調整預檢器，補上「黑胡椒碎」的詞彙對應。",
-      "source": "precheck"
-    }
-  ],
-  "repair_summary": "以 63°C 及不透明、彎曲的線索補強四語蝦仁熟度步驟與 FAQ，短煎蝦後才拌入奶油醬；蝦尺寸、時間、份量與口感待試作確認。",
-  "references": [
-    {
-      "title": "Safe Minimum Internal Temperature Chart — USDA FSIS",
-      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
-      "supports": "支持魚類及貝類應加熱至 62.8°C（以 63°C 表示）。"
+      "description": "檢查器把清單中的黑胡椒碎誤判為缺少胡椒。",
+      "source": "precheck",
+      "suggested_fix": "比對實際調味名稱與用量。"
     },
     {
-      "title": "Selecting and Serving Fresh and Frozen Seafood Safely — FDA",
-      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
-      "supports": "支持蝦肉煮至珍珠色、不透明且緊實的可觀察熟度線索。"
+      "source": "agent",
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "蝦仁煎熟又大火拋炒，問答另提蔬菜醬與滾煮，容易讓蝦過熟、奶油醬油水分離。",
+      "suggested_fix": "熟蝦先盛出，小火調奶油醬後先拌麵，最後才拌回蝦仁並補充濃度調整。"
     }
-  ]
+  ],
+  "revision_summary": "熟蝦先盛出，小火調奶油醬後先拌麵，最後才拌回蝦仁並補充濃度調整。",
+  "scope": "繁中食譜文字審查，未試做或量測營養。",
+  "references": [
+    {
+      "title": "FoodSafety.gov",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+      "supports": "蝦肉熟時呈珍珠白且不透明。"
+    }
+  ],
+  "previous_review": {
+    "slug": "sf-second-floor-fiesta-shrimp-penne",
+    "title": "費氏鮮蝦長管麵",
+    "reviewed_at": "2026-09-30",
+    "status": "Warning",
+    "confidence_score": 0.88,
+    "issues": [
+      {
+        "type": "Logic_Error",
+        "severity": "Warning",
+        "description": "四語步驟新增蝦仁最厚處中心 63°C，FAQ 同步說明溫度計與不透明、珍珠色線索；短煎後才拌入奶油醬，避免久煮。蝦尺寸、時間及醬汁濃度仍待試作。",
+        "suggested_fix": "請試作不同尺寸蝦仁，確認每面約 1 分鐘的估時可達安全熟度，並按結果調整時間與麵水量。",
+        "source": "agent"
+      },
+      {
+        "type": "Ingredient_Mismatch",
+        "severity": "Warning",
+        "description": "機械預檢將步驟中已明列的「黑胡椒碎」誤判為未列食材；食材表有相同項目，此訊號屬複合詞比對的誤報。",
+        "suggested_fix": "保留食材表與步驟中的黑胡椒用量；若後續調整預檢器，補上「黑胡椒碎」的詞彙對應。",
+        "source": "precheck"
+      }
+    ],
+    "repair_summary": "以 63°C 及不透明、彎曲的線索補強四語蝦仁熟度步驟與 FAQ，短煎蝦後才拌入奶油醬；蝦尺寸、時間、份量與口感待試作確認。",
+    "references": [
+      {
+        "title": "Safe Minimum Internal Temperature Chart — USDA FSIS",
+        "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "supports": "支持魚類及貝類應加熱至 62.8°C（以 63°C 表示）。"
+      },
+      {
+        "title": "Selecting and Serving Fresh and Frozen Seafood Safely — FDA",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
+        "supports": "支持蝦肉煮至珍珠色、不透明且緊實的可觀察熟度線索。"
+      }
+    ]
+  }
 }

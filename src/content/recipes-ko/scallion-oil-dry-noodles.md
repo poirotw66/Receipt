@@ -15,7 +15,6 @@ carbs: 58
 category: "밥·면"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 냄비
 - 작은 냄비
@@ -64,7 +63,7 @@ faqs:
   answer: "가능합니다. 밥이나 면과 속재료를 따로 냉장한 뒤 먹기 직전에 데워 섞으면 식감이 좋습니다."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 대만 자취생에게 가장 익숙한 빠른 저녁 면 요리 중 하나입니다.

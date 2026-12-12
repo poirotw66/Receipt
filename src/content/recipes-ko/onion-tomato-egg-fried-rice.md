@@ -16,7 +16,6 @@ category: "밥·면"
 scenarios:
 - 남은 밥 요리
 - 1인 요리
-- 10분 요리
 equipment:
 - 프라이팬
 ingredients:
@@ -76,7 +75,7 @@ relatedIngredients:
 - 달걀
 featured: true
 publishedAt: '2026-06-07'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 햄 깍둡
 - 치즈 가담

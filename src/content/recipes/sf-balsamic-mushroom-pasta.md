@@ -1,6 +1,7 @@
 ---
 title: 巴薩米克蕈菇義大利麵
-description: 以炒香蕈菇、蒜頭與巴薩米克醋拌義大利麵，起鍋前加入帕瑪森起司。
+searchTitle: "巴薩米克蕈菇義大利麵｜菇煎到什麼程度才加醋？"
+description: "蕈菇鋪成單層煎，等水煮聲變成煎炒聲、邊緣轉金褐色才下蒜末。巴薩米克醋和兩大匙麵水入鍋後，趁冒泡刮起鍋底焦香，再放麵翻拌。"
 coverImage: /images/recipes/sf-balsamic-mushroom-pasta.webp
 servings: 1
 prepTime: 10
@@ -54,7 +55,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-10-02
+updatedAt: "2026-12-12"
 ingredients:
   - name: 義大利麵
     amount: "100"

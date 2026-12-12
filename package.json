@@ -7,7 +7,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "npm run build && wrangler dev",
-    "test": "node scripts/verify-site.mjs && node scripts/test-fridge-logic.mjs && node scripts/test-dinner-picker.mjs && node scripts/test-i18n.mjs && node scripts/test-error-page-status.mjs && node scripts/test-page-url-path.mjs && node scripts/test-seo-index-policy.mjs && node scripts/verify-pilot-recipes.mjs && node scripts/verify-recipe-scenarios.mjs && node scripts/verify-no-404.mjs && node scripts/verify-canonical-urls.mjs",
+    "test": "node scripts/verify-site.mjs && node scripts/test-fridge-logic.mjs && node scripts/test-dinner-picker.mjs && node scripts/test-i18n.mjs && node scripts/test-error-page-status.mjs && node scripts/test-page-url-path.mjs && node scripts/test-seo-index-policy.mjs && node scripts/verify-pilot-recipes.mjs && node scripts/verify-recipe-scenarios.mjs && node scripts/verify-no-404.mjs && node scripts/verify-canonical-urls.mjs && node scripts/test-kitchen-guides.mjs && node scripts/test-guide-events.mjs && node scripts/test-prd007-report.mjs && node scripts/test-recipe-precheck.mjs && node scripts/test-weekly-menu.mjs && node scripts/test-editorial-tools.mjs && node scripts/test-portions.mjs && node scripts/test-cooking-mode.mjs && node scripts/test-recipe-library.mjs && node scripts/test-kitchen-trials.mjs",
+    "check:live": "node scripts/prd007-live.mjs",
     "lint": "node scripts/verify-site.mjs",
     "recipe-review:precheck": "node scripts/recipe-review-precheck.mjs --write",
     "recipe-review:full": "node scripts/recipe-review-full.mjs",
@@ -25,6 +26,7 @@
     "astro": "^5.0.0"
   },
   "devDependencies": {
+    "sharp": "0.34.5",
     "@astrojs/check": "^0.9.4",
     "typescript": "^5.6.0",
     "wrangler": "^4.103.0"

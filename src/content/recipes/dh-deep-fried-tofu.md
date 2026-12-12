@@ -1,6 +1,7 @@
 ---
 title: 酥炸嫩豆腐
-description: 嫩豆腐薄片裹上薄粉油炸，搭配蒜香醬油沾醬，份量為 2 人份。
+searchTitle: "酥炸嫩豆腐｜嫩豆腐切多厚，炸到何時翻面？"
+description: "嫩豆腐切約 1.5 公分厚片，輕壓吸水後薄沾玉米粉或地瓜粉。170°C 分批炸約 3 分鐘，表面起泡、輕推會滑動再翻面，搭配蒜蓉醬油。"
 coverImage: /images/recipes/dh-deep-fried-tofu.webp
 servings: 2
 prepTime: 18
@@ -47,7 +48,7 @@ faqs:
     answer: "均勻裹上薄薄樹薯粉（地瓜粉），靜置 1 分鐘讓表面微微回潮後再下鍋油炸，粉皮不易脫落且酥脆持久。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 嫩豆腐
     amount: "1"

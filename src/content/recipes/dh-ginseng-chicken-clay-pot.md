@@ -1,6 +1,7 @@
 ---
 title: 人蔘糯米燉雞
-description: 以小全雞、人蔘、紅棗與糯米煮成的家常韓式湯鍋；雞肉和填料中心都須達安全溫度。
+searchTitle: "人蔘糯米燉雞｜雞腹裡的糯米要留多少空間？"
+description: "糯米先泡 30 分鐘，瀝乾後鬆鬆填入雞腹，最多七分滿。整雞和人蔘、紅棗加 1.5 公升水燉煮，雞胸、雞腿內側與糯米中心都要達 74°C。"
 coverImage: /images/recipes/dh-ginseng-chicken-clay-pot.webp
 servings: 2
 prepTime: 35
@@ -45,7 +46,7 @@ faqs:
   answer: 時間包含 30 分鐘浸米、升溫和整雞燉煮；大雞或較弱的爐火可能需要更久，以溫度計確認而非時間判熟。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 小全雞（去內臟，800～1,000 克）
   amount: '1'

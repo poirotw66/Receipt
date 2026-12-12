@@ -1,13 +1,14 @@
 ---
 title: 蒜蓉炒水蓮
 slug: water-lily-stem-garlic-stirfry
-description: 水蓮大火快炒保留脆度，蒜末提香，十分鐘完成下飯青菜。
+searchTitle: "蒜蓉炒水蓮｜大火炒多久能保留脆度？"
+description: "水蓮 200 公克配 3 瓣蒜。先把水蓮瀝乾，蒜末邊緣剛轉淡金色就下菜，大火翻炒約 1 到 2 分鐘，關火再拌鹽。"
 coverImage: /images/recipes/water-lily-stem-garlic-stirfry.webp
 servings: 1
 prepTime: 5
 cookTime: 5
 totalTime: 10
-difficulty: "簡單"
+difficulty: 簡單
 calories: 95
 protein: 3
 fat: 5
@@ -23,7 +24,7 @@ tags:
 - 一人份
 - 快手菜
 - 蔬菜
-intro: 水蓮下鍋前瀝乾水分，大火快炒 1 到 2 分鐘即可，過久會變軟。
+intro: "先看鍋子能不能攤開水蓮。若下鍋後堆得很高，底下的菜已經軟了，上面卻還沒碰到熱鍋。小鍋可把水蓮、油、蒜和鹽各分兩份，分批炒，時間另計。"
 steps:
 - 水蓮 200 公克洗淨後切約 5 公分長段，充分瀝乾水分。
 - 蒜頭 3 瓣去皮切末。
@@ -34,24 +35,23 @@ steps:
 - 試味後立即起鍋，趁熱享用。
 tips:
 - 鍋要夠熱，水蓮才不會出水變軟。
-- 蔬菜下鍋前盡量瀝乾，避免鍋內水分過多而變成燜煮，口感會更清脆。
-storage: 現做現吃；隔夜回熱建議大火快炒 30 秒。
+- 蒜末切成大小接近的小粒，別磨成泥。蒜粒邊緣剛轉淡金色時立刻下水蓮，餘熱會繼續讓蒜上色。
+storage: 2 小時內分裝淺盒冷藏，室溫超過 32°C 時縮至 1 小時。隔天內吃完，復熱時中心達 74°C。
 substitutions:
 - 空心菜
 - 青江菜
 faqs:
-- question: "蔬菜出水時怎麼辦？"
-  answer: "先把食材表面水分瀝乾，並分批下鍋保留鍋面溫度，就能減少出水與軟爛。"
-- question: "蒜蓉炒水蓮如何炒出熱炒店般的多汁爽脆感？"
-  answer: "水蓮洗淨切 5 公分長段；大火熱油爆香大量蒜末與辣椒碎，下水蓮淋 1 大匙米酒大火快炒 20～30 秒，起鍋前撒鹽拌勻立即盛盤。"
-
+- question: 蒜末比水蓮早熟，怎麼避免發苦？
+  answer: 切好水蓮、瀝乾後再開火。若蒜已轉金黃，先把鍋移離爐火，放入水蓮拌開再回爐，焦黑的蒜粒先挑掉。
+- question: 水蓮炒一分鐘後還要繼續嗎？
+  answer: 挑一段最粗的梗試彎，梗轉亮綠、能彎又帶彈性時就關火拌鹽。粗梗還硬可多翻幾下，別為了把鍋底汁炒乾而久煮。
 relatedIngredients:
 - 水蓮
 - 蒜頭
 customAdditions: []
 featured: false
-publishedAt: "2026-06-03"
-updatedAt: "2026-07-30"
+publishedAt: 2026-06-03
+updatedAt: "2026-12-12"
 ingredients:
 - name: 水蓮
   amount: "200"
@@ -66,10 +66,8 @@ seasonings:
   amount: "1"
   unit: 大匙
 - name: 鹽
-  amount: "1/4"
+  amount: 1/4
   unit: 小匙
 ---
----
-
 
 蒜蓉炒水蓮是最經典的做法，脆口又清爽，很適合平日晚餐配白飯。

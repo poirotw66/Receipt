@@ -1,6 +1,7 @@
 ---
 title: 松露薯條
-description: "薯條依包裝方式烹調後，趁熱拌入松露醬與起司粉。"
+searchTitle: "松露薯條｜起司粉分兩次撒的做法"
+description: "250 公克薯條趁熱調味，先拌入一半起司粉，讓餘熱帶出起司香。加一大匙松露醬輕拋均勻，再把剩下的起司粉撒在表面。"
 coverImage: /images/recipes/sf-truffle-fries.webp
 servings: 2
 prepTime: 18
@@ -38,7 +39,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 薯條
     amount: "250"

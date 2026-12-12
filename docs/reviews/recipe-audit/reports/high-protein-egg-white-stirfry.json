@@ -1,8 +1,9 @@
 {
   "slug": "high-protein-egg-white-stirfry",
-  "title": "高蛋白蛋白炒",
-  "reviewed_at": "2026-07-29",
+  "title": "小黃瓜炒蛋白｜低脂高蛋白料理",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "revision_note": "補充蛋白攪散程度和厚薄不均時的處理，選配與示意圖對齊。"
 }

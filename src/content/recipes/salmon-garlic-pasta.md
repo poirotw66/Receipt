@@ -1,7 +1,8 @@
 ---
 title: 蒜香鮭魚義大利麵
 slug: salmon-garlic-pasta
-description: 鮭魚煎香後與蒜香義大利麵拌在一起，一人份也能做出有儀式感的主餐麵。
+searchTitle: "蒜香鮭魚義大利麵｜煎完鮭魚再炒蒜末，怎麼避免焦苦？"
+description: "鮭魚 120 公克煎熟盛出後先轉小火，補一大匙橄欖油，炒香三瓣蒜末。聞到蒜香就拌入麵和魚，加麵水讓蒜油裹勻，最後淋檸檬汁。"
 coverImage: /images/recipes/salmon-garlic-pasta.webp
 servings: 1
 prepTime: 8
@@ -75,7 +76,7 @@ relatedIngredients:
 - 蒜頭
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 培根
 - 鮮奶油

@@ -1,6 +1,7 @@
 ---
 title: 韓式餃子嫩豆腐煲
-description: 以韓式餃子、嫩豆腐與泡菜湯底煮成的 2 人份鍋物，雞蛋加熱至全熟。
+searchTitle: "韓式餃子嫩豆腐煲｜冷凍餃子浮起就能放豆腐嗎？"
+description: "泡菜和冷凍餃子先入滾湯，依包裝時間烹煮，還要確認最大顆餃子中心達 74°C。再轉小火舀入嫩豆腐，湯重新滾熱才下蛋，煮到完全凝固。"
 coverImage: /images/recipes/dh-korean-dumpling-soondubu.webp
 servings: 2
 prepTime: 20
@@ -51,7 +52,7 @@ faqs:
     answer: 以食物溫度計確認中心達71°C，並確認蛋白與蛋黃完全凝固。
 featured: false
 publishedAt: 2026-06-03
-updatedAt: 2026-09-29
+updatedAt: "2026-12-12"
 ingredients:
   - name: 嫩豆腐
     amount: "1"

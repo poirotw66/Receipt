@@ -1,6 +1,6 @@
 {
   "slug": "sf-tropical-yogurt-bowl",
-  "reviewed_at": "2026-10-02",
+  "reviewed_at": "2026-12-12",
   "status": "Warning",
   "confidence_score": 0.94,
   "locales": [
@@ -40,5 +40,6 @@
       "url": "https://www.yakult.co.uk/recipe/tropical-yoghurt-bowl/",
       "supports": "優格入碗後加芒果、鳳梨與穀物的組合順序；本站改編添加香蕉與蜂蜜。"
     }
-  ]
+  ],
+  "zh_tw_review": "刪除問答中的奇異果和奇亞籽，補上水果重量，時間與口感仍待試做。"
 }

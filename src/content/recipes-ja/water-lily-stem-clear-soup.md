@@ -15,7 +15,6 @@ carbs: 7
 category: "スープ"
 scenarios:
 - ノンミート料理
-- 10分でできる料理
 - 低脂質の料理
 equipment:
 - 鍋
@@ -49,7 +48,7 @@ customAdditions:
 - ごま油
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 水蓮
   amount: '150'

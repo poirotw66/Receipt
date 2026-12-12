@@ -15,7 +15,6 @@ carbs: 18
 category: "スープ"
 scenarios:
 - 節約料理
-- 10分でできる料理
 equipment:
 - 鍋
 ingredients:
@@ -75,7 +74,7 @@ relatedIngredients:
 - 玉ねぎ
 featured: false
 publishedAt: '2026-07-12'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 肉だんご
 - 豆腐

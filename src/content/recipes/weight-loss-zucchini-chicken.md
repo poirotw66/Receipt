@@ -1,6 +1,7 @@
 ---
 title: "減脂櫛瓜雞肉"
-description: "櫛瓜與雞胸快炒，低油低碳水，減脂期也能吃得飽。"
+searchTitle: "減脂櫛瓜雞肉｜櫛瓜切多厚才能保留脆度？"
+description: "一條櫛瓜切成約半公分厚的半圓片。先炒 180 公克雞胸條盛出，蒜片爆香後加櫛瓜大火炒約 2 分鐘，趁瓜片邊緣略軟時讓雞肉回鍋炒熟。"
 coverImage: /images/recipes/weight-loss-zucchini-chicken.webp
 servings: 1
 prepTime: 8
@@ -17,6 +18,7 @@ scenarios:
 - 高蛋白料理
 equipment:
 - 平底鍋
+- 食物溫度計
 tags:
 - 一人份
 - 減脂
@@ -58,7 +60,7 @@ steps:
 - 下雞胸條單層鋪開，大火快炒 3～4 分鐘至表面變色、中心仍略嫩，先起鍋備用。
 - 同鍋補少許餘油若需要，下蒜片爆香 15 秒至微金黃。
 - 下櫛瓜大火快炒 2 分鐘，至邊緣略軟仍保脆口、略出水正常。
-- 倒回雞胸大火翻勻 1 分鐘讓肉汁回鍋；試味後起鍋，可配沙拉或直接當主菜。
+- 倒回雞胸大火翻勻約 1 分鐘，量最厚肉條中心達 74°C 再試味，未達就續炒再測。
 storage: "冷藏 1 天；微波加熱 1 分鐘。"
 faqs:
 - question: "沒有櫛瓜可以用什麼？"
@@ -67,7 +69,12 @@ faqs:
   answer: "依步驟大火炒約 2 分鐘，邊緣略軟但仍保有脆口就回鍋雞肉；略出水是正常，不必炒到全軟。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+references:
+- label: 熟度參考
+  name: FoodSafety.gov
+  url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  note: 雞肉最厚處中心達 74°C。
+updatedAt: "2026-12-12"
 ---
 
 減脂櫛瓜雞肉是控制體重時最清爽的主菜之一。

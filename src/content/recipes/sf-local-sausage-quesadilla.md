@@ -1,6 +1,7 @@
 ---
 title: 墨西哥香腸酥餅
-description: "香腸、洋蔥、起司與莎莎醬包入薄餅煎烤，搭配酪梨醬、酸奶油和 BBQ 醬。"
+searchTitle: "墨西哥香腸酥餅｜對折薄餅何時翻面？"
+description: "每張薄餅只鋪半面餡，加 20 公克起司和一大匙莎莎醬。對折輕壓後中小火煎約 2 到 3 分鐘，底面出現金黃斑點、起司邊緣融化再翻。"
 coverImage: /images/recipes/sf-local-sausage-quesadilla.webp
 servings: 2
 prepTime: 18
@@ -46,7 +47,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 薄餅
     amount: "2"

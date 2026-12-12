@@ -15,7 +15,6 @@ carbs: 56
 category: "밥·면"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 냄비
 - 프라이팬
@@ -71,7 +70,7 @@ steps:
 storage: 바로 드시는 것이 가장 좋습니다.
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 짭짤하고 풍미 있는 면이 그리운 밤에 잘 맞는 요리입니다.

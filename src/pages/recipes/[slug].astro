@@ -1,5 +1,14 @@
 ---
 import { getCollection, getEntry } from "astro:content";
+import guides from "../../data/kitchen-guides.json";
+import RecipeCredit from "../../components/RecipeCredit.astro";
+import KitchenTrial from "../../components/KitchenTrial.astro";
+import trials from "../../data/kitchen-trials.json";
+import BatchList from "../../components/BatchList.astro";
+import PortionPicker from "../../components/PortionPicker.astro";
+import CookingMode from "../../components/CookingMode.astro";
+import remedies from "../../data/recipe-remedies.json";
+import { adsenseReady } from "../../lib/site";
 import AdSlot from "../../components/AdSlot.astro";
 import JsonLd from "../../components/JsonLd.astro";
 import RecipeCard from "../../components/RecipeCard.astro";
@@ -30,6 +39,10 @@ if (!recipe) {
   return new Response(null, { status: 404, statusText: "Not Found" });
 }
 
+const relatedGuides = guides.filter(guide => guide.recipes.includes(recipe.slug) || guide.comparisons?.includes(recipe.slug));
+const remedyMap: Record<string, string[]> = remedies;
+const [problem, cause, rescue] = remedyMap[recipe.slug];
+const pilot = relatedGuides.some(guide => guide.path === "/guides/stir-fry-moisture/" && guide.recipes.includes(recipe.slug));
 const references = recipe.data.references ?? [];
 const allRecipes = await getCollection("recipes");
 const relatedRecipes = getRelatedRecipes(allRecipes, recipe.slug, 3);
@@ -72,7 +85,10 @@ const introTailLink = getRecipeIntroTailLink(
 
       <section class="recipe-hero">
         <div>
-          <p class="eyebrow">{recipe.data.category}</p>
+          <div class="recipe-actions">
+            <p class="eyebrow">{recipe.data.category}</p>
+            <span data-save-detail={recipe.slug}></span>
+          </div>
           <h1 class="page-title">{recipe.data.title}</h1>
           <p class="page-copy">{recipe.data.description}</p>
           {
@@ -89,12 +105,17 @@ const introTailLink = getRecipeIntroTailLink(
             <span class="chip chip-emphasis">總時間 {recipe.data.totalTime} 分鐘</span>
             <span class="chip chip-tool">{recipe.data.equipment[0] ?? recipe.data.category}</span>
             <span class="chip">{recipe.data.difficulty}</span>
-            <span class="chip note">{recipe.data.servings} 人份</span>
+            <span class="chip note">原配方 {recipe.data.servings} 人份</span>
             {recipe.data.calories && <span class="chip note">{recipe.data.calories} kcal</span>}
           </div>
 
+          <nav class="cook-links" aria-label="食譜快速導覽">
+            <a href="#ingredients">食材與人份</a>
+            <a href="#method">做法 {recipe.data.steps.length} 步</a>
+            <a href="#tips">保存與替代</a>
+          </nav>
           <div class="chip-row recipe-detail-tags">
-            {recipe.data.equipment.map((item) => <span class="chip note">{item}</span>)}
+            {recipe.data.equipment.slice(1).map((item) => <span class="chip note">{item}</span>)}
             {scenarioLinks.map((item) => <a class="chip" href={`/scenarios/${item.slug}/`}>{item.name}</a>)}
             {topicHubLinks.map((hub) => (
               <a class="chip note" href={`/${hub.slug}/`}>
@@ -104,7 +125,8 @@ const introTailLink = getRecipeIntroTailLink(
           </div>
 
           <div class="section-links">
-            <a class="button" href="/recipes/">返回食譜列表</a>
+            <a class="button" rel="nofollow" href={`/weekly-menu/?recipe=${recipe.slug}`}>排進一週菜單</a>
+            <a class="button note" href="/recipes/">返回食譜列表</a>
             <a class="button note" rel="nofollow" href={`/tools/fridge-recipe/?ingredients=${encodeURIComponent(ingredientQuery)}#fridge-results`}>
               用這些食材試算冰箱料理
             </a>
@@ -112,7 +134,17 @@ const introTailLink = getRecipeIntroTailLink(
         </div>
 
         <div class="card recipe-hero__image">
-          <RecipeImage src={recipe.data.coverImage} alt={`${recipe.data.title}成品圖`} large />
+          <RecipeImage src={recipe.data.coverImage} alt={`${recipe.data.title}料理示意圖`} large />
+          <button type="button" data-view-photo hidden aria-haspopup="dialog">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/>
+            </svg>
+            放大示意圖
+          </button>
+          <dialog class="food-photo" aria-label={`${recipe.data.title}料理示意圖`}>
+            <form method="dialog"><strong>{recipe.data.title} · 料理示意圖</strong><button>關閉大圖</button></form>
+            <div><img alt={`${recipe.data.title}料理示意圖`} loading="lazy" src={recipe.data.coverImage} /></div>
+          </dialog>
         </div>
       </section>
 
@@ -128,6 +160,9 @@ const introTailLink = getRecipeIntroTailLink(
               </>
             )}
           </p>
+          {relatedGuides.map(guide => <p><a href={guide.path}>{guide.title}</a></p>)}
+          <RecipeCredit locale="zh-TW" slug={recipe.slug} updated={recipe.data.updatedAt} />
+          {Object.hasOwn(trials, recipe.slug) && <a href="#trial">參與本期試做，查看觀察重點 ↓</a>}
         </div>
       </section>
 
@@ -148,34 +183,41 @@ const introTailLink = getRecipeIntroTailLink(
         </section>
       )}
 
-      <section class="section section-compact">
+      {adsenseReady && <section class="section section-compact">
         <div class="article">
           <AdSlot slot="1000000002" label="食譜內容廣告位" minHeight={220} />
         </div>
-      </section>
+      </section>}
 
       <section class="section section-compact">
         <div class="recipe-content-grid">
-          <aside class="recipe-aside">
+          <aside class="recipe-aside" id="ingredients">
+            <PortionPicker servings={recipe.data.servings}
+              baking={recipe.data.equipment.some(item => item.includes("模"))}
+              hasEgg={recipe.data.ingredients.some(item => item.name === "雞蛋")} />
+            {pilot && <noscript><BatchList recipe={recipe} /></noscript>}
             <article class="card">
               <div class="card-body">
                 <p class="eyebrow">食材清單</p>
                 <h2>主要食材</h2>
                 <ul class="detail-list">
-                  {recipe.data.ingredients.map((item) => (
+                  {recipe.data.ingredients.map((item) => {
+                    const ingredient = relatedGuides.length > 0 && getIngredientByName(item.name);
+                    return (
                     <li class={item.isCore ? "core-ingredient" : ""}>
                       <span>
-                        {item.name}
+                        {ingredient ? <a href={`/ingredients/${ingredient.slug}/`} style="text-decoration: underline">{item.name}</a> : item.name}
                         {item.isCore && <span class="badge-core">核心</span>}
                       </span>
-                      <strong>{item.amount}{item.unit}</strong>
+                      <strong data-name={item.name} data-amount={item.amount} data-unit={item.unit}>{item.amount}{item.unit}</strong>
                     </li>
-                  ))}
+                    );
+                  })}
                 </ul>
               </div>
             </article>
 
-            <article class="card">
+            {recipe.data.seasonings.length > 0 && <article class="card">
               <div class="card-body">
                 <p class="eyebrow">調味準備</p>
                 <h2>調味與醬料</h2>
@@ -183,29 +225,54 @@ const introTailLink = getRecipeIntroTailLink(
                   {recipe.data.seasonings.map((item) => (
                     <li>
                       <span>{item.name}</span>
-                      <strong>{item.amount}{item.unit}</strong>
+                      <strong data-name={item.name} data-amount={item.amount} data-unit={item.unit}>{item.amount}{item.unit}</strong>
                     </li>
                   ))}
                 </ul>
               </div>
-            </article>
+            </article>}
           </aside>
 
           <div class="recipe-main">
-            <article class="card">
+            <article class="card" id="method">
               <div class="card-body">
                 <p class="eyebrow">料理步驟</p>
                 <h2>實際做法</h2>
+                <p class="note-block" data-method-note hidden>
+                  步驟中的用量仍是原配方 {recipe.data.servings} 人份。<a href="#ingredients">查看換算用量</a>
+                </p>
                 <p class="recipe-timing-note">準備 {recipe.data.prepTime} 分鐘 · 烹調 {recipe.data.cookTime} 分鐘</p>
+                <CookingMode title={recipe.data.title} servings={recipe.data.servings} />
+                <form class="cook-progress">
+                <div class="progress-actions">
+                  <span>做完一步，點一下打勾</span>
+                  <button type="reset">清除勾選</button>
+                </div>
                 <ol class="steps-list steps-list--numbered">
                   {recipe.data.steps.map((step, index) => (
-                    <li id={`step-${index + 1}`}>{step}</li>
+                    <li id={`step-${index + 1}`}>
+                      <label><span>{step}</span><input type="checkbox" aria-label={`完成第 ${index + 1} 步`} /></label>
+                    </li>
                   ))}
                 </ol>
+                </form>
+                <a class="back-to-list" href="#ingredients">回看食材用量</a>
               </div>
             </article>
 
-            <article class="card">
+            <article class="card" id="rescue">
+              <div class="card-body">
+                <p class="eyebrow">料理補救</p>
+                <div class="remedy">
+                  <h2>{problem}</h2>
+                  <h3>可能原因</h3>
+                  <p>{cause}</p>
+                  <h3>現在怎麼救</h3>
+                  <p>{rescue}</p>
+                </div>
+              </div>
+            </article>
+            <article class="card" id="tips">
               <div class="card-body">
                 <p class="eyebrow">保存與替代</p>
                 <h2>讓料理更順手的小提醒</h2>
@@ -237,6 +304,7 @@ const introTailLink = getRecipeIntroTailLink(
         </div>
       </section>
 
+      {Object.hasOwn(trials, recipe.slug) && <KitchenTrial recipe={recipe} />}
       {recipe.data.faqs.length > 0 && (
         <section class="section section-compact">
           <div class="article">
@@ -284,3 +352,90 @@ const introTailLink = getRecipeIntroTailLink(
     </div>
   </section>
 </RecipeLayout>
+<script>
+  const view = document.querySelector<HTMLButtonElement>("[data-view-photo]");
+  const photo = document.querySelector<HTMLDialogElement>(".food-photo");
+  if (view && photo?.showModal) {
+    view.hidden = false;
+    view.onclick = () => {
+      const image = photo.querySelector("img")!;
+      photo.showModal();
+      const frame = photo.querySelector("div")!;
+      const center = () => {
+        frame.scrollLeft = (frame.scrollWidth - frame.clientWidth) / 2;
+        frame.scrollTop = (frame.scrollHeight - frame.clientHeight) / 2;
+      };
+      if (image.complete) center();
+      else image.onload = center;
+    };
+  }
+</script>
+<style>
+  .recipe-actions, .food-photo form { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
+  .recipe-actions { min-height: 44px; }
+  .recipe-actions p { margin: 0; }
+  .recipe-hero__image { position: relative; }
+  [data-view-photo]:not([hidden]), .food-photo button {
+    display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; cursor: pointer;
+    background: var(--porcelain); border: 1px solid var(--bran-line); border-radius: var(--radius-md);
+    color: var(--scallion-deep); padding: .4rem .75rem; font-weight: 700;
+  }
+  [data-view-photo] { position: absolute; right: .8rem; bottom: .8rem; box-shadow: var(--shadow-sm); }
+  .food-photo { background: var(--rice); color: var(--soy-ink); border: 0; padding: 0; border-radius: var(--radius-md); max-width: 96vw; max-height: 94dvh; }
+  .food-photo::backdrop { background: rgb(33 27 21 / .76); }
+  .food-photo[open] { display: flex; flex-direction: column; }
+  .food-photo form { padding: .5rem .8rem; }
+  .food-photo button { flex: none; }
+  .food-photo div { overflow: auto; overscroll-behavior: contain; }
+  .food-photo img { display: block; width: 800px; max-width: none; }
+  @media (max-width: 900px) {
+    .recipe-hero > div:first-child { display: contents; }
+    .recipe-hero { gap: .7rem; }
+    .recipe-hero__image { grid-row: 3; }
+    .recipe-hero .page-title, .recipe-hero .page-copy, .recipe-hero .recipe-key-facts { margin: 0; }
+  }
+  .cook-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: var(--space-4);
+    border-radius: var(--radius-md);
+    background: var(--note);
+  }
+  .cook-links a, .back-to-list {
+    display: grid;
+    place-items: center;
+    min-height: 48px;
+    color: var(--scallion-deep);
+    font-weight: 700;
+    font-size: .94rem;
+  }
+  .cook-links a:hover, .back-to-list { text-decoration: underline; text-underline-offset: .25em; }
+  #ingredients, #method, #rescue, #tips, .cook-progress li { scroll-margin-top: 7rem; }
+  #rescue { background: var(--note); border-top: 3px solid var(--egg-yolk); }
+  .remedy h2 { font-size: 1.25rem; line-height: 1.5; margin: .4rem 0; }
+  .remedy h3 { color: var(--scallion-deep); font: 700 1rem var(--font-ui); margin: 1rem 0 .3rem; }
+  .remedy p { margin: 0; }
+  .progress-actions, .cook-progress label {
+    display: flex;
+    justify-content: space-between;
+    gap: .5rem;
+    align-items: center;
+  }
+  .progress-actions { color: var(--scallion-deep); font-size: .9rem; margin-bottom: .75rem; }
+  .progress-actions button {
+    color: inherit;
+    border: 0;
+    padding: 0 .25rem;
+    background: transparent;
+    min-height: 44px;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .cook-progress label { cursor: pointer; min-height: 44px; align-items: flex-start; }
+  .cook-progress input { flex: none; width: 22px; height: 22px; margin: .2rem 0; accent-color: var(--scallion-deep); }
+  .cook-progress li:has(:checked)::before { background: var(--note); color: var(--scallion-deep); }
+  .back-to-list { margin-top: 1rem; }
+  @media print {
+    .progress-actions, .cook-progress input, .back-to-list, .cook-links { display: none; }
+  }
+</style>

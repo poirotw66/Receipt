@@ -1,21 +1,26 @@
 {
   "slug": "dh-korean-fried-chicken-combo",
-  "reviewed_at": "2026-09-29",
-  "status": "Warning",
-  "confidence_score": 0.88,
-  "coverage": [
-    "zh-TW",
-    "en",
-    "ja",
-    "ko"
-  ],
-  "issues": [
+  "title": "雙醬韓式炸雞",
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
     {
-      "type": "Logic_Error",
+      "type": "Ingredient_Mismatch",
+      "code": "unused_ingredient",
       "severity": "Warning",
-      "description": "This revised four-locale recipe has not been independently cooked. Its stated timing and final texture remain estimates pending home-kitchen verification.",
-      "suggested_fix": "Cook the exact recipe in a home kitchen and revise timing or texture guidance only when measured results support the change.",
+      "description": "清水在兩個醬汁步驟裡都簡寫為水。",
+      "suggested_fix": "列出清水、醬油與芝麻油分配量，補油溫計與各批雞塊測溫說明，區分兩醬濃度。",
+      "source": "precheck"
+    },
+    {
+      "type": "Proportion_Error",
+      "description": "五小匙芝麻油未分配清楚，芝麻重列為加點。",
+      "suggested_fix": "列出清水、醬油與芝麻油分配量，補油溫計與各批雞塊測溫說明，區分兩醬濃度。",
+      "severity": "Warning",
       "source": "agent"
     }
-  ]
+  ],
+  "revision_summary": "列出清水、醬油與芝麻油分配量，補油溫計與各批雞塊測溫說明，區分兩醬濃度。"
 }

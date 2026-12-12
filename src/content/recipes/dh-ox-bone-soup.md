@@ -1,6 +1,7 @@
 ---
 title: 韓式雪濃湯（牛骨湯）
-description: 牛骨與牛腩長時間熬成乳白湯底，搭配白蘿蔔與蔥；家用小批次約需 8 小時慢煮。
+searchTitle: "韓式雪濃湯（牛骨湯）｜牛腩和白蘿蔔何時先撈起？"
+description: "牛腿骨先泡水再汆燙，洗淨後加 4 公升水，與牛腩、白蘿蔔慢煮。牛腩能用叉子穿透但仍能切片，蘿蔔半透明又不散時，就先取出兩樣配料。"
 coverImage: /images/recipes/dh-ox-bone-soup.webp
 servings: 6
 prepTime: 30
@@ -60,7 +61,7 @@ faqs:
     answer: 長時間小火熬煮有助湯底變成乳白色；鍋具和火力不同，可能需要更久，請以湯色與骨頭狀態為準。補水後湯量也會因蒸發與鍋具而異，這份配方尚無實測收湯量。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-10-02'
+updatedAt: "2026-12-12"
 ingredients:
   - name: 牛腿骨
     amount: '1500'

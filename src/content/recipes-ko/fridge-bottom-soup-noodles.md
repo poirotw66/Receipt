@@ -15,7 +15,6 @@ carbs: 58
 category: "밥·면"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 냄비
 tags:
@@ -77,7 +76,7 @@ faqs:
   answer: "가능합니다. 빠르게 식혀 밀폐 냉장하고 다음 날 충분히 데우세요. 잎채소는 먹기 직전에 넣습니다."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 냉장고 채소 국수는 단계가 짧고 재료가 쉬워 바쁜 평일 저녁에 실용적입니다.

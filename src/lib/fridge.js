@@ -1,59 +1,75 @@
-const normalizeText = (value) => value.trim().toLowerCase();
+const normalizeText = (value) => value.normalize("NFKC").trim().replace(/\s+/g, " ").toLowerCase();
 
 export const splitIngredientInput = (value) =>
-  value
-    .split(/[,\n\u3001\uFF0C/]+/)
-    .map((item) => item.trim())
-    .filter(Boolean);
+  value.split(/[,，、;；\n]+|(?<!\d)\/|\/(?!\d)/).map((item) => item.trim()).filter(Boolean);
 
-export const createIngredientLookup = (ingredients) => {
-  const entries = [];
-
-  for (const ingredient of ingredients) {
-    const names = [ingredient.name, ...(ingredient.aliases ?? [])]
-      .map((item) => item.trim())
-      .filter(Boolean);
-
-    entries.push({
-      ...ingredient,
-      names,
-      normalizedNames: names.map(normalizeText)
-    });
-  }
-
-  return entries;
+const extraNames = {
+  egg: ["egg", "eggs", "계란"],
+  tomato: ["蕃茄", "tomatoes"],
+  "cherry-tomato": ["小蕃茄", "cherry tomato"],
+  tofu: ["firm tofu", "soft tofu", "silken tofu", "木綿豆腐", "絹ごし豆腐"],
+  "chicken-thigh": ["雞腿肉塊", "boneless chicken thigh"],
+  rice: ["隔夜飯", "冷飯", "cooked white rice", "ご飯（白米）"],
+  scallion: ["scallions", "green onion", "青ねぎ", "青ネギ"],
+  mushroom: ["mushroom"],
+  cabbage: ["包心菜", "甘藍"],
+  garlic: ["蒜"],
+  onion: ["onions"]
 };
 
-export const resolveInputIngredients = (tokens, ingredientLookup) => {
-  const matched = [];
-  const unresolved = [];
-
-  for (const token of tokens) {
-    const normalizedToken = normalizeText(token);
-
-    if (!normalizedToken) {
-      continue;
-    }
-
-    const found = ingredientLookup.find((ingredient) =>
-      ingredient.normalizedNames.some((name) => name === normalizedToken || name.includes(normalizedToken) || normalizedToken.includes(name))
-    );
-
-    if (found) {
-      if (!matched.some((item) => item.slug === found.slug)) {
-        matched.push(found);
-      }
-      continue;
-    }
-
-    unresolved.push(token);
+// Keep aliases exact. A substring match turns 洋蔥 into 蔥 and eggplant into egg.
+export function createIngredientLookup(ingredients) {
+  const lookup = new Map();
+  for (const ingredient of ingredients) {
+    for (const alias of ingredient.aliases ?? []) lookup.set(normalizeText(alias), ingredient);
   }
+  for (const ingredient of ingredients) {
+    for (const alias of extraNames[ingredient.slug] ?? []) lookup.set(normalizeText(alias), ingredient);
+  }
+  for (const ingredient of ingredients) lookup.set(normalizeText(ingredient.name), ingredient);
+  return lookup;
+}
 
-  return { matched, unresolved };
+// Retain ingredients outside the site taxonomy so a partial match cannot hide a missing item.
+export function indexFridgeRecipes(ingredients, recipes) {
+  const lookup = createIngredientLookup(ingredients);
+  const indexed = recipes.map(({ ingredients: names, ...recipe }) => {
+    const ingredientNames = {};
+    for (const name of names) {
+      const key = normalizeText(name);
+      if (!lookup.has(key)) lookup.set(key, { slug: "local-" + key, name });
+      const { slug } = lookup.get(key);
+      ingredientNames[slug] = ingredientNames[slug] ? [ingredientNames[slug], name].join(" / ") : name;
+    }
+    return { ...recipe, ingredientSlugs: Object.keys(ingredientNames), ingredientNames };
+  });
+  return { recipes: indexed, ingredients: [...new Set(lookup.values())] };
+}
+
+const quantity = "(?:[0-9]+(?:[./][0-9]+)?|[一二兩三四五六七八九十半]+) *(?:公斤|公克|克|顆|個|塊|根|把|盒|包|片|條|斤|匙|碗|杯|張|g|kg)?";
+const before = new RegExp("^" + quantity + " *");
+const after = new RegExp(" *" + quantity + "$");
+
+export const resolveInputIngredients = (tokens, lookup) => {
+  const matched = new Map();
+  const unresolved = new Set();
+  const find = (key) => lookup.get(key) ?? lookup.get(key.replace(before, "").replace(after, "").trim());
+  for (const token of tokens) {
+    const key = normalizeText(token);
+    if (!key) continue;
+    const exact = find(key);
+    const parts = !exact && /[\u3400-\u9fff]/.test(key) ? key.split(" ").map(find) : [exact];
+    if (parts.every(Boolean)) {
+      for (const ingredient of parts) matched.set(ingredient.slug, ingredient);
+    } else {
+      unresolved.add(token);
+    }
+  }
+  return { matched: [...matched.values()], unresolved: [...unresolved] };
 };
 
 const preferenceMatchers = {
-  quick: (recipe) => recipe.totalTime <= 15 || recipe.scenarios.includes("10 分鐘料理"),
+  quick: (recipe) => recipe.totalTime <= 10,
   protein: (recipe) => (recipe.protein ?? 0) >= 20 || recipe.scenarios.includes("高蛋白料理"),
   electricPot: (recipe) => recipe.equipment.includes("電鍋"),
   airFryer: (recipe) => recipe.equipment.includes("氣炸鍋")
@@ -85,7 +101,7 @@ export const preferenceMatchesRecipe = (recipe, preferenceKey, config) => {
   if (rule.scenarios?.some((scenario) => recipe.scenarios?.includes(scenario))) {
     return true;
   }
-  if (rule.equipment?.some((tool) => recipe.equipment?.includes(tool))) {
+  if (rule.equipment?.some((tool) => recipe.equipment?.some((label) => normalizeText(label).includes(normalizeText(tool))))) {
     return true;
   }
 
@@ -106,13 +122,13 @@ export const scoreRecipeForFridge = (
   const matchedOnRecipe = matchedIngredients.filter((ingredient) =>
     useSlugs ? recipeSlugs.includes(ingredient.slug) : recipe.ingredients?.includes(ingredient.name)
   );
-  const matchedIngredientNames = matchedOnRecipe.map((item) => item.name);
+  const matchedIngredientNames = matchedOnRecipe.map((item) => recipe.ingredientNames?.[item.slug] ?? item.name);
 
   const slugToName = options.slugToName ?? {};
   const missingIngredients = useSlugs
     ? recipeSlugs
         .filter((slug) => !matchedSlugs.has(slug))
-        .map((slug) => slugToName[slug] ?? slug)
+        .map((slug) => recipe.ingredientNames?.[slug] ?? slugToName[slug] ?? slug)
     : (recipe.ingredients ?? []).filter((item) => !matchedIngredientNames.includes(item));
 
   const matchedPreferences = selectedPreferences
@@ -140,11 +156,18 @@ export const scoreRecipeForFridge = (
   };
 };
 
+export const filterFridgeMatches = (matches, maxMissing = Infinity, requiredPreferences = 0) =>
+  matches.filter((recipe) =>
+    recipe.missingIngredients.length <= maxMissing &&
+    recipe.matchedPreferences.length >= requiredPreferences
+  );
+
 export const rankRecipesForFridge = (recipes, matchedIngredients, selectedPreferences = [], options = {}) =>
   recipes
     .map((recipe) => scoreRecipeForFridge(recipe, matchedIngredients, selectedPreferences, options))
     .filter((recipe) => recipe.matchedIngredientNames.length > 0)
     .sort((left, right) =>
+      Number(left.missingIngredients.length > 0) - Number(right.missingIngredients.length > 0) ||
       right.score - left.score ||
       right.matchedIngredientNames.length - left.matchedIngredientNames.length ||
       left.missingIngredients.length - right.missingIngredients.length ||

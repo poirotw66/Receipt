@@ -1,6 +1,7 @@
 ---
 title: 經典凱薩沙拉
-description: "生菜拌入凱薩醬，搭配煎培根、烤麵包丁與帕瑪森起司。"
+searchTitle: "經典凱薩沙拉｜麵包丁烤幾分鐘？什麼時候拌醬？"
+description: "麵包丁拌少許橄欖油，180°C 烤約 6 到 8 分鐘至金黃，取出放涼。生菜洗好瀝乾先拌凱薩醬，最後加酥培根、麵包丁和帕瑪森起司。"
 coverImage: /images/recipes/sf-classic-caesar-salad.webp
 servings: 2
 prepTime: 15
@@ -36,7 +37,7 @@ relatedIngredients:
   - 帕瑪森起司
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-12"
 references:
   - label: "食安保存參考"
     name: "Leftovers and Food Safety — USDA FSIS"

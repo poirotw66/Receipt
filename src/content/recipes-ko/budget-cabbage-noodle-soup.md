@@ -5,8 +5,8 @@ description: 양배추와 면을 국물로 끓여 재료값이 적고 양이 넉
 coverImage: /images/recipes/budget-cabbage-noodle-soup.webp
 servings: 1
 prepTime: 6
-cookTime: 10
-totalTime: 16
+cookTime: 15
+totalTime: 21
 difficulty: 쉬움
 calories: 360
 protein: 10
@@ -15,7 +15,6 @@ carbs: 58
 category: "밥·면"
 scenarios:
 - 알뜰 요리
-- 10분 요리
 equipment:
 - 냄비
 tags:
@@ -71,7 +70,7 @@ faqs:
   answer: "가능합니다. 빠르게 식혀 밀폐 냉장하고 다음 날 충분히 데우세요. 잎채소는 먹기 직전에 넣습니다."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 알뜰 양배추 국수는 재료비가 적고 단계가 짧아 식비를 아낄 때 실용적인 선택입니다.

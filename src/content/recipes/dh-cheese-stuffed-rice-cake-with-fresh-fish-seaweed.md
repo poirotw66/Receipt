@@ -1,6 +1,7 @@
 ---
 title: 海菜起司年糕鮮魚嫩豆腐煲
-description: 以鯛魚、海帶芽、起司年糕與嫩豆腐煮成的 2 人份鍋物。
+searchTitle: "海菜起司年糕鮮魚嫩豆腐煲｜鯛魚先煎，年糕和海帶芽再下湯"
+description: "年糕泡溫水，海帶芽另用冷水泡軟。150 克鯛魚切塊按乾，煎至表面變白定形再加高湯和配料，魚肉最厚處達 63°C 後再下豆腐。"
 coverImage: /images/recipes/dh-cheese-stuffed-rice-cake-with-fresh-fish-seaweed.webp
 servings: 2
 prepTime: 20
@@ -50,7 +51,7 @@ faqs:
     answer: "海菜與鮮魚帶來清甜海洋鮮感，年糕內的濃郁起司則提供軟糯厚實的嚼感，鹹鮮奶香交織，層次十分豐富。"
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 嫩豆腐
     amount: "1"

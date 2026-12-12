@@ -1,6 +1,7 @@
 ---
 title: 植物肉炸雞鮮菇嫩豆腐煲
-description: 以植物肉雞塊、香菇與嫩豆腐煮成一人份韓式辣湯，最後加入全熟雞蛋。
+searchTitle: "植物肉炸雞鮮菇嫩豆腐煲｜植物肉雞塊先煎再煮湯"
+description: "一人份用 150 克植物肉雞塊，先依包裝指示煎炒，再倒入 400 毫升高湯。三朵香菇切片燜煮 5 至 7 分鐘，等菇片軟了再舀入嫩豆腐。"
 coverImage: /images/recipes/dh-plant-based-fried-chicken-with-mushroom-soondubu.webp
 servings: 1
 prepTime: 15
@@ -50,7 +51,7 @@ faqs:
   answer: 不必；依包裝指示在鍋中加熱即可，先煎表面可增加香氣。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-12"
 ingredients:
 - name: 嫩豆腐
   amount: '1'

@@ -1,6 +1,7 @@
 ---
 title: 飛魚卵起司蒸蛋（家常改編）
-description: 參考茶碗蒸的過篩與覆蓋蒸法，搭配切達起司和可直接食用的熟飛魚卵。
+searchTitle: "飛魚卵起司蒸蛋（家常改編）｜蛋液先過篩，起司何時放？"
+description: "兩顆蛋加 200 毫升放涼的高湯，過篩分兩碗小火蒸。蛋羹熟透後，每碗蓋一片切達起司，利用餘熱融軟，再放即食熟飛魚卵。"
 coverImage: /images/recipes/dh-steamed-eggs-with-cheese-roe.webp
 servings: 2
 prepTime: 10
@@ -44,7 +45,7 @@ faqs:
   answer: 使用可直接食用的熟飛魚卵，蒸蛋完成後再加入。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-12"
 references:
   - label: 蒸蛋作法參考
     name: "Chawanmushi (Japanese steamed egg custard) — Ministry of Agriculture, Forestry and Fisheries of Japan"

@@ -15,7 +15,6 @@ carbs: 19
 category: "家常菜"
 scenarios:
 - 節約料理
-- 10分でできる料理
 equipment:
 - 鍋
 ingredients:
@@ -71,7 +70,7 @@ relatedIngredients:
 - にんにく
 featured: false
 publishedAt: '2026-06-06'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 細切り肉
 - エビ

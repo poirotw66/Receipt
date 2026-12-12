@@ -1,7 +1,7 @@
 ---
 import AboutArticle from "../components/AboutArticle.astro";
 import StaticArticleLayout from "../layouts/StaticArticleLayout.astro";
-import { aboutLastUpdated, getAboutPage } from "../i18n/about-page";
+import { getAboutPage } from "../i18n/about-page";
 
 const content = getAboutPage("zh-TW");
 ---
@@ -11,7 +11,7 @@ const content = getAboutPage("zh-TW");
   description={content.description}
   canonicalPath="/about"
   eyebrow={content.eyebrow}
-  updatedAt={aboutLastUpdated}
+  updatedAt="2026-12-12"
 >
   <AboutArticle locale="zh-TW" />
 </StaticArticleLayout>

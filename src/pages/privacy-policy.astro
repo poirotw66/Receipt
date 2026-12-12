@@ -1,7 +1,6 @@
 ---
 import PrivacyArticle from "../components/PrivacyArticle.astro";
 import StaticArticleLayout from "../layouts/StaticArticleLayout.astro";
-import { legalLastUpdated } from "../lib/site";
 import { getPrivacyPage } from "../i18n/privacy-page";
 
 const content = getPrivacyPage("zh-TW");
@@ -12,7 +11,7 @@ const content = getPrivacyPage("zh-TW");
   description={content.description}
   canonicalPath="/privacy-policy"
   eyebrow={content.eyebrow}
-  updatedAt={legalLastUpdated}
+  updatedAt="2026-12-12"
 >
   <PrivacyArticle locale="zh-TW" />
 </StaticArticleLayout>

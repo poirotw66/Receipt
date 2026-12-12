@@ -11,12 +11,18 @@ const localeDirs = {
 };
 
 const zhAliases = {
+  一人份料理: "one-person-meal",
   租屋料理: "one-person-meal"
+};
+// Older recipe collections also include labels without a dedicated scenario page.
+const extraLabels = {
+  平日快速料理: { en: "Weeknight quick meals", ja: "平日の時短料理", ko: "평일 간단 요리" }
 };
 
 const zhNameToSlug = new Map(scenarios.map((scenario) => [scenario.name, scenario.slug]));
 
 const slugToLocaleLabel = (slug, locale) => {
+  if (extraLabels[slug]) return extraLabels[slug][locale];
   const scenario = scenarios.find((item) => item.slug === slug);
   if (!scenario) {
     return null;
@@ -25,13 +31,13 @@ const slugToLocaleLabel = (slug, locale) => {
 };
 
 function extractScenarios(source) {
-  const match = source.match(/^scenarios:\r?\n((?:- [^\r\n]+\r?\n)+)/m);
+  const match = source.match(/^scenarios:\r?\n((?:[ \t]*- [^\r\n]+\r?\n)+)/m);
   if (!match) {
     return [];
   }
   return match[1]
     .split(/\r?\n/)
-    .map((line) => line.replace(/^- /, "").trim().replace(/^['"]|['"]$/g, ""))
+    .map((line) => line.trim().replace(/^- /, "").replace(/^['"]|['"]$/g, ""))
     .filter(Boolean);
 }
 
@@ -52,7 +58,12 @@ for (const filename of readdirSync(zhDir)) {
   const slugSet = new Set();
 
   for (const zhScenario of extractScenarios(source)) {
-    const slug = zhNameToSlug.get(zhScenario) ?? zhAliases[zhScenario];
+    if (zhScenario === "10 分鐘料理") {
+      const total = Number(source.match(/^totalTime:\s*(\d+)\s*$/m)?.[1]);
+      if (!(total > 0 && total <= 10)) throw new Error("Invalid ten-minute label: " + filename);
+    }
+    const slug = zhNameToSlug.get(zhScenario) ?? zhAliases[zhScenario] ?? (extraLabels[zhScenario] && zhScenario);
+    if (!slug) throw new Error(`Unknown scenario in ${filename}: ${zhScenario}`);
     if (slug) {
       slugSet.add(slug);
     }
@@ -75,7 +86,8 @@ for (const [locale, dir] of Object.entries(localeDirs)) {
       .map((slug) => slugToLocaleLabel(slug, locale))
       .filter(Boolean)
       .sort();
-    const actualLabels = [...extractScenarios(source)].sort();
+    const actualLabels = extractScenarios(source)
+      .map(label => locale === "ko" && label === "1인분 요리" ? "1인 요리" : label).sort();
 
     if (expectedLabels.join("|") !== actualLabels.join("|")) {
       mismatches.push({ locale, recipeKey, expectedLabels, actualLabels });

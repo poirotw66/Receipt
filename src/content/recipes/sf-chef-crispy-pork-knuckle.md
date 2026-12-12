@@ -1,6 +1,7 @@
 ---
 title: 脆皮熟豬腳拼盤
-description: 使用已熟豬腳回烤脆皮，搭配酸菜、玉米與馬鈴薯；依包裝指示回熱。
+searchTitle: "脆皮熟豬腳拼盤｜已熟豬腳怎麼回烤，表皮才會脆？"
+description: "選包裝標示已熟的豬腳，擦乾表皮、皮朝上烤。馬鈴薯和玉米先熟就先取出，等豬腳中心達 74°C，若皮還不夠脆，再用上火短烤 2 到 4 分鐘。"
 coverImage: /images/recipes/sf-chef-crispy-pork-knuckle.webp
 servings: 2
 prepTime: 10
@@ -43,7 +44,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-09-29
+updatedAt: "2026-12-12"
 references:
   - label: 配方參考
     name: "Crispy Pork Knuckle (Czech Veprove Koleno) — Cook Like Czechs"

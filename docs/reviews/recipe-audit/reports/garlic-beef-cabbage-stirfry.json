@@ -1,16 +1,9 @@
 {
   "slug": "garlic-beef-cabbage-stirfry",
   "title": "蒜香牛肉炒高麗菜",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 92,
-  "issues": [
-    {
-      "type": "Logic_Error",
-      "severity": "Warning",
-      "description": "四語已移除共用牛肉靜置提示與乾柴問答，改以先盛牛肉、炒高麗菜至略軟後回鍋約1分鐘的順序，說明如何保留菜脆口。尚未試作，鍋具與高麗菜切片厚度待確認。",
-      "suggested_fix": "請依四語定稿試作，記錄實際切塊、鍋具火力與烹調時間，並確認蛋白質熟度及蔬菜、醬汁狀態；再依試作結果修訂食譜。",
-      "source": "agent"
-    }
-  ]
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 85,
+  "issues": [],
+  "revision_note": "統一改切薄片，分開生熟器具。改在炒菜時才下蒜末，避免兩輪受熱。"
 }

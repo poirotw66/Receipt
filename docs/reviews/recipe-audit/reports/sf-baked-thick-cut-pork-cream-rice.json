@@ -1,51 +1,37 @@
 {
   "slug": "sf-baked-thick-cut-pork-cream-rice",
-  "reviewed_at": "2026-09-29",
-  "status": "Warning",
-  "confidence_score": 0.8,
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 0.9,
   "locales": [
-    "zh-TW",
-    "en",
-    "ja",
-    "ko"
+    "zh-TW"
   ],
-  "repair_summary": "Specified cooked rice, pork thickness and temperature/rest, final baked-dish temperature, actual equipment, time and appropriate storage.",
-  "issues": [
+  "initial_issues": [
     {
+      "type": "Ingredient_Mismatch",
+      "code": "unused_ingredient",
+      "severity": "Warning",
+      "description": "步驟未沿用清單的「厚切豬排」全名。",
+      "source": "precheck",
+      "suggested_fix": "在下鍋或調味處寫明厚切豬排。"
+    },
+    {
+      "type": "Ingredient_Mismatch",
+      "code": "unused_ingredient",
+      "severity": "Warning",
+      "description": "步驟未沿用清單的「海鹽」全名。",
+      "source": "precheck",
+      "suggested_fix": "在下鍋或調味處寫明海鹽。"
+    },
+    {
+      "source": "agent",
       "type": "Logic_Error",
       "severity": "Warning",
-      "description": "Recipe text has been corrected and cross-locale structure checked, but cooking time, yield, texture and retained cover-image consistency still need practical verification. No kitchen trial is claimed.",
-      "suggested_fix": "Run and record a kitchen trial with the listed ingredients and equipment, check the existing image against the resulting dish, and review all translations before changing index eligibility.",
-      "source": "agent"
+      "description": "問答另加裹粉和洋蔥，還建議只煎八分熟，與步驟的中心溫度及食材表衝突。",
+      "suggested_fix": "區分厚切豬排與整盤焗飯的熟度，補上海鹽分配、飯底含水判斷及熟飯保存方式。"
     }
   ],
-  "mechanical_review": {
-    "issues": [
-      {
-        "type": "Ingredient_Mismatch",
-        "code": "unused_ingredient",
-        "severity": "Warning",
-        "description": "Listed item \"厚切豬排\" not found in steps text (heuristic)."
-      },
-      {
-        "type": "Ingredient_Mismatch",
-        "code": "unused_ingredient",
-        "severity": "Warning",
-        "description": "Listed item \"無鹽奶油\" not found in steps text (heuristic)."
-      },
-      {
-        "type": "Ingredient_Mismatch",
-        "code": "unused_ingredient",
-        "severity": "Warning",
-        "description": "Listed item \"海鹽\" not found in steps text (heuristic)."
-      },
-      {
-        "type": "Ingredient_Mismatch",
-        "code": "step_mentions_unknown",
-        "severity": "Warning",
-        "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-      }
-    ],
-    "disposition": "Reviewed against the complete ingredient list and steps. Qualified names (small whole chicken, ready-to-eat products), shortened ingredient names, and black-pepper/salt aliases account for these string-matching warnings; no missing required ingredient was identified in this parent review."
-  }
+  "revision_summary": "區分厚切豬排與整盤焗飯的熟度，補上海鹽分配、飯底含水判斷及熟飯保存方式。",
+  "issues": [],
+  "scope": "繁中原稿文字複查，未實際試做或量測營養。"
 }

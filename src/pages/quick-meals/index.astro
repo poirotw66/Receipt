@@ -23,8 +23,16 @@ if (!hub) {
 
 const recipes = sortRecipesByPublishedDate(await getCollection("recipes"));
 const hubRecipes = getRecipesByTopicHub(recipes, hub.slug);
-const quickUnder20 = hubRecipes.filter((recipe) => recipe.data.totalTime <= 20);
-const quickOver20 = hubRecipes.filter((recipe) => recipe.data.totalTime > 20);
+const choices = [
+  { id: "rice", title: "已有白飯", note: "熱飯配鮪魚最快。只有蔥和蛋就用一口平底鍋炒，想吃辣則先把泡菜剪小。", slugs: ["canned-tuna-rice-bowl", "scallion-egg-rice", "quick-kimchi-fried-rice"] },
+  { id: "greens", title: "加道青菜", note: "喜歡蒜香就大火快炒。想少點油煙，備好熱水汆燙，瀝乾再拌麻油。", slugs: ["water-lily-stem-garlic-stirfry", "water-lily-stem-sesame-toss"] },
+  { id: "salad", title: "不開火", note: "沒有生菜也能做。切好番茄、小黃瓜和紅蘿蔔，吃之前再拌檸檬油醋醬。", slugs: ["seasonal-greens-salad-bowl"] }
+];
+const groups = [...choices, {
+  id: "other", title: "其他快手菜", note: "先看每道菜的總時間，再決定今天煮哪一道。",
+  slugs: hubRecipes.filter(r => !choices.some(c => c.slugs.includes(r.slug))).map(r => r.slug)
+}].map(group => ({ ...group, items: hubRecipes.filter(r => group.slugs.includes(r.slug)) }))
+  .filter(group => group.items.length);
 const commonIngredients = filterIngredientsWithRecipes(
   recipes,
   hub.commonIngredients
@@ -62,13 +70,13 @@ const faqJsonLd = topicHubFaqs.length > 0 ? buildFaqJsonLd(topicHubFaqs) : null;
           <p class="eyebrow">Quick Meals</p>
           <h1 class="page-title">{hub.name}</h1>
           <p class="page-copy">{hub.description}</p>
-          <div class="chip-row">
-            {hub.tags.map((tag) => <span class="chip note">{tag}</span>)}
-          </div>
+          <nav class="chip-row" aria-label="按備料選料理">
+            {groups.map(group => <a class="chip note" href={`#${group.id}`}>{group.title}</a>)}
+          </nav>
         </div>
         <div class="card card-body taxonomy-summary">
-          <p class="eyebrow">怎麼用這個專區</p>
-          <p>{hub.seoDescription}</p>
+          <p class="eyebrow">10 分鐘從哪裡算起？</p>
+          <p>飯類從有熟飯開始，煮飯時間另計。泡菜炒飯用已剪碎的泡菜，麻油拌水蓮要先備熱水。手邊只有生米，可以先煮飯，趁等飯時把配菜做好。</p>
         </div>
       </section>
 
@@ -84,24 +92,15 @@ const faqJsonLd = topicHubFaqs.length > 0 ? buildFaqJsonLd(topicHubFaqs) : null;
         </section>
       ) : (
         <>
-          {quickUnder20.length > 0 && (
-            <section class="section section-compact">
-              <p class="eyebrow">20 分鐘內</p>
-              <h2>最適合忙碌平日晚餐的快手菜</h2>
+          {groups.map(group => (
+            <section class="section section-compact" id={group.id}>
+              <h2>{group.title}</h2>
+              <p class="page-copy">{group.note}</p>
               <div class="grid">
-                {quickUnder20.map((recipe) => <RecipeCard recipe={recipe} />)}
+                {group.items.map((recipe) => <RecipeCard recipe={recipe} />)}
               </div>
             </section>
-          )}
-          {quickOver20.length > 0 && (
-            <section class="section section-compact">
-              <p class="eyebrow">稍多花時間</p>
-              <h2>步驟仍精簡的 10 分鐘料理延伸</h2>
-              <div class="grid">
-                {quickOver20.map((recipe) => <RecipeCard recipe={recipe} />)}
-              </div>
-            </section>
-          )}
+          ))}
         </>
       )}
 
@@ -161,3 +160,8 @@ const faqJsonLd = topicHubFaqs.length > 0 ? buildFaqJsonLd(topicHubFaqs) : null;
     </div>
   </section>
 </BaseLayout>
+<style>
+  nav .chip { min-height: 44px; }
+  section[id] { scroll-margin-top: 7rem; }
+  .grid { margin-top: 1rem; }
+</style>

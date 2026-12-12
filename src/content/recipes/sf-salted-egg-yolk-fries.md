@@ -1,6 +1,7 @@
 ---
 title: 金黃流沙薯條
-description: "薯條依包裝方式烹調後，拌入金沙醬、鹹蛋黃醬、辣椒碎與九層塔。"
+searchTitle: "金黃流沙薯條｜鹹蛋黃醬太稠怎麼調？"
+description: "鹹蛋黃醬和金沙醬各取一大匙，微火拌勻。若淋不動，先加一小匙溫水調開，再和 250 公克熱薯條快速拋拌，撒辣椒碎和九層塔。"
 coverImage: /images/recipes/sf-salted-egg-yolk-fries.webp
 servings: 2
 prepTime: 18
@@ -42,7 +43,7 @@ customAdditions:
   - 自製辣醬
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 薯條
     amount: "250"

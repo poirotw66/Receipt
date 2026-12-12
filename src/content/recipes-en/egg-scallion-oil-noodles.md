@@ -15,7 +15,6 @@ carbs: 56
 category: "Rice & noodles"
 scenarios:
 - Cooking for one
-- 10-minute meals
 equipment:
 - Saucepan
 - Skillet
@@ -69,7 +68,7 @@ faqs:
   answer: "Yes. Refrigerate the cooked starch and toppings separately, then reheat and combine just before serving for better texture."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 An upgraded scallion oil noodle plate sized for one.

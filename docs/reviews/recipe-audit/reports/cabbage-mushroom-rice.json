@@ -1,8 +1,18 @@
 {
   "slug": "cabbage-mushroom-rice",
   "title": "高麗菜菇菇炊飯",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "炊飯已將菜和米一起加熱，提前備料問答卻要求煮好後分開。",
+      "suggested_fix": "改說明菇菜鋪在米上、跳起後再拌的時機，並核對電鍋耗時。",
+      "source": "agent"
+    }
+  ],
+  "revision_note": "分列內外鍋水和 3 份分裝法。燜飯計入總時間 43 分鐘，補充濕飯與硬米心的不同補救。"
 }

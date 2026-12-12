@@ -16,7 +16,6 @@ category: "家庭料理"
 scenarios:
 - 残りご飯料理
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - フライパン
 tags:
@@ -66,7 +65,7 @@ faqs:
   answer: "できます。主食と具材を分けて冷蔵し、食べる直前に温めて合わせると食感を保てます。"
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 材料がシンプルで腹持ちのよい、一人分の主役メニューです。

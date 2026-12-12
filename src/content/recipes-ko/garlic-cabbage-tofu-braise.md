@@ -15,7 +15,6 @@ carbs: 19
 category: "집밥"
 scenarios:
 - 알뜰 요리
-- 10분 요리
 equipment:
 - 냄비
 ingredients:
@@ -71,7 +70,7 @@ relatedIngredients:
 - 마늘
 featured: false
 publishedAt: '2026-06-06'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 고기 채
 - 새우

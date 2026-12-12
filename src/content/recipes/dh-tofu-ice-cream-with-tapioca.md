@@ -1,6 +1,7 @@
 ---
 title: 黑糖珍珠豆腐冰淇淋
-description: 嫩豆腐、鮮奶油與黑糖打勻後分次攪拌冷凍，搭配即煮珍珠；總時間包含至少四小時冷凍。
+searchTitle: "黑糖珍珠豆腐冰淇淋｜不用冰淇淋機，多久攪拌一次？"
+description: "即食嫩豆腐 300 克搭配鮮奶油 100 毫升，打勻後倒進淺盒。冷凍前兩小時每半小時攪拌一次，總共至少凍四小時，中心凍實再配珍珠。"
 coverImage: /images/recipes/dh-tofu-ice-cream-with-tapioca.webp
 servings: 2
 prepTime: 20
@@ -70,7 +71,7 @@ faqs:
   answer: 本配方未驗證珍珠與冰淇淋底料一起冷凍後的質地；建議依包裝煮熟，食用前再加入。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 可直接食用的嫩豆腐
   amount: '300'

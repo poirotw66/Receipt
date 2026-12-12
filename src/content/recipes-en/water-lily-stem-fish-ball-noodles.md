@@ -16,7 +16,6 @@ category: "Rice & noodles"
 scenarios:
 - Budget-friendly meals
 - Late-night meals
-- 10-minute meals
 equipment:
 - Pot
 tags:
@@ -52,7 +51,7 @@ customAdditions:
 - Soy sauce
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
 - name: Water dropwort
   amount: "120"

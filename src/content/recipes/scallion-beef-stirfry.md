@@ -1,7 +1,8 @@
 ---
 title: 蔥爆牛肉
 slug: scallion-beef-stirfry
-description: 大量青蔥與牛肉大火快爆，蔥香濃、肉嫩，是經典的台式牛肉快炒。
+searchTitle: "蔥爆牛肉｜120公克牛肉配多少太白粉？"
+description: "牛肉逆紋切成半公分寬的條，用太白粉一小匙、米酒一大匙和醬油半大匙抓醃 10 分鐘。蔥白先爆香，蔥綠留到牛肉暫時盛出後再炒。"
 coverImage: /images/recipes/scallion-beef-stirfry.webp
 servings: 1
 prepTime: 15
@@ -66,7 +67,7 @@ relatedIngredients:
 - 青蔥
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 辣椒
 - 洋蔥

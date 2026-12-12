@@ -5,8 +5,8 @@ description: 豆腐にキャベツとにんじんを合わせたあっさりス�
 coverImage: /images/recipes/clearout-tofu-veggie-soup.webp
 servings: 1
 prepTime: 8
-cookTime: 12
-totalTime: 20
+cookTime: 18
+totalTime: 26
 difficulty: かんたん
 calories: 160
 protein: 12
@@ -15,7 +15,6 @@ carbs: 10
 category: "スープ"
 scenarios:
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - 鍋
 ingredients:
@@ -73,7 +72,7 @@ relatedIngredients:
 - にんじん
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions: []
 ---
 

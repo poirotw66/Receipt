@@ -1,11 +1,12 @@
 import type { APIRoute } from "astro";
 import { renderSitemapIndex } from "../lib/sitemap";
+import { buildRecipeSitemapEntries } from "../lib/recipe-sitemap";
 
-export const GET: APIRoute = () =>
+export const GET: APIRoute = async () =>
   new Response(
     renderSitemapIndex([
       "/sitemap-pages.xml",
-      "/sitemap-core-recipes.xml",
+      ...((await buildRecipeSitemapEntries("core")).length ? ["/sitemap-core-recipes.xml"] : []),
       "/sitemap-other-zh-recipes.xml",
       "/sitemap-en-recipes.xml",
       "/sitemap-ja-ko-pilot.xml",

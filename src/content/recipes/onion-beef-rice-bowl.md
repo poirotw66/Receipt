@@ -1,7 +1,8 @@
 ---
 title: 洋蔥牛肉蓋飯
 slug: onion-beef-rice-bowl
-description: 洋蔥甜香襯托牛肉，醬汁淋在白飯上，一碗就能吃得很滿足。
+searchTitle: "洋蔥牛肉蓋飯｜一碗飯的甜鹹醬汁怎麼調？"
+description: "半顆洋蔥配 100 公克牛肉丁。醬油一大匙半分兩份，一份醃肉，另一份加一小匙糖和 80 毫升水調醬。小火燉入味，留點湯汁拌飯。"
 coverImage: /images/recipes/onion-beef-rice-bowl.webp
 servings: 1
 prepTime: 7
@@ -77,7 +78,7 @@ relatedIngredients:
 - 白飯
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 青蔥
 - 辣椒

@@ -15,7 +15,6 @@ carbs: 23
 category: "집밥"
 scenarios:
 - 알뜰 요리
-- 10분 요리
 equipment:
 - 프라이팬
 ingredients:
@@ -73,7 +72,7 @@ relatedIngredients:
 - 달걀
 featured: false
 publishedAt: '2026-06-04'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 햄 다이스
 - 치즈

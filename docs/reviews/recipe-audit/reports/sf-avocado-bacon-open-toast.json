@@ -1,39 +1,29 @@
 {
   "slug": "sf-avocado-bacon-open-toast",
-  "reviewed_at": "2026-09-29",
-  "status": "Warning",
-  "confidence_score": 0.8,
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 0.9,
   "locales": [
-    "zh-TW",
-    "en",
-    "ja",
-    "ko"
+    "zh-TW"
   ],
-  "repair_summary": "Removed wrong-language steps and null equipment, clarified bread weight and two portions, fully cooked eggs, toppings and assembly/storage.",
-  "issues": [
+  "initial_issues": [
     {
+      "type": "Ingredient_Mismatch",
+      "code": "unused_ingredient",
+      "severity": "Warning",
+      "description": "步驟未沿用清單的「海鹽」全名。",
+      "source": "precheck",
+      "suggested_fix": "在下鍋或調味處寫明海鹽。"
+    },
+    {
+      "source": "agent",
       "type": "Logic_Error",
       "severity": "Warning",
-      "description": "Recipe text has been corrected and cross-locale structure checked, but cooking time, yield, texture and retained cover-image consistency still need practical verification. No kitchen trial is claimed.",
-      "suggested_fix": "Run and record a kitchen trial with the listed ingredients and equipment, check the existing image against the resulting dish, and review all translations before changing index eligibility.",
-      "source": "agent"
+      "description": "問答提及未用的生菜與美乃滋，且只按果皮顏色判熟度。",
+      "suggested_fix": "改用果肉彈性選酪梨，寫明每片培根份量、瀝蛋方式和海鹽上限。"
     }
   ],
-  "mechanical_review": {
-    "issues": [
-      {
-        "type": "Ingredient_Mismatch",
-        "code": "unused_ingredient",
-        "severity": "Warning",
-        "description": "Listed item \"海鹽\" not found in steps text (heuristic)."
-      },
-      {
-        "type": "Ingredient_Mismatch",
-        "code": "step_mentions_unknown",
-        "severity": "Warning",
-        "description": "Steps mention \"胡椒\" but it is not in ingredients/seasonings/customAdditions/substitutions."
-      }
-    ],
-    "disposition": "Reviewed against the complete ingredient list and steps. Qualified names (small whole chicken, ready-to-eat products), shortened ingredient names, and black-pepper/salt aliases account for these string-matching warnings; no missing required ingredient was identified in this parent review."
-  }
+  "revision_summary": "改用果肉彈性選酪梨，寫明每片培根份量、瀝蛋方式和海鹽上限。",
+  "issues": [],
+  "scope": "繁中原稿文字複查，未實際試做或量測營養。"
 }

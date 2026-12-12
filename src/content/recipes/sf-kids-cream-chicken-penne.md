@@ -1,6 +1,7 @@
 ---
 title: 北鼻奶油雞肉長管麵
-description: "雞肉、玉米與豌豆先炒熟，再以白醬、鮮奶油和起司拌成長管麵。"
+searchTitle: "北鼻奶油雞肉長管麵｜市售白醬怎麼調濃度？"
+description: "煮 180 公克長管麵時先留半杯麵水。用白醬 2 大匙、鮮奶油 60 毫升和麵水 3 到 4 大匙小火拌勻，融入起司後再拌雞丁和麵。"
 coverImage: /images/recipes/sf-kids-cream-chicken-penne.webp
 servings: 2
 prepTime: 15
@@ -42,7 +43,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 雞肉
     amount: "180"

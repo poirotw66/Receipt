@@ -15,7 +15,6 @@ carbs: 56
 category: "ご飯・麺"
 scenarios:
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - フライパン
 tags:
@@ -67,7 +66,7 @@ faqs:
   answer: "できます。主食と具材を分けて冷蔵し、食べる直前に温めて合わせると食感を保てます。"
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 台湾の家庭でよく食べられる、素早いご飯のおかず丼です。

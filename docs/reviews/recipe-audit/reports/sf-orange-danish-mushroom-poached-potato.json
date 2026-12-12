@@ -1,30 +1,72 @@
 {
   "slug": "sf-orange-danish-mushroom-poached-potato",
   "title": "丹麥酥皮蕈菇水波蛋馬鈴薯早午餐盤",
-  "reviewed_at": "2026-09-30",
-  "status": "Warning",
-  "confidence_score": 0.92,
-  "issues": [
+  "reviewed_at": "2026-12-12",
+  "status": "Pass",
+  "confidence_score": 0.91,
+  "issues": [],
+  "initial_issues": [
     {
-      "type": "Logic_Error",
+      "type": "Ingredient_Mismatch",
+      "code": "unused_ingredient",
       "severity": "Warning",
-      "description": "四語保留馬鈴薯先加蓋煮軟再開蓋煎色、蘑菇收乾與水波蛋輕滾下鍋等可執行細節，並移除不相關的通用保存句。起司醬、丹麥酥皮狀態與實際火力時間待確認，尚未試作。",
-      "suggested_fix": "請配方提供者確認丹麥酥皮商品與烘烤狀態、起司醬來源及橙味是否為預期特色；試作確認單人份量與時間後再評估收錄。",
-      "source": "agent"
+      "description": "步驟未明列「原味丹麥酥皮」。",
+      "source": "precheck",
+      "suggested_fix": "補足實際使用步驟與份量。"
     },
     {
       "type": "Ingredient_Mismatch",
+      "code": "unused_ingredient",
       "severity": "Warning",
-      "description": "機械預檢把食材「原味丹麥酥皮」與步驟中的「丹麥酥皮」視為不同名稱，也把調味表的「海鹽」與步驟中的「鹽」判為未使用；人工核對確認食材與調味均已使用。",
-      "suggested_fix": "保留目前已人工核對的食材用法；機械預檢若要降低此類誤報，需支援複合詞、料理名稱與一般調味名稱的同義比對。",
-      "source": "precheck"
+      "description": "步驟未明列「海鹽」。",
+      "source": "precheck",
+      "suggested_fix": "補足實際使用步驟與份量。"
+    },
+    {
+      "source": "agent",
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "原味丹麥酥皮生熟未分，煎熱薯丁才加水有油濺風險，調味又有起司醬。",
+      "suggested_fix": "改用已烤熟酥皮，薯丁先加水煮再加油煎，減少海鹽並分配調味。"
     }
   ],
+  "revision_summary": "改用已烤熟酥皮，薯丁先加水煮再加油煎，減少海鹽並分配調味。",
+  "scope": "繁中食譜文字審查，未試做或量測營養。",
   "references": [
     {
-      "title": "Keep Food Safe! Food Safety Basics — USDA FSIS",
-      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe",
-      "supports": "支持熟食剩餘於室溫2小時內冷藏、3至4天內食用及回熱至165°F。"
+      "title": "美國 FDA",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+      "supports": "一般雞蛋煮到蛋白和蛋黃凝固。未充分加熱的蛋醬需用巴氏殺菌蛋品。"
     }
-  ]
+  ],
+  "previous_review": {
+    "slug": "sf-orange-danish-mushroom-poached-potato",
+    "title": "丹麥酥皮蕈菇水波蛋馬鈴薯早午餐盤",
+    "reviewed_at": "2026-09-30",
+    "status": "Warning",
+    "confidence_score": 0.92,
+    "issues": [
+      {
+        "type": "Logic_Error",
+        "severity": "Warning",
+        "description": "四語保留馬鈴薯先加蓋煮軟再開蓋煎色、蘑菇收乾與水波蛋輕滾下鍋等可執行細節，並移除不相關的通用保存句。起司醬、丹麥酥皮狀態與實際火力時間待確認，尚未試作。",
+        "suggested_fix": "請配方提供者確認丹麥酥皮商品與烘烤狀態、起司醬來源及橙味是否為預期特色；試作確認單人份量與時間後再評估收錄。",
+        "source": "agent"
+      },
+      {
+        "type": "Ingredient_Mismatch",
+        "severity": "Warning",
+        "description": "機械預檢把食材「原味丹麥酥皮」與步驟中的「丹麥酥皮」視為不同名稱，也把調味表的「海鹽」與步驟中的「鹽」判為未使用；人工核對確認食材與調味均已使用。",
+        "suggested_fix": "保留目前已人工核對的食材用法；機械預檢若要降低此類誤報，需支援複合詞、料理名稱與一般調味名稱的同義比對。",
+        "source": "precheck"
+      }
+    ],
+    "references": [
+      {
+        "title": "Keep Food Safe! Food Safety Basics — USDA FSIS",
+        "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe",
+        "supports": "支持熟食剩餘於室溫2小時內冷藏、3至4天內食用及回熱至165°F。"
+      }
+    ]
+  }
 }

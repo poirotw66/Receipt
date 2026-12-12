@@ -1,6 +1,7 @@
 ---
 title: 鹽水煮雞胸苦瓜玉米沙拉
-description: "雞胸以鹽水小火煮熟，搭配汆燙山苦瓜、炒玉米、生菜與米醋油醋醬，附兩人份備料與組合步驟。"
+searchTitle: "鹽水煮雞胸苦瓜玉米沙拉｜山苦瓜怎麼減苦味？"
+description: "山苦瓜去籽切薄片，汆燙 1 分鐘再沖冷水、瀝乾。玉米另外煎到微焦，配鹽水煮熟的雞胸切片，吃前淋上帶辣味的醬油油醋。"
 coverImage: /images/recipes/sf-second-floor-saltwater-chicken-salad.webp
 servings: 2
 prepTime: 15
@@ -38,7 +39,7 @@ relatedIngredients:
   - 玉米粒
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 雞胸肉
     amount: "300"

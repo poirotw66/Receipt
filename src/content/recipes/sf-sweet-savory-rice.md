@@ -1,6 +1,7 @@
 ---
 title: 杏桃豬肉甜鹹飯
-description: 以豬里肌片、乾燥杏桃和熟飯快炒，豬肉中心達 63°C 後靜置 3 分鐘。
+searchTitle: "杏桃豬肉甜鹹飯｜乾杏桃要先炒還是最後撒？"
+description: "乾杏桃切小丁，等蒜、薑和蔥白炒香後下鍋炒約 30 秒，再加飯、醬油和米醋。煎好的里肌片連同靜置時流出的肉汁一起回鍋。"
 coverImage: /images/recipes/sf-sweet-savory-rice.webp
 servings: 1
 prepTime: 15
@@ -42,7 +43,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-10-02
+updatedAt: 2026-12-12
 references:
   - label: 食材搭配參考
     name: "Pork & Apricot Fried Rice — The Nibble (Chef Ingrid Hoffmann)"

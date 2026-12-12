@@ -15,7 +15,6 @@ carbs: 65
 category: "ご飯・麺"
 scenarios:
 - 節約料理
-- 10分でできる料理
 equipment:
 - フライパン
 ingredients:
@@ -73,7 +72,7 @@ relatedIngredients:
 - ご飯（白米）
 featured: false
 publishedAt: '2026-06-09'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 細切り肉
 - エビ

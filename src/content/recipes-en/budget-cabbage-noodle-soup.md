@@ -5,8 +5,8 @@ description: Cabbage and noodles in a simple broth—cheap, filling, and sized f
 coverImage: /images/recipes/budget-cabbage-noodle-soup.webp
 servings: 1
 prepTime: 6
-cookTime: 10
-totalTime: 16
+cookTime: 15
+totalTime: 21
 difficulty: Easy
 calories: 360
 protein: 10
@@ -15,7 +15,6 @@ carbs: 58
 category: "Rice & noodles"
 scenarios:
 - Budget-friendly meals
-- 10-minute meals
 equipment:
 - Stockpot
 tags:
@@ -71,7 +70,7 @@ faqs:
   answer: "Yes. Cool it promptly, refrigerate it sealed, and reheat thoroughly the next day; add leafy greens just before serving."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 Budget cabbage noodle soup is a practical pick when you are watching grocery spend.

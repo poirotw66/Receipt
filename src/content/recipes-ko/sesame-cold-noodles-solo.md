@@ -15,7 +15,6 @@ carbs: 50
 category: "밥·면"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 냄비
 - 큰 그릇
@@ -71,7 +70,7 @@ faqs:
   answer: "가능합니다. 밥이나 면과 속재료를 따로 냉장한 뒤 먹기 직전에 데워 섞으면 식감이 좋습니다."
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 1인분 참깨 냉면은 여름에 원룸에서 불 피우기 싫을 때 잘 맞는 선택입니다.

@@ -15,7 +15,6 @@ carbs: 16
 category: "집밥"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 프라이팬
 tags:
@@ -75,7 +74,7 @@ faqs:
   answer: "물기를 빼고 나누어 볶아 팬의 온도를 유지하면 물이 생기고 흐물해지는 것을 줄일 수 있습니다."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 채소와 달걀을 한 번에 먹는 균형 잡힌 1인 요리입니다.

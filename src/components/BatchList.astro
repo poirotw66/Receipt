@@ -1,0 +1,36 @@
+---
+import type { LocalizedRecipeEntry } from "../lib/recipe-locale";
+
+interface Props { recipe: LocalizedRecipeEntry }
+const { ingredients, seasonings, servings } = Astro.props.recipe.data;
+const items = [...ingredients, ...seasonings];
+
+function quantity(amount: string, count: number) {
+  if (amount === "少許") return amount;
+  const [n, d = 1] = amount.split("/").map(Number);
+  const total = n * count / (d * servings);
+  if (!Number.isFinite(total)) throw new Error("請核對備料換算用量：" + amount);
+  return total;
+}
+---
+<section class="card card-body batch">
+  <h2>多做幾份？</h2>
+  <p>展開看備料總量。小鍋每次炒一份，照下方單份步驟做，每批各自看熟度。</p>
+  {[2, 3, 4].map(count => (
+    <details name="batch">
+      <summary>{count} 人份備料</summary>
+      <ul class="detail-list">
+        {items.map(item => (
+          <li><span>{item.name}</span><strong>{quantity(item.amount, count)}{item.unit}</strong></li>
+        ))}
+      </ul>
+    </details>
+  ))}
+</section>
+<style>
+  .batch { background: var(--note); }
+  .batch p { margin: var(--space-2) 0 var(--space-4); }
+  details { border-top: 1px solid var(--caramel-line); }
+  summary { color: var(--scallion-deep); font-weight: 700; padding: var(--space-3) 0; cursor: pointer; }
+  strong { white-space: nowrap; }
+</style>

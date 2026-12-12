@@ -15,7 +15,6 @@ carbs: 14
 category: "메인 요리"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 프라이팬
 tags:
@@ -70,7 +69,7 @@ steps:
 storage: 바로 드시고, 하루 지나면 달걀이 딱딱해집니다.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 재료 구하기 쉬운 메뉴에서 가장 부담 없는 라크토오보 브런치입니다.

@@ -1,0 +1,39 @@
+[
+  {
+    "path": "/guides/stir-fry-moisture/",
+    "title": "炒菜一直出水？看鍋底決定何時收汁",
+    "comparisons": ["tomato-cabbage-soft-eggs", "tomato-garlic-cabbage-eggs"],
+    "recipes": ["garlic-tomato-tofu-eggs", "bento-stir-fried-cabbage", "high-protein-egg-white-stirfry"],
+    "ingredients": ["tomato", "cabbage", "cucumber"]
+  },
+  {
+    "path": "/guides/pan-fried-tofu/",
+    "title": "煎豆腐不黏鍋，什麼時候翻面？",
+    "recipes": ["garlic-tomato-tofu-eggs", "garlic-mushroom-tofu-rice-bowl", "bento-braised-tofu-egg"],
+    "ingredients": ["tofu", "mushroom"]
+  },
+  {
+    "path": "/guides/cabbage-five-meals/",
+    "title": "一顆高麗菜分五餐，從大片菜葉用到菜心",
+    "recipes": ["bento-stir-fried-cabbage", "garlic-beef-cabbage-stirfry", "budget-cabbage-noodle-soup", "clearout-tofu-veggie-soup", "fridge-bottom-soup-noodles"],
+    "ingredients": ["cabbage", "beef", "tofu"]
+  },
+  {
+    "path": "/guides/egg-drop-soup/",
+    "title": "蛋花湯怎麼煮出大片蛋花？",
+    "recipes": ["cabbage-tofu-egg-drop-soup", "instant-miso-egg-soup", "tomato-egg-tofu-light-soup"],
+    "ingredients": ["egg", "tofu", "tomato"]
+  },
+  {
+    "path": "/guides/air-fryer-chicken/",
+    "title": "氣炸雞肉要幾分鐘？雞塊、雞翅和雞胸的翻面時機",
+    "recipes": ["air-fryer-crispy-chicken-bites", "air-fryer-soy-chicken-wings", "airfryer-garlic-chicken-broccoli"],
+    "ingredients": ["chicken-breast", "chicken-wings", "broccoli"]
+  },
+  {
+    "path": "/guides/fried-rice-clumps/",
+    "title": "炒飯結塊怎麼救？先分清飯心硬還是鍋底濕",
+    "recipes": ["budget-simple-egg-fried-rice", "quick-kimchi-fried-rice", "onion-tomato-egg-fried-rice"],
+    "ingredients": ["rice", "kimchi", "egg"]
+  }
+]

@@ -40,7 +40,7 @@
 
 ## Sitemap 分組
 
-- `sitemap-core-recipes.xml`：有證據升級為 core 的食譜；目前為空 URL set。
+- `sitemap-core-recipes.xml`：有證據升級為 core 的食譜。2026-12-12 確認 GSC 回報空 urlset 缺少 url，分組為空時不列入 sitemap-index.xml，有內容時才自動納入。
 - `sitemap-other-zh-recipes.xml`：一般繁中食譜。
 - `sitemap-en-recipes.xml`：一般英文食譜。
 - `sitemap-ja-ko-pilot.xml`：明確核准的日／韓 pilot。

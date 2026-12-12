@@ -16,7 +16,6 @@ category: "ご飯・麺"
 scenarios:
 - 節約料理
 - 夜食
-- 10分でできる料理
 equipment:
 - 鍋
 tags:
@@ -49,7 +48,7 @@ customAdditions:
 - 醤油
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 水蓮
   amount: '120'

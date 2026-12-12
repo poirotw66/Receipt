@@ -1,6 +1,7 @@
 ---
 title: 蒜香薯條
-description: "薯條依包裝方式烹調後，趁熱分兩次拌入蒜味奶油醬。"
+searchTitle: "蒜香薯條｜蒜味奶油醬怎麼薄薄裹勻？"
+description: "250 公克薯條趁熱撒鹽，離火後把一大匙蒜味奶油醬分兩次淋。先拋到每根薄薄沾醬，想吃更濃的蒜味再加第二次。"
 coverImage: /images/recipes/sf-san-francisco-garlic-fries.webp
 servings: 2
 prepTime: 18
@@ -37,7 +38,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
   - name: 薯條
     amount: "250"

@@ -1,8 +1,26 @@
 {
   "slug": "budget-tofu-rice-bowl",
   "title": "省錢豆腐蓋飯",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
+      "severity": "Warning",
+      "description": "檢查器未辨識已列在調味料的白芝麻。",
+      "suggested_fix": "保留白芝麻，改用一大匙醬油兌水，補上防黏、收汁與裝飯時機，移除無依據的價格保證。",
+      "source": "precheck"
+    },
+    {
+      "type": "Proportion_Error",
+      "description": "一份飯用兩大匙醬油，且貼士誤談麵條和下鍋炒飯。",
+      "suggested_fix": "保留白芝麻，改用一大匙醬油兌水，補上防黏、收汁與裝飯時機，移除無依據的價格保證。",
+      "severity": "Warning",
+      "source": "agent"
+    }
+  ],
+  "revision_summary": "保留白芝麻，改用一大匙醬油兌水，補上防黏、收汁與裝飯時機，移除無依據的價格保證。"
 }

@@ -14,7 +14,6 @@ fat: 11
 carbs: 18
 category: "家常菜"
 scenarios:
-- 10分でできる料理
 - 低脂質の料理
 equipment:
 - フライパン
@@ -71,7 +70,7 @@ relatedIngredients:
 - にんにく
 featured: false
 publishedAt: '2026-07-04'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 細切り肉
 - エビ

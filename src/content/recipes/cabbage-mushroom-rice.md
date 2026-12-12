@@ -1,12 +1,13 @@
 ---
 title: 高麗菜菇菇炊飯
 slug: cabbage-mushroom-rice
-description: 高麗菜菇菇炊飯用電鍋完成，適合省錢備餐與一人份平日主食。
+searchTitle: "高麗菜菇菇炊飯｜電鍋煮兩杯米，內鍋水怎麼抓？"
+description: "內鍋水比兩杯米刻度低約四分之一格，確認米都浸到水，再鋪上瀝乾的高麗菜和菇。電鍋跳起後燜 10 分鐘，由底往上翻鬆成三人份。"
 coverImage: /images/recipes/cabbage-mushroom-rice.webp
 servings: 3
 prepTime: 8
-cookTime: 25
-totalTime: 33
+cookTime: 35
+totalTime: 43
 difficulty: 簡單
 calories: 430
 protein: 12
@@ -16,7 +17,6 @@ category: "飯麵"
 scenarios:
 - 省錢料理
 - 便當菜
-- 10 分鐘料理
 - 電鍋料理
 equipment:
 - 電鍋
@@ -34,6 +34,12 @@ ingredients:
   unit: 碗
   isCore: true
 seasonings:
+- name: 內鍋用水
+  amount: 依刻度
+  unit: ''
+- name: 外鍋用水
+  amount: '1'
+  unit: 杯
 - name: 醬油
   amount: '1.5'
   unit: 大匙
@@ -43,34 +49,45 @@ seasonings:
 tags:
 - 電鍋
 - 家常
-intro: 把高麗菜和菇類切好鋪進電鍋，就是很穩的備餐主食。
+intro: 這裡用有外鍋的電鍋，白米和外鍋水都用同一只量米杯。烹調時間估計含加熱 25 分鐘及燜飯 10 分鐘，實際跳起時間依機型而異。
 steps:
 - 白米 2 杯洗淨瀝至米粒表面微乾；高麗菜 1/4 顆切粗絲；菇類 1 碗撕成小朵洗淨。
-- 內鍋放入白米，加水至電鍋「2 杯米」刻度線再少約 1/4 格（高麗菜會出水，水太多飯會軟爛）。
-- 將高麗菜與菇類均勻鋪在米上（不要先拌，避免米粒黏在水面下）。
+- 白米在內鍋鋪平。內鍋用水加到比「2 杯米」刻度低約 1/4 格，預留高麗菜和菇出汁的空間。
+- 確認米都浸在水裡，再將瀝乾的高麗菜與菇類鋪在米上，先別翻拌。
 - 均勻淋上醬油 1.5 大匙。
-- 外鍋加 1 杯水（各品牌略異，第一次可從 1 杯起試），按下開關。
-- 跳起後悶 10 分鐘，再開蓋用飯匙由底部向上翻拌（讓醬油與蔬菜均勻）。
-- 以鹽少許試味；米飯應粒粒分明、高麗菜半透明帶甜，即可分裝 3 份。
+- 外鍋用水約 1 杯，依機型說明調整。放入內鍋，蓋好鍋蓋按下開關。
+- 跳起後燜 10 分鐘，再開蓋用飯匙由底部向上翻拌（讓醬油與蔬菜均勻）。
+- 取鍋中央的飯確認米心熟透，試味後視需要補少許鹽，分裝 3 份。
 tips:
 - 蔬菜會出水，水量要略減，飯才不會太濕。
-- 冷飯或煮好的麵條下鍋前先攤開散熱，能減少結塊並讓醬汁更均勻附著。
-storage: 冷藏可保存 2 天，分裝後冷凍可保存 1 週。
+- 菇類和高麗菜洗完先瀝乾再放進內鍋，避免把洗菜水一起算進炊飯的水量。
+storage: 吃不完的飯立即分裝淺盒，1 小時內冷藏，24 小時內吃完。其餘分份冷凍，食用前只取需要的量，復熱至中心達 74°C。
 substitutions:
 - 洋蔥
 - 紅蘿蔔
 faqs:
+- question: 開蓋發現飯偏濕或米心硬，怎麼補救？
+  answer: 先從鍋底翻鬆一小區試吃。米心熟了但表面濕，就攤鬆散去水氣。米心仍硬且底部乾，先均勻灑 1 大匙熱水，依機型加外鍋水再蒸至熟透。
 - question: 可以加肉嗎？
-  answer: 可以加入切丁雞胸肉，但要確認完全熟透。
+  answer: 可把另外炒熟的肉絲在翻飯時拌入。這份水量和時間只適用菇菜炊飯。
 - question: "可以提前準備嗎？"
-  answer: "可以，煮好的主食與配料分開冷藏，食用前再加熱拌合，口感與風味會比混合後久放更好。"
+  answer: "可以先把菇撕開、菜切絲，分開瀝乾。開煮前把菇菜鋪在米上，等電鍋跳起再燜 10 分鐘，最後從底部翻勻。"
 relatedIngredients:
 - 白米
 - 高麗菜
 - 菇類
+references:
+- label: 米飯冷卻
+  name: 英國食品標準局
+  url: https://www.food.gov.uk/sites/default/files/media/document/sfbb-chinese-05-cooking-04-rice_0.pdf
+  note: 熟飯分裝後儘速冷藏，別留在電鍋中慢慢放涼。
+- label: 中心溫度
+  name: FoodSafety.gov
+  url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  note: 剩菜復熱時，中心溫度至少達 74°C。
 featured: false
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 肉絲
 - 蝦仁

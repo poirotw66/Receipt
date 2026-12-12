@@ -17,7 +17,6 @@ scenarios:
 - 冷蔵庫使い切り
 - 残りご飯料理
 - 一人分の料理
-- 10分でできる料理
 equipment:
 - フライパン
 ingredients:
@@ -70,7 +69,7 @@ relatedIngredients:
 - 青ねぎ
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions: []
 ---
 

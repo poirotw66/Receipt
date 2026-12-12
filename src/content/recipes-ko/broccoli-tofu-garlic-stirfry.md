@@ -14,7 +14,6 @@ fat: 11
 carbs: 18
 category: "집밥"
 scenarios:
-- 10분 요리
 - 다이어트 요리
 equipment:
 - 프라이팬
@@ -71,7 +70,7 @@ relatedIngredients:
 - 마늘
 featured: false
 publishedAt: '2026-07-04'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 고기 채
 - 새우

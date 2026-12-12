@@ -1,6 +1,7 @@
 ---
 title: 韓風辣味魚丸燒
-description: 用魚板丸、洋蔥和甜辣醬汁快炒的家常小菜，適合搭配白飯或作為宵夜。
+searchTitle: "韓風辣味魚丸燒｜韓式魚板丸怎麼煮到醬汁掛得住？"
+description: "150 克魚板丸搭半顆洋蔥，先炒再倒入辣椒醬、醬油、糖、蒜末和水調成的醬汁。中火邊煮邊翻，等中心燙熱、醬汁包住魚丸再撒蔥。"
 coverImage: /images/recipes/dh-korean-style-bbq-fish-ball.webp
 servings: 2
 prepTime: 12
@@ -47,7 +48,7 @@ faqs:
   answer: 加入 1 大匙水拌開，再短暫加熱。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-12"
 ingredients:
 - name: 韓式魚板丸
   amount: '150'

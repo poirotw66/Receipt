@@ -245,6 +245,7 @@ textarea {
 }
 
 .recipe-card {
+  position: relative;
   overflow: hidden;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -319,7 +320,20 @@ textarea {
 }
 
 .recipe-image--large {
-  min-height: 280px;
+  aspect-ratio: auto;
+}
+
+.recipe-image--large img { height: auto; object-fit: contain; }
+.recipe-card .recipe-image img { transition: transform .35s ease; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .recipe-card__link:hover .recipe-image img { transform: scale(1.035); }
+}
+.recipe-card__link h3 { margin-block: 0 .5rem; line-height: 1.4; }
+.recipe-card__link .recipe-card__lede {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
 }
 
 .card-body {
@@ -657,43 +671,6 @@ textarea {
   background:
     linear-gradient(180deg, rgba(255, 246, 218, 0.9), rgba(255, 255, 255, 0.96)),
     var(--porcelain);
-}
-
-.ad-slot__meta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-3);
-  margin-bottom: var(--space-3);
-}
-
-.ad-slot__badge {
-  display: inline-flex;
-  align-items: center;
-  min-height: 28px;
-  padding: 0 var(--space-3);
-  border: 1px solid var(--bran-line);
-  border-radius: 999px;
-  background: var(--porcelain);
-  color: var(--mushroom);
-  font-size: 0.78rem;
-  text-transform: uppercase;
-}
-
-.ad-slot__placeholder {
-  display: grid;
-  gap: var(--space-2);
-  min-height: 180px;
-  padding: var(--space-4);
-  border: 1px dashed var(--caramel-line);
-  border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, 0.8);
-  align-content: center;
-}
-
-.ad-slot__placeholder p {
-  margin: 0;
-  color: var(--mushroom);
 }
 
 .ad-slot__unit {
@@ -1284,7 +1261,7 @@ body.nav-open {
   }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 900px) {
   .site-nav__links .site-nav__link {
     width: 100%;
     justify-content: flex-start;
@@ -1348,7 +1325,7 @@ body.nav-open {
   }
 }
 
-@media (min-width: 721px) {
+@media (min-width: 901px) {
   .nav-toggle {
     display: none;
   }
@@ -1520,7 +1497,7 @@ body.nav-open {
   }
 }
 
-@media (min-width: 721px) and (max-width: 960px) {
+@media (min-width: 901px) and (max-width: 960px) {
   .site-nav__links .site-nav__link {
     font-size: 0.85rem;
     padding: var(--space-1) var(--space-2);

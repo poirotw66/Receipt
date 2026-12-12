@@ -1,6 +1,7 @@
 ---
 title: BBQ 香辣烤半雞拼盤
-description: 約 800 公克半雞煎香後烤熟，搭配薯角與玉米；以溫度計確認雞胸與雞腿最厚處達 74°C。
+searchTitle: "BBQ 香辣烤半雞拼盤｜雞肉與薯角分盤烤，辣醬何時刷？"
+description: "半雞兩面先煎上色，皮朝上入爐，薯角另鋪一盤。烤約 25 分鐘後開始量雞胸和雞腿，兩處都達 74°C 才取出刷醬，靜置 5 分鐘再上桌。"
 coverImage: /images/recipes/sf-bbq-roasted-half-chicken.webp
 servings: 2
 prepTime: 15
@@ -47,7 +48,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-09-29
+updatedAt: "2026-12-12"
 references:
   - label: 配方參考
     name: "Chargrilled Buffalo-Style Chicken & Corn — HelloFresh Australia"

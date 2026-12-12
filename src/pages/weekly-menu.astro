@@ -1,0 +1,101 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { budgets, defaults, partySizes, timeLimits, toMeal, weekdays } from "../lib/weekly-menu.js";
+import "../styles/weekly-menu.css";
+
+const catalog = (await getCollection("recipes")).map(toMeal)
+  .sort((a, b) => a.minutes - b.minutes || a.title.localeCompare(b.title, "zh-TW"));
+const example = [
+  "garlic-tomato-tofu-eggs", "scallion-chicken-rice-bowl", "ten-minute-udon-soup",
+  "solo-ginger-pork-rice", "garlic-mushroom-tofu-rice-bowl", "beef-broccoli-stirfry", "tomato-garlic-pasta"
+].map(slug => catalog.find(item => item.slug === slug)!);
+---
+<BaseLayout title="一週晚餐菜單產生器與購物清單"
+  description="設定用餐人數、每週預算和料理時間，配出七天晚餐。可換菜、指定食譜，並按人數合併食材與調味料，帶著清單去買菜。"
+  canonicalPath="/weekly-menu/" alternateLocales={["zh-TW"]}>
+  <div class="container weekly">
+    <p class="eyebrow">Bloom Kitchen ・ 一週備餐</p>
+    <h1>一週晚餐菜單</h1>
+    <p>每天先選一道菜，主食和配菜可以另外搭。下方的<a href="#shopping">購物清單</a>會跟著人數和菜色更新。</p>
+    <noscript>以下是兩人份示範菜單。請啟用 JavaScript 以換菜、換算份量和使用購物清單。</noscript>
+    <section id="incoming" class="note-row" hidden>
+      <strong id="incoming-title"></strong>
+      <label>排到哪天？ <select id="target-day"></select></label>
+      <button type="button" class="button primary" id="place-recipe">替換當天料理</button>
+      <button type="button" class="button" id="dismiss-recipe">取消</button>
+    </section>
+    <div class="settings" hidden>
+      <label>用餐人數
+        <select id="party-size">{partySizes.map(n => <option selected={n === defaults.people} value={n}>{n} 人</option>)}</select>
+      </label>
+      <label>每人一週預算
+        <select id="week-budget">{budgets.map(n => <option selected={n === defaults.budget} value={n}>{n ? n + " 元" : "不限"}</option>)}</select>
+      </label>
+      <label>每道料理時間
+        <select id="minutes">{timeLimits.map(n => <option selected={n === defaults.minutes} value={n}>{n ? n + " 分鐘內" : "不限"}</option>)}</select>
+      </label>
+      <button class="button primary" id="generate" type="button">重排七天</button>
+    </div>
+    <p id="notice" role="status"></p>
+    <p id="storage"></p>
+    <div class="week-columns">
+      <section>
+        <div class="heading-row"><h2>七天吃什麼</h2><strong id="cost"></strong></div>
+        <p id="caution" role="status"></p>
+        <ol class="days">
+          {example.map((meal, i) => (
+            <li data-slug={meal.slug}>
+              <span class="day">{weekdays[i]}</span>
+              <a href={`/recipes/${meal.slug}/`}>
+                <img src={meal.image} alt="" width="80" height="64" loading="lazy" />
+                <span><strong>{meal.title}</strong>
+                  <small>{meal.minutes} 分鐘 · {meal.equipment} · 每人約 {meal.cost} 元</small>
+                </span>
+              </a>
+              <div class="actions" hidden>
+                <button type="button" data-swap aria-label={weekdays[i] + "換一道"}>換一道</button>
+                <button type="button" data-pick aria-label={weekdays[i] + "自己選"}>自己選</button>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <details>
+          <summary>預算與時間怎麼算？</summary>
+          <p>以主食材類別設定每人每道的試算額度。蔬菜、蛋豆或麵飯以 40 元估，雞豬肉等 60 元，雞腿、魚類或起司等 80 元，牛肉、蝦或鮭魚等 120 元。混搭時取較高一級。</p>
+          <p>這些是規劃用的假設金額，沒有即時比價，也未另計調味料和整包購買的差額。時間採原食譜的備料加烹調時間，增加份量或分鍋做會更久。</p>
+          <p>重排七天或換一道時會套用預算與時間。自己選可指定任何食譜，超出設定會在菜單上方提醒。</p>
+        </details>
+        <p><a href="/tools/fridge-recipe/">先看看冰箱裡的食材能煮什麼</a></p>
+      </section>
+      <section id="shopping" hidden>
+        <div class="heading-row"><h2>購物清單</h2><strong id="progress"></strong></div>
+        <p id="quantities"></p>
+        <div class="copy-row">
+          <button type="button" class="button primary" id="copy">複製待買清單</button>
+          <button type="button" class="button" id="uncheck">取消所有勾選</button>
+        </div>
+        <p id="copy-status" role="status"></p>
+        <textarea id="manual-copy" rows="6" aria-label="手動複製待買清單" readonly hidden></textarea>
+        <h3>食材</h3>
+        <div id="food"></div>
+        <h3>調味與備品</h3>
+        <div id="pantry"></div>
+      </section>
+    </div>
+    <dialog id="picker" aria-labelledby="pick-title">
+      <div class="heading-row">
+        <h2 id="pick-title">自己選</h2>
+        <button type="button" id="close-picker" class="button">關閉</button>
+      </div>
+      <input type="search" id="meal-search" aria-label="搜尋菜名或食材" placeholder="搜尋菜名或食材，例如豆腐" autofocus />
+      <p>依時間排序，也能選超出設定的料理。</p>
+      <div id="results"></div>
+    </dialog>
+    <script type="application/json" id="weekly-data" is:inline set:html={JSON.stringify(catalog).replace(/</g, "\\u003c")} />
+  </div>
+</BaseLayout>
+<script>
+  import { startWeeklyMenu } from "../lib/weekly-menu-client";
+  startWeeklyMenu();
+</script>

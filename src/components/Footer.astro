@@ -64,6 +64,7 @@ const languageLinks = (Astro.props.alternateLocales ?? [...locales])
     }
     <nav class="footer-links" aria-label="頁尾連結">
       <a href={localePath(locale, "/about")}>{t(locale, "footer.about")}</a>
+      {locale === "zh-TW" && <a href="/editorial/">編輯原則與勘誤</a>}
       <a href={localePath(locale, "/contact")}>{t(locale, "footer.contact")}</a>
       <a href={localePath(locale, "/privacy-policy")}>{t(locale, "footer.privacy")}</a>
       <a href={localePath(locale, "/terms")}>{t(locale, "footer.terms")}</a>

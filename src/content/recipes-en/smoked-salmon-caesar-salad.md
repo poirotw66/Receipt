@@ -15,7 +15,6 @@ carbs: 10
 category: "Home cooking"
 scenarios:
 - Cooking for one
-- 10-minute meals
 equipment:
 - Small bowl
 tags:
@@ -73,7 +72,7 @@ steps:
 storage: Toss and eat; fish overnight loses appeal.
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ---
 
 Great for summer lunches when you do not want the stove on.

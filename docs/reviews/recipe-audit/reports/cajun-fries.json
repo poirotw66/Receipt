@@ -1,8 +1,18 @@
 {
   "slug": "cajun-fries",
   "title": "肯瓊香辣薯條",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Format_Inconsistency",
+      "severity": "Warning",
+      "description": "設備列平底鍋或氣炸鍋，主步驟是兩次油炸，氣炸提示沒有交代哪些步驟要換掉。",
+      "suggested_fix": "把兩種路線分開，明列氣炸版用油和香料加入時機。",
+      "source": "agent"
+    }
+  ],
+  "revision_note": "改用厚底深鍋，兩次油炸均分批。補上薯心檢查和氣炸分批時間。"
 }

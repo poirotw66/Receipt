@@ -40,6 +40,7 @@ export function defineRecipeSchema(
     .object({
       ...(withRecipeId ? { recipeId: z.string().min(1) } : {}),
       title: z.string().min(1),
+      searchTitle: z.string().trim().min(1).optional(),
       description: z.string().min(1),
       coverImage: z.string().min(1),
       servings: z.number().int().positive(),

@@ -36,6 +36,13 @@
 | 018 | 多語食譜內容與試點批次 | content/i18n | ✔️ | prd-006 | 002, 008, 014, 017 | **161×3 全量譯文**完成。 |
 | 019 | 冰箱剩料工具多語 | tools/i18n | ✔️ | prd-006 | 006, 017 | slug 比對、他語工具頁與結果卡。 |
 | 020 | 索引率提升 — 內容深度與內鏈 | seo/growth | 📝 | prd-004 | 004, 009, 017, 014-growth | GSC「已檢索未索引」治理；食材/情境 intro、內链、deploy/GSC 營運。 |
+| 021 | 小鍋快炒指南與備料換算 | seo/content | ✅ | prd-007 | 020 | [試點規格](021-kitchen-guides/spec.md)，2026-12-12 已上線，[追蹤收錄](021-kitchen-guides/search-baseline.md)。 |
+| 022 | 編輯透明度、冰箱與一週採買 | content/tools | ✔️ | prd-007 | 021 | [整合規格與驗收](022-weekly-kitchen/spec.md) |
+| 023 | 食譜搜尋摘要、料理指南與手機首頁 | seo/content | ✅ | prd-007 | 021, 022 | [範圍與追蹤](023-recipe-discovery/spec.md) |
+| 024 | 繁中食譜搜尋內容與備料換算 | seo/tools | ✔️ | prd-007 | 023 | [內容及換算驗收](024-portions/spec.md) |
+| 025 | 料理補救與計時模式 | content/tools | ✔️ | prd-007 | 024 | [料理模式驗收](025-cooking-mode/spec.md) |
+| 026 | 我的食譜與料理圖片 | ux/tools | ✔️ | prd-007 | 025 | [收藏、最近瀏覽與圖片驗收](026-recipe-library/spec.md) |
+| 027 | 小廚房試做計畫與個人化推薦 | content/tools | 試做待執行 | prd-007 | 026 | [試做流程與推薦驗收](027-kitchen-trials/spec.md) |
 
 ## Suggested Order
 
@@ -59,6 +66,12 @@
 18. `spec-018` 試點結案；**Batch 02 多語內容進行中**
 19. `spec-019` 冰箱工具多語 — **✔️ done**
 20. `spec-020` 索引率提升（內容深度與內链）— **📝 draft**；Phase 0 程式已合併，Phase 1～5 見 `docs/specs/020-indexing-content-depth/spec.md`
+21. `spec-021` 小鍋快炒試點，見 [PRD-007](../prds/prd-007.md)。
+22. `spec-022` 編輯原則與一週採買，見[整合規格](022-weekly-kitchen/spec.md)。
+23. `spec-023` 食譜搜尋與站內導覽，見[範圍與追蹤](023-recipe-discovery/spec.md)。
+24. `spec-024` 全站繁中搜尋內容與人份換算，見[驗收規格](024-portions/spec.md)。
+25. `spec-025` 料理補救與計時模式，見[驗收規格](025-cooking-mode/spec.md)。
+26. `spec-026` 我的食譜與料理圖片，見[驗收規格](026-recipe-library/spec.md)。
 
 ## PRD-006 Close Note
 

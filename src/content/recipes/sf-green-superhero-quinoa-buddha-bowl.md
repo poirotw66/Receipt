@@ -1,6 +1,7 @@
 ---
 title: 綠蔬藜麥蔬食碗
-description: 以藜麥、花椰菜、鷹嘴豆與酪梨組成的一人份蔬食碗，搭配檸檬油醋。
+searchTitle: "綠蔬藜麥蔬食碗｜怎麼看藜麥煮熟了沒？"
+description: "藜麥小火煮約 15 分鐘，看到白色胚芽展開、顆粒變淺，關火再燜 5 分鐘。用叉子撥鬆鋪底，搭配烤花椰菜、鷹嘴豆和酪梨。"
 coverImage: /images/recipes/sf-green-superhero-quinoa-buddha-bowl.webp
 servings: 1
 prepTime: 10
@@ -60,7 +61,7 @@ faqs:
     answer: 水分應已吸收，顆粒顏色轉淺，白色胚芽從圓環展開成捲曲細線；試吃時中心柔軟但仍有輕微咬感。若水已收乾但中心仍硬，補少量水並加蓋以小火續煮。
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-10-02
+updatedAt: 2026-12-12
 ingredients:
   - name: 藜麥
     amount: "60"

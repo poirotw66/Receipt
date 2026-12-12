@@ -15,7 +15,6 @@ carbs: 56
 category: "밥·면"
 scenarios:
 - 알뜰 요리
-- 10분 요리
 equipment:
 - 냄비
 - 프라이팬
@@ -67,7 +66,7 @@ faqs:
   answer: "가능합니다. 밥이나 면과 속재료를 따로 냉장한 뒤 먹기 직전에 데워 섞으면 식감이 좋습니다."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 버터 마늘 라면 볶음은 값싸고 빠른 자취방 야식 구원 요리입니다.

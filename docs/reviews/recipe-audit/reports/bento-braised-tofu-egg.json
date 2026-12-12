@@ -1,8 +1,18 @@
 {
   "slug": "bento-braised-tofu-egg",
   "title": "便當滷蛋豆腐",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Logic_Error",
+      "severity": "Warning",
+      "description": "前言說滷汁可重複使用，但步驟沒有交代如何處理剩汁。",
+      "suggested_fix": "移除重複使用的概括建議，並補上豆腐每盒淨重。",
+      "source": "agent"
+    }
+  ],
+  "revision_note": "分開煮蛋水與滷汁用水，確認蛋黃凝固，改用小鍋加熱切半的蛋。"
 }

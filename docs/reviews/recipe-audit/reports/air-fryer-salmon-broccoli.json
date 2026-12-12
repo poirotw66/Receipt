@@ -1,8 +1,26 @@
 {
   "slug": "air-fryer-salmon-broccoli",
   "title": "氣炸鮭魚青花菜",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
+      "severity": "Warning",
+      "description": "起鍋撒黑胡椒，選配表卻沒列。",
+      "suggested_fix": "補黑胡椒選配，將預熱計入 23 分鐘，用最厚處中心 63°C 判斷，分開處理先熟的魚與菜。",
+      "source": "precheck"
+    },
+    {
+      "type": "Safety_Risk",
+      "description": "用肉汁顏色和筷子穿透判斷熟度，描述寫 25 分鐘但時間欄寫 20 分鐘。",
+      "suggested_fix": "補黑胡椒選配，將預熱計入 23 分鐘，用最厚處中心 63°C 判斷，分開處理先熟的魚與菜。",
+      "severity": "Warning",
+      "source": "agent"
+    }
+  ],
+  "revision_summary": "補黑胡椒選配，將預熱計入 23 分鐘，用最厚處中心 63°C 判斷，分開處理先熟的魚與菜。"
 }

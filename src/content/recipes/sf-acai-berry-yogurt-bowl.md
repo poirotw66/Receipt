@@ -1,6 +1,7 @@
 ---
 title: 巴西莓果優格碗
-description: 以巴西莓、無糖優格、新鮮莓果與香蕉組成的冷食優格碗，穀物與堅果最後加入以保留酥脆。
+searchTitle: "巴西莓果優格碗｜香蕉一半打泥、一半切片的比例"
+description: "100 公克即食巴西莓泥加 120 公克無糖優格。香蕉 60 公克取一半打進碗底，另一半和莓果鋪在表面，最後才撒穀麥片與堅果。"
 coverImage: /images/recipes/sf-acai-berry-yogurt-bowl.webp
 servings: 1
 prepTime: 15
@@ -51,7 +52,7 @@ faqs:
   answer: 可以先打好莓果優格底並冷藏，穀物與堅果請上桌前再加。
 featured: false
 publishedAt: '2026-06-09'
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 巴西莓泥（即食）
   amount: '100'

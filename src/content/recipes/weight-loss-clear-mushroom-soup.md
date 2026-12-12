@@ -1,12 +1,13 @@
 ---
-title: "減脂菇類清湯"
-description: "多種菇類煮成清湯，低卡高纖，減脂期暖胃又不負擔。"
+title: 減脂菇類清湯
+searchTitle: "減脂菇類清湯｜200 公克菇怎麼煮出鮮味？"
+description: "菇類切成半公分薄片，配 700 毫升水，和蔥白一起下鍋。煮滾後半蓋鍋蓋，小火煮 8 到 10 分鐘，最後用少許鹽、白胡椒和蔥花調味。"
 coverImage: /images/recipes/weight-loss-clear-mushroom-soup.webp
 servings: 1
 prepTime: 8
 cookTime: 12
 totalTime: 20
-difficulty: "簡單"
+difficulty: 簡單
 calories: 80
 protein: 6
 fat: 2
@@ -22,48 +23,47 @@ tags:
 - 減脂
 - 湯品
 tips:
-- 可加豆腐或雞胸絲增加蛋白質。
-- 湯品最後再調鹽，因為水分收濃後鹹度會上升，較容易掌握味道。
+- 蔥白和蔥綠分開。蔥白先跟菇片煮出甜味，蔥綠留到關火後才撒，香氣比較清楚。
 substitutions: []
 relatedIngredients:
 - 菇類
 customAdditions: []
 ingredients:
-- name: "菇類"
+- name: 菇類
   amount: "200"
-  unit: "公克"
+  unit: 公克
   isCore: true
 seasonings:
-- name: "水"
+- name: 水
   amount: "700"
-  unit: "毫升"
-- name: "鹽"
-  amount: "少許"
+  unit: 毫升
+- name: 鹽
+  amount: 少許
   unit: ""
-- name: "白胡椒"
-  amount: "少許"
+- name: 白胡椒
+  amount: 少許
   unit: ""
-- name: "青蔥"
+- name: 青蔥
   amount: "1"
-  unit: "根"
-intro: "菇類本身鮮甜，湯底不必加太多調味；清湯配主菜或直接當輕食。"
+  unit: 根
+intro: 菇類本身鮮甜，湯底不必加太多調味；清湯配主菜或直接當輕食。
 steps:
 - 菇類 200 公克以流水輕洗表面，勿久泡以免吸太多水。
 - 切去菇蒂粗硬部分；依厚度切約 0.5 公分薄片，瀝乾放在盤中備用。
 - 青蔥 1 根洗淨，蔥白切細段、蔥綠切蔥花，分開備用。
 - 湯鍋倒入水 700 毫升，大火煮至鍋邊開始冒泡即轉中火。
-- 下菇片，煮滾後轉小火，蓋鍋或不蓋皆可，慢煮 8～10 分鐘至菇類軟化釋出鮮味。
+- 放入蔥白和菇片，重新煮滾後轉小火，半蓋鍋蓋慢煮 8 至 10 分鐘，至菇片完全熟透、湯裡有菇香。
 - 開鍋以 鹽 少許 與 白胡椒 少許 調味試嚐；鹹味宜清淡，留菇類本味。
 - 關火後撒蔥花，輕拌即可起鍋熱食。
-storage: "冷藏 2 天；再加熱勿煮滾太久。"
+storage: 2 小時內分裝淺盒冷藏，室溫超過 32°C 時縮至 1 小時。隔天內吃完，復熱時整鍋煮滾，確認配料中心達 74°C。
 faqs:
-- question: "只有一種菇可以嗎？"
-  answer: "完全可以，任何菇類都適合這個作法。"
-- question: "湯品可以隔夜嗎？"
-  answer: "可以，放涼後盡快密封冷藏，隔天充分加熱；葉菜類建議食用前再加入。"
+- question: 只有一種菇可以嗎？
+  answer: 完全可以，任何菇類都適合這個作法。
+- question: 只用清水煮，怎麼知道菇味已經出來了？
+  answer: 先嚐一小匙還沒加鹽的湯。菇片已軟、湯裡有淡淡菇香就可以調味。若還像白水，開蓋小火略收，再試一次。
 featured: false
-publishedAt: "2026-06-03"
-updatedAt: "2026-07-30"
+publishedAt: 2026-06-03
+updatedAt: 2026-12-12
 ---
 
 減脂菇類清湯是晚間想輕食時最簡單的選擇。

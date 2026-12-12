@@ -1,7 +1,8 @@
 ---
 title: 麻油洋蔥雞胸拌飯
 slug: sesame-onion-chicken-rice-bowl
-description: 用洋蔥炒出甜味後拌入雞胸肉與麻油香，搭白飯就是一碗有飽足感的平日晚餐。
+searchTitle: "麻油洋蔥雞胸拌飯｜麻油先炒還是關火再放？"
+description: "洋蔥半顆先用橄欖油炒到邊緣微焦，推到鍋邊，鋪入半公分寬的雞胸肉條。雞肉炒熟、醬油收汁後才關火拌一小匙麻油。"
 coverImage: /images/recipes/sesame-onion-chicken-rice-bowl.webp
 servings: 1
 prepTime: 8
@@ -53,7 +54,7 @@ steps:
 - 雞胸條以 醬油 0.75小匙 抓醃，靜置 5～10 分鐘（剩餘 醬油 0.75小匙 留炒製用）。
 - 平底鍋中火熱 橄欖油 1 大匙，洋蔥下鍋炒 2～3 分鐘至透明、邊緣微焦糖色。
 - 洋蔥推到鍋邊，雞胸條單層鋪入，靜置 1 分鐘後翻炒 2 分鐘至變白。
-- 轉大火續炒 1～2 分鐘，中心無粉紅生肉即熟透；淋入剩餘 醬油 0.75小匙 快炒收汁。
+- 轉大火續炒 1～2 分鐘，以食物溫度計確認最厚雞肉中心達 74°C；淋入剩餘 醬油 0.75小匙 快炒收汁。
 - 關火後拌入 麻油 1小匙 增香，分裝於白飯上即可。
 tips:
 - 麻油建議最後下，香味會更乾淨。
@@ -73,7 +74,7 @@ relatedIngredients:
 - 白飯
 featured: false
 publishedAt: '2026-06-13'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 杏鮑菇
 - 玉米筍

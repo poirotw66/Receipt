@@ -15,7 +15,6 @@ carbs: 56
 category: "밥·면"
 scenarios:
 - 1인 요리
-- 10분 요리
 equipment:
 - 냄비
 - 프라이팬
@@ -69,7 +68,7 @@ faqs:
   answer: "가능합니다. 밥이나 면과 속재료를 따로 냉장한 뒤 먹기 직전에 데워 섞으면 식감이 좋습니다."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 달걀 파유면은 파기름 비빔면을 한 단계 업그레이드한 1인분 메뉴입니다.

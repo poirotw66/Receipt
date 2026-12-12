@@ -1,6 +1,7 @@
 ---
 title: 雙層起司牛肉堡
-description: 兩片牛絞肉肉餅夾入起司與蔬菜；每片肉餅中心需達 71°C。
+searchTitle: "雙層起司牛肉堡｜每層肉餅要用多少牛絞肉？"
+description: "牛絞肉分成每份約 90 公克，保持鬆散。底面煎出焦香再翻面，各放一片起司，兩片肉餅都確認熟透後再和酸黃瓜、生菜疊進麵包。"
 coverImage: /images/recipes/sf-signature-double-stack-burger.webp
 servings: 1
 prepTime: 15
@@ -42,7 +43,7 @@ faqs:
 
 featured: false
 publishedAt: 2026-06-09
-updatedAt: 2026-10-02
+updatedAt: 2026-12-12
 references:
   - label: 配方參考
     name: "Smash Burger Alfresco — Bon Appétit"

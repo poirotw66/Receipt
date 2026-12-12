@@ -15,7 +15,6 @@ carbs: 8
 category: "Soup"
 scenarios:
 - Cooking for one
-- 10-minute meals
 equipment:
 - Small saucepan
 tags:
@@ -64,7 +63,7 @@ faqs:
   answer: "Yes. Cool it promptly, refrigerate it sealed, and reheat thoroughly the next day; add leafy greens just before serving."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 A renter-kitchen classic when you want hot soup fast.

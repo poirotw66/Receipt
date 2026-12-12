@@ -1,6 +1,7 @@
 ---
 title: 泡菜香菇嫩豆腐煲
-description: 泡菜、香菇與嫩豆腐煮成的韓式湯鍋，加入全熟雞蛋，份量為 2 人。
+searchTitle: "泡菜香菇嫩豆腐煲｜先煮泡菜香菇，豆腐最後怎麼放？"
+description: "泡菜切約 3 公分段，和鮮香菇片一起放進滾湯，蓋鍋煮 5 至 8 分鐘。菇片軟了就轉小火，大匙舀入嫩豆腐，沿鍋邊輕推讓湯汁流過豆腐。"
 coverImage: /images/recipes/dh-kimchi-mushroom-soondubu.webp
 servings: 2
 prepTime: 20
@@ -47,7 +48,7 @@ faqs:
     answer: 依食物溫度計確認中心達 71°C，且蛋白與蛋黃完全凝固後再食用。
 featured: false
 publishedAt: 2026-06-03
-updatedAt: 2026-09-29
+updatedAt: "2026-12-12"
 ingredients:
   - name: 嫩豆腐
     amount: "1"

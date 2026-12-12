@@ -16,7 +16,6 @@ category: "Home cooking"
 scenarios:
 - Use up the fridge
 - Cooking for one
-- 10-minute meals
 equipment:
 - Skillet
 tags:
@@ -76,7 +75,7 @@ faqs:
   answer: "Drain them well and cook in batches so the pan stays hot instead of turning the vegetables soft and watery."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-12"
 ---
 
 Handy when you want a fresh-tasting main dish in a small kitchen, fast.

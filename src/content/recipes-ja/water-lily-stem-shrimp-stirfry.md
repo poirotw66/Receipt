@@ -15,7 +15,6 @@ carbs: 9
 category: "メイン"
 scenarios:
 - 高タンパク料理
-- 10分でできる料理
 - 低脂質の料理
 equipment:
 - フライパン
@@ -46,7 +45,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 ingredients:
 - name: 水蓮
   amount: '180'

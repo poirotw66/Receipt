@@ -1,6 +1,7 @@
 ---
 title: 美式起司蛋糕
-description: 以奶油乳酪、雞蛋與鮮奶油製作的烤起司蛋糕，需冷藏定型後切片。
+searchTitle: "美式起司蛋糕｜6吋Oreo餅底，水浴烘烤與冷藏時間"
+description: "餅乾碎拌入 50 克融化奶油，壓入模底冷藏。乳酪糊用中低速攪拌，160°C 水浴烤約 45 到 55 分鐘後開始檢查中心，烤好冷藏至少 4 小時再切。"
 coverImage: /images/recipes/sf-american-cheesecake.webp
 servings: 8
 prepTime: 30
@@ -54,7 +55,7 @@ faqs:
     answer: "將金屬刀浸泡熱水加溫，擦乾水氣後一刀切到底，每切一刀都要擦淨刀面並重新溫刀，切面光潔如店售。"
 featured: false
 publishedAt: '2026-06-09'
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-12"
 ingredients:
 - name: Oreo 餅乾
   amount: '150'

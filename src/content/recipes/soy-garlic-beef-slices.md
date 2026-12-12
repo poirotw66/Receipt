@@ -1,7 +1,8 @@
 ---
 title: 醬蒜牛肉片
 slug: soy-garlic-beef-slices
-description: 薄牛肉片與醬蒜快煎，香氣濃郁，適合當主菜配飯或便當。
+searchTitle: "醬蒜牛肉片｜醬汁分兩份，快炒不久煮"
+description: "牛肉 150 公克逆紋切成約 3 毫米薄片，取一半醬汁抓醃 5 分鐘。先炒肉盛出，再把另一半醬汁煮到起泡微稠，牛肉回鍋裹醬炒熟。"
 coverImage: /images/recipes/soy-garlic-beef-slices.webp
 servings: 1
 prepTime: 8
@@ -68,7 +69,7 @@ relatedIngredients:
 - 蒜頭
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-12"
 customAdditions:
 - 青蔥
 - 辣椒

@@ -31,6 +31,14 @@ const bloss0mLineStart = bloss0mPrimary.beforeBloss0m.replace("{brandName}", bra
   <p>{content.missionBody}</p>
 </section>
 
+{locale === "zh-TW" && (
+  <section id="author">
+    <h2>食譜作者與編輯責任</h2>
+    <p>Bloom Kitchen 是 Bloss0m 經營的料理網站。本站以 Bloom Kitchen 署名，負責整理食譜、維護料理工具和回覆勘誤。我們從台灣小廚房常有的問題選題，例如半顆高麗菜如何分餐、平底鍋太小怎麼分批炒。</p>
+    <p>食譜草稿使用 AI 生成，圖片用於示意。<a href="/editorial/">了解編輯流程、試做標準和更正紀錄</a>。</p>
+  </section>
+)}
+
 <section>
   <h2>{content.audienceHeading}</h2>
   <ul class="article-list">

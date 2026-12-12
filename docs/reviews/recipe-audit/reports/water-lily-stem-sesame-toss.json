@@ -1,8 +1,21 @@
 {
   "slug": "water-lily-stem-sesame-toss",
   "title": "麻油拌水蓮",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-12",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 90,
+  "issues": [],
+  "initial_issues": [
+    {
+      "type": "Ingredient_Mismatch",
+      "code": "step_mentions_unknown",
+      "severity": "Warning",
+      "description": "清單已有白芝麻，預檢誤報缺少調味。",
+      "suggested_fix": "更新食材別名比對並核對用量。",
+      "source": "precheck"
+    }
+  ],
+  "revision_summary": "統一汆燙時間和鹽的用途，移除快炒提示，補上粗細梗處理及瀝水方法。",
+  "scope": "繁中食譜文字校閱，未試做。",
+  "zh_tw_review": "註明預備熱水，冷水煮滾另計。"
 }
