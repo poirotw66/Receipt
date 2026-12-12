@@ -1,3 +1,4 @@
+import { track } from "./engagement";
 import { defaults, planWeek, restoreWeek, shoppingList, swapChoices, toMeal, weekdays, weeklyCost } from "./weekly-menu.js";
 
 type Meal = ReturnType<typeof toMeal>;
@@ -191,6 +192,7 @@ export function startWeeklyMenu() {
       return;
     }
     week = next;
+    track("menu_generate");
     render("已安排七道不同的料理。");
   };
   get("#uncheck").onclick = () => {
@@ -202,6 +204,7 @@ export function startWeeklyMenu() {
     const text = "一週晚餐待買清單（" + limits.people + " 人份）\n" + lines.join("\n");
     try {
       await navigator.clipboard.writeText(text);
+      track("shopping_copy");
       copyStatus.textContent = "已複製 " + lines.length + " 項待買食材。";
     } catch {
       copyStatus.textContent = "請手動複製下方文字。";

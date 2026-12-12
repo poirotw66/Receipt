@@ -1,5 +1,6 @@
 ---
 import AdSlot from "./AdSlot.astro";
+import { adsenseReady } from "../lib/site";
 import Breadcrumb from "./Breadcrumb.astro";
 import JsonLd from "./JsonLd.astro";
 import RecipeCard from "./RecipeCard.astro";
@@ -155,9 +156,9 @@ const resultCountAll = content.resultCountAll.replace("{count}", String(recipes.
             ))}
           </div>
 
-          <section class="section section-compact">
-            <AdSlot slot="1000000001" label={content.adLabel} minHeight={220} />
-          </section>
+          {adsenseReady && <section class="section section-compact">
+            <AdSlot slot="list" label={content.adLabel} minHeight={220} />
+          </section>}
 
           <div class="section-links">
             <a class="button" href={ingredientsPath}>

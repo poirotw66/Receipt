@@ -43,6 +43,7 @@
 | 025 | 料理補救與計時模式 | content/tools | ✔️ | prd-007 | 024 | [料理模式驗收](025-cooking-mode/spec.md) |
 | 026 | 我的食譜與料理圖片 | ux/tools | ✔️ | prd-007 | 025 | [收藏、最近瀏覽與圖片驗收](026-recipe-library/spec.md) |
 | 027 | 小廚房試做計畫與個人化推薦 | content/tools | 試做待執行 | prd-007 | 026 | [試做流程與推薦驗收](027-kitchen-trials/spec.md) |
+| 028 | 營運追蹤、試做原照與分享圖卡 | ops/tools | 廣告關閉，待實測 | prd-007 | 027 | [營運流程](028-growth/spec.md) |
 
 ## Suggested Order
 

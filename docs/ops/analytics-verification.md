@@ -13,6 +13,13 @@
 
 | 事件 | 觸發時機 | 主要參數 |
 | --- | --- | --- |
+| `recipe_save`、`recipe_unsave`、`library_open` | 切換收藏或打開我的食譜 | 收藏事件附 recipe_slug、placement |
+| `suggestions_view`、`suggestion_click` | 推薦區首次可見、點擊料理 | 點擊附 recipe_slug、quick_only |
+| `suggestions_more`、`suggestions_filter` | 換一批、切換時間限制 | 篩選附 quick_only |
+| `cook_open`、`timer_start`、`cook_complete` | 開啟料理模式、啟動有效計時、模式內首次全數勾選 | recipe_slug |
+| `menu_generate`、`shopping_copy` | 手動重排成功、清單複製成功 | 不附清單 |
+| `trial_open`、`trial_download`、`trial_pack` | 展開表單、觸發文字或 ZIP 下載 | recipe_slug |
+| `social_card_download`、`social_caption_copy` | 觸發 PNG 下載、複製文案成功 | recipe_slug，圖卡另附 card_format |
 | `guide_recipe_click` | 指南連到繁中食譜 | `guide_slug`, `recipe_slug` |
 | `guide_fridge_click` | 指南連到冰箱工具 | `guide_slug` |
 | `fridge_results_view` | 有推薦卡的結果區首次進入可視範圍，含預填食材的入口，每次載入至多一次 | `result_count` |
@@ -23,6 +30,8 @@
 | `outbound_link_click` | 點擊站外連結 | `link_domain`, `link_url` |
 
 冰箱工具只記錄數量，不把使用者輸入的食材文字送進 GA4，以避免高基數維度與不必要的原始輸入收集。
+
+下載事件只表示瀏覽器觸發下載。要確認 GA4 入庫，請在[即時報表](https://analytics.google.com/analytics/web/)查看本次事件，並在後續報表依日期核對。[每週彙整與計算口徑](../specs/028-growth/spec.md)分開記錄工作階段與各事件次數。
 
 ## Cloudflare Web Analytics
 

@@ -1,0 +1,106 @@
+---
+import type { CollectionEntry } from "astro:content";
+interface Props { recipe: CollectionEntry<"recipes"> }
+const {recipe:{slug,data}} = Astro.props;
+const ingredients = data.ingredients.slice(0,3).map(i=>i.name).join("、");
+const url = "https://recipe.bloss0m.com/recipes/" + slug + "/";
+---
+<details class="social-sheet" data-slug={slug} data-title={data.title} data-photo={data.coverImage}
+  data-meta={data.totalTime+" 分鐘　／　"+ data.servings+" 人份　／　"+data.equipment[0]} data-food={ingredients}>
+  <summary>製作食譜分享圖卡</summary>
+  <div>
+    <canvas aria-label={data.title+"分享圖卡預覽"} width="1080" height="1350"></canvas>
+    <section>
+      <label>圖卡尺寸
+        <select>
+          <option value="1350">直式 4:5 · 1080 × 1350</option>
+          <option value="1620">長圖 2:3 · 1080 × 1620</option>
+          <option value="1080">方形 1:1 · 1080 × 1080</option>
+        </select>
+      </label>
+      <button class="button" type="button" disabled>下載 PNG 圖卡</button>
+      <label>分享文字
+        <textarea rows="6" readonly>{data.title+"\n"+data.description+"\n完整做法 "+url+"?utm_source=social&utm_medium=organic_social&utm_campaign=recipe_card"}</textarea>
+      </label>
+      <button class="button note" type="button">複製分享文字</button>
+      <p role="status"></p>
+    </section>
+  </div>
+</details>
+<script>
+  import { trackRecipe } from "../lib/engagement";
+  const sheet = document.querySelector<HTMLDetailsElement>(".social-sheet");
+  if (sheet) {
+    const root = sheet;
+    const canvas = root.querySelector("canvas")!;
+    const size = root.querySelector("select")!;
+    const [save,copy] = root.querySelectorAll("button");
+    const status = root.querySelector("p")!;
+    const image = new Image();
+    const {title,slug,photo,meta,food} = root.dataset;
+    async function draw() {
+      if (!root.open) return;
+      save.disabled = true;
+      try {
+        if (!image.src) image.src = photo!;
+        await image.decode();
+        await document.fonts.ready;
+        const ctx = canvas.getContext("2d")!;
+        const h = canvas.height = Number(size.value);
+        const frame = h - 470;
+        ctx.fillStyle = "#fff8ea";
+        ctx.fillRect(0,0,1080,h);
+        const scale = Math.max(1000/image.width,frame/image.height);
+        const w = 1000/scale, crop = frame/scale;
+        ctx.drawImage(image,(image.width-w)/2,(image.height-crop)/2,w,crop,40,112,1000,frame);
+        const line = (value:string,y:number,px:number,color:string,serif=false) => {
+          let n = px;
+          do { ctx.font = serif ? '700 '+ n +'px "Noto Serif TC",serif' : '500 '+ n +'px "Noto Sans TC",sans-serif'; n--; }
+          while (ctx.measureText(value).width > 960 && n > 26);
+          ctx.fillStyle = color;
+          ctx.fillText(value,58,y,960);
+        };
+        line("Bloom Kitchen  ／  今天煮什麼",76,41,"#305544",true);
+        line(title!,h-238,76,"#382a20",true);
+        line(meta!,h-168,39,"#9b4933");
+        line(food!,h-99,36,"#305544");
+        line("recipe.bloss0m.com     ·     AI 協助撰稿，圖片為料理示意",h-38,27,"#665944");
+        save.disabled = false;
+        status.textContent = "";
+      } catch { status.textContent = "圖片暫時無法製作，仍可複製文字。"; }
+    }
+    root.ontoggle = draw;
+    size.onchange = draw;
+    save.onclick = () => {
+      const format = "1080x" + canvas.height;
+      canvas.toBlob(blob => {
+        if (!blob) { status.textContent = "下載失敗，請重試。"; return; }
+        const a = document.createElement("a");
+        a.download = slug + "-" + format + ".png";
+        a.href = URL.createObjectURL(blob);
+        a.click();
+        setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+        trackRecipe("social_card_download", { card_format: format });
+      });
+    };
+    copy.onclick = async () => {
+      const text = root.querySelector("textarea")!;
+      try {
+        await navigator.clipboard.writeText(text.value);
+        status.textContent = "已複製分享文字和食譜連結。";
+        trackRecipe("social_caption_copy");
+      } catch { text.select(); status.textContent = "請手動複製選取的文字。"; }
+    };
+  }
+</script>
+<style>
+  .social-sheet { margin-top: 1rem; }
+  summary { color: var(--scallion-deep); font-weight: 600; padding-block:.8rem; cursor:pointer; }
+  .social-sheet>div { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1rem; }
+  canvas { width:100%; height:auto; align-self:start; border:1px solid var(--caramel-line); }
+  label,select,textarea { display:block; width:100%; }
+  select,textarea { font:inherit; font-size:1rem; padding:.5rem; border-radius:.6rem; background:white; border:1px solid #b89d7c; }
+  button { margin:.5rem 0; }
+  @media(max-width:640px){ .social-sheet>div { grid-template-columns:minmax(0,1fr); } }
+  @media print { .social-sheet { display:none; } }
+</style>

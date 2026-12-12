@@ -69,10 +69,10 @@
         });
       }
 
-      if (link.origin !== window.location.origin) {
+      if (link.origin !== window.location.origin && /^https?:$/.test(link.protocol)) {
         window.bloomTrack("outbound_link_click", {
           link_domain: link.hostname,
-          link_url: link.href
+          link_url: link.origin + link.pathname
         });
       }
     },

@@ -68,4 +68,8 @@ observe([visible]);
 assert.equal(disconnected, true);
 assert.equal(events.at(-1)[1], "fridge_results_view");
 assert.equal(events.at(-1)[2].result_count, 2);
+follow("mailto:example@example.com?body=private");
+assert.equal(events.at(-1)[1],"fridge_results_view");
+follow("https://example.com/article/?private=yes#test");
+assert.equal(events.at(-1)[2].link_url,"https://example.com/article/");
 console.log("Guide, fridge exposure and click tracking passed.");

@@ -43,7 +43,13 @@ export const bloss0mEcosystemLinks: EcosystemLink[] = [
 export const legalLastUpdated = "2026-06-03";
 
 export const adsenseClient = import.meta.env.PUBLIC_ADSENSE_CLIENT?.trim() ?? "";
-export const adsenseReady = /^ca-pub-\d{16}$/.test(adsenseClient);
+export const adSlots = {
+  list: import.meta.env.PUBLIC_ADSENSE_LIST_SLOT?.trim() ?? "",
+  detail: import.meta.env.PUBLIC_ADSENSE_DETAIL_SLOT?.trim() ?? ""
+};
+export const adsenseReady = import.meta.env.PUBLIC_ADSENSE_ENABLED === "true" &&
+  /^ca-pub-(?!0{16})\d{16}$/.test(adsenseClient) && adSlots.list !== adSlots.detail &&
+  Object.values(adSlots).every(id => /^(?!0{10}|100000000[12])\d{10}$/.test(id));
 
 /** Google Analytics 4 measurement ID, e.g. G-XXXXXXXXXX */
 export const gaMeasurementId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID?.trim() ?? "";

@@ -1,8 +1,8 @@
 ---
-import { adsenseClient, adsenseReady } from "../lib/site";
+import { adSlots, adsenseClient, adsenseReady } from "../lib/site";
 
 interface Props {
-  slot: string;
+  slot: keyof typeof adSlots;
   label?: string;
   format?: "auto" | "rectangle" | "horizontal";
   minHeight?: number;
@@ -24,7 +24,7 @@ const {
         class="adsbygoogle ad-slot__unit"
         style={`display:block; min-height:${minHeight}px;`}
         data-ad-client={adsenseClient}
-        data-ad-slot={slot}
+        data-ad-slot={adSlots[slot]}
         data-ad-format={format}
         data-full-width-responsive="true"
       />

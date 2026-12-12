@@ -31,6 +31,10 @@ for (const [slug,[question,method]] of Object.entries(trials)) {
 }
 let coverage = 0;
 for (const meal of catalog) {
+  const page = read("dist/recipes/"+meal.slug+"/index.html");
+  assert(page.includes("製作食譜分享圖卡") && page.includes("utm_campaign=recipe_card") && page.includes("1080 × 1620"),meal.slug);
+  assert.equal(page.includes("打包紀錄與照片"),Object.hasOwn(trials,meal.slug));
+  assert(!/data-ad-slot="100000000[12]"/.test(page));
   const results = suggestMeals(catalog,{ saved:[meal.slug],recent:[],paused:false });
   if (results.length) coverage++;
   assert.equal(new Set(ids(results)).size,results.length);

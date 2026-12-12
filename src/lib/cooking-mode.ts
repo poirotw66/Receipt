@@ -1,3 +1,4 @@
+import { trackRecipe } from "./engagement";
 import { checkTimes, clockText, readDuration, remainingSeconds } from "./cook-timer.js";
 
 type Timer = { index: number; end: number | null; left: number };
@@ -94,6 +95,7 @@ export function initCookingMode() {
       return;
     }
     timer = { index: current, left, end: null };
+    trackRecipe("timer_start");
     run();
   };
   pause.onclick = () => {
@@ -112,8 +114,13 @@ export function initCookingMode() {
   };
   document.addEventListener("visibilitychange", tick);
 
+  let reported = false;
   function updateChecks() {
     const done = steps.filter(step => step.box.checked).length;
+    if (!reported && dialog?.open && done === steps.length) {
+      reported = true;
+      trackRecipe("cook_complete");
+    }
     progress.max = steps.length;
     progress.value = done;
     get("[data-completed]").textContent = done === steps.length ? "全部完成" : "已完成 " + done + " 步";
@@ -157,6 +164,7 @@ export function initCookingMode() {
       list.append(row);
     }
     dialog!.showModal();
+    trackRecipe("cook_open");
     showStep(index);
   }
   check.onclick = () => {

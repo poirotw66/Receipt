@@ -12,31 +12,86 @@ const fields = ["試做日期", "鍋具、內徑與火力", "實際份數與成�
   <p>{observation}</p>
   <details>
     <summary>填寫我的試做紀錄</summary>
-    <p>只在本頁填寫，離開前請下載。照片請自行保留，這裡只記檔名。資料不會上傳或公開。</p>
-    <div data-trial={slug} data-title={data.title}>
+    <p>離開前請下載紀錄。本頁可將照片和紀錄一起存成 ZIP，不會自動上傳。原照可能包含位置資訊，請勿直接公開。</p>
+    <div data-trial={slug} data-title={data.title} data-version={data.updatedAt.toISOString().slice(0,10)}>
       {fields.map((field,i) => <label>{field}
         {i >= fields.length-3 ? <textarea rows="3" autocomplete="off"></textarea> :
         <input type={i===0?"date":"text"} autocomplete="off" />}
       </label>)}
-      <button class="button" type="button">下載紀錄（文字檔）</button>
+      <button class="button note" type="button">下載紀錄（文字檔）</button>
+      <h3>保存試做原照</h3>
+      <p>請各選一張不同的 JPEG、PNG 或 WebP 原照，每張最多 12 MB。打包前請填妥上方欄位，照片檔名會自動填入。</p>
+      <label>過程原照<input type="file" accept="image/jpeg,image/png,image/webp" /></label>
+      <label>成品原照<input type="file" accept="image/jpeg,image/png,image/webp" /></label>
+      <button class="button" type="button">打包紀錄與照片（ZIP）</button>
+      <p role="status"></p>
     </div>
   </details>
   <a href="/editorial/#trials">查看本期試做清單與紀錄原則 →</a>
 </section>
 <script>
+  import { trackRecipe } from "../lib/engagement";
   const sheet = document.querySelector<HTMLElement>("[data-trial]");
-  if (sheet) sheet.querySelector("button")!.onclick = () => {
-    const lines = [...sheet.querySelectorAll("label")].map(label =>
-      label.textContent!.trim() + "　" + (label.querySelector("input,textarea") as HTMLInputElement).value.trim());
+  if (sheet) {
+    const details = sheet.closest("details")!;
+    details.ontoggle = () => { if (details.open) trackRecipe("trial_open"); };
+    const fields = [...sheet.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>("input:not([type=file]),textarea")];
+    const files = [...sheet.querySelectorAll<HTMLInputElement>("input[type=file]")];
+    const [text,pack] = sheet.querySelectorAll("button");
+    const status = sheet.querySelector<HTMLElement>("[role=status]")!;
     const trial = sheet.closest("section")!;
-    const file = new Blob(["\uFEFF", [sheet.dataset.title, location.pathname, trial.querySelector("h2")!.textContent,
-      trial.querySelector("h2 + p")!.textContent, ...lines].join("\r\n")], {type:"text/plain;charset=utf-8"});
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(file);
-    a.download = sheet.dataset.trial + "-" + (sheet.querySelector("input")!.value || "trial") + ".txt";
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 30000);
-  };
+    const notes = () => [sheet.dataset.title, location.pathname, "食譜版本 " + sheet.dataset.version,
+      trial.querySelector("h2")!.textContent, trial.querySelector("h2 + p")!.textContent,
+      ...fields.map(field => field.closest("label")!.textContent!.trim()+"　"+field.value.trim())].join("\r\n");
+    const save = (file:Blob, ext:string) => {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(file);
+      a.download = sheet.dataset.trial + "-" + (fields[0].value || "trial") + ext;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 30000);
+    };
+    text.onclick = () => {
+      save(new Blob(["\uFEFF",notes()],{type:"text/plain;charset=utf-8"}),".txt");
+      trackRecipe("trial_download");
+    };
+    const today = new Date();
+    sheet.querySelector<HTMLInputElement>("input[type=date]")!.max =
+      new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+    files.forEach(input => input.onchange = () => {
+      fields[fields.length-1].value = files.map(f=>f.files?.[0]?.name).filter(Boolean).join("、");
+    });
+    pack.onclick = async () => {
+      const photos = files.map(f=>f.files?.[0]);
+      const missing = fields.slice(0,-1).find(f=>!f.value.trim() || !f.validity.valid);
+      if (missing) { status.textContent="請先填妥「"+missing.closest("label")!.textContent!.trim()+"」。"; missing.focus(); return; }
+      if (photos.some(f=>!f || !/^image\/(jpeg|webp|png)$/.test(f.type) || !f.size || f.size>12*1024*1024)) {
+        status.textContent="請確認兩張原照的格式和大小。"; return;
+      }
+      pack.disabled=true;
+      status.textContent="正在本機核對原照…";
+      try {
+        const { zipSync, strToU8 } = await import("fflate");
+        const contents: Record<string,Uint8Array> = {};
+        const hashes = [];
+        for (const [i,photo] of photos.entries()) {
+          const image = await createImageBitmap(photo!);
+          image.close();
+          const bytes = await photo!.arrayBuffer();
+          const hash = new Uint8Array(await crypto.subtle.digest("SHA-256",bytes));
+          hashes.push(Array.from(hash,x=>x.toString(16).padStart(2,"0")).join(""));
+          contents[(i?"finished.":"process.")+photo!.type.slice(6)] = new Uint8Array(bytes);
+        }
+        if (hashes[0]===hashes[1]) { status.textContent="兩張照片完全相同，請分別選擇過程與成品。"; return; }
+        contents["notes.txt"]=strToU8("\uFEFF"+notes());
+        contents["review.json"]=strToU8(JSON.stringify({slug:sheet.dataset.trial,date:fields[0].value,version:sheet.dataset.version,
+          hashes,review:"pending",publicationConsent:false},null,2));
+        save(new Blob([new Uint8Array(zipSync(contents,{level:0}))],{type:"application/zip"}),".zip");
+        status.textContent="已建立待核對檔案，請保留原檔。";
+        trackRecipe("trial_pack");
+      } catch {status.textContent="無法打包，請確認照片可開啟，或先下載文字紀錄。";}
+      finally { pack.disabled=false; }
+    };
+  }
 </script>
 <style>
   .trial { background: #fff7e8; border-left: 4px solid var(--caramel-line); padding: 1.25rem; margin-block: 2rem; scroll-margin-top: 7rem; }

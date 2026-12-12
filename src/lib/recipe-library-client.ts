@@ -1,3 +1,4 @@
+import { track } from "./engagement";
 import { libraryKey, readLibrary, recentLimit, toggleSaved, visit } from "./recipe-library.js";
 
 type Recipe = { slug: string; title: string; minutes: number; tool: string };
@@ -130,6 +131,10 @@ export function initLibrary() {
     const index = [...list.querySelectorAll("[data-save]")].indexOf(button);
     load();
     commit(toggleSaved(state, slug));
+    track(state.saved.includes(slug) ? "recipe_save" : "recipe_unsave", {
+      recipe_slug: slug, placement: index >= 0 ? "library" : button.closest("[data-save-detail]") ? "detail" :
+        button.closest("[data-result-grid]") ? "fridge" : "card"
+    });
     if (index >= 0) {
       if (shelf === "saved") focusRow(index);
       else list.querySelectorAll<HTMLButtonElement>("[data-save]")[index]?.focus();
@@ -153,6 +158,7 @@ export function initLibrary() {
   launch.onclick = async () => {
     load();
     dialog.showModal();
+    track("library_open");
     if (!catalog) {
       tabs.forEach(tab => tab.disabled = true);
       get("[data-history-actions]").hidden = true;

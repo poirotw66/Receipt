@@ -12,6 +12,7 @@
   </div>
 </section>
 <script>
+  import { track } from "../lib/engagement";
   import { libraryKey, readLibrary } from "../lib/recipe-library.js";
   import { suggestMeals } from "../lib/suggest-meals.js";
   const area = document.querySelector<HTMLElement>("#suggested-meals");
@@ -23,6 +24,15 @@
     const status = root.querySelector("p[role]")!;
     let catalog: Parameters<typeof suggestMeals>[0] | undefined;
     let page = 0;
+    if (typeof IntersectionObserver === "function") {
+      const observer = new IntersectionObserver(entries => {
+        if (entries.some(e => e.isIntersecting && e.intersectionRect.height > 0) && !root.hidden && list.childElementCount) {
+          track("suggestions_view");
+          observer.disconnect();
+        }
+      });
+      observer.observe(root);
+    }
     function draw() {
       if (!catalog) return;
       let state;
@@ -37,6 +47,7 @@
       for (const {meal,reason} of ranked.slice(page*3,page*3+3)) {
         const link = document.createElement("a");
         link.href = "/recipes/" + meal.slug + "/";
+        link.onclick = () => track("suggestion_click", { recipe_slug: meal.slug, quick_only: Number(quick.checked) });
         const img = document.createElement("img");
         img.src = "/thumbs/" + meal.slug + ".webp";
         img.alt = "";
@@ -64,8 +75,8 @@
         draw();
       } catch { root.hidden = true; }
     }
-    quick.onchange = () => { page = 0; draw(); };
-    more.onclick = () => { page++; draw(); };
+    quick.onchange = () => { page = 0; draw(); track("suggestions_filter", {quick_only: Number(quick.checked)}); };
+    more.onclick = () => { page++; draw(); track("suggestions_more"); };
     window.addEventListener("library-change", refresh);
     window.addEventListener("pageshow", e => { if (e.persisted) refresh(); });
     window.addEventListener("storage", e => { if (!e.key || e.key === libraryKey) refresh(); });

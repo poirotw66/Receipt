@@ -3,6 +3,7 @@ import { getCollection, getEntry } from "astro:content";
 import guides from "../../data/kitchen-guides.json";
 import RecipeCredit from "../../components/RecipeCredit.astro";
 import KitchenTrial from "../../components/KitchenTrial.astro";
+import SocialCard from "../../components/SocialCard.astro";
 import trials from "../../data/kitchen-trials.json";
 import BatchList from "../../components/BatchList.astro";
 import PortionPicker from "../../components/PortionPicker.astro";
@@ -163,6 +164,7 @@ const introTailLink = getRecipeIntroTailLink(
           {relatedGuides.map(guide => <p><a href={guide.path}>{guide.title}</a></p>)}
           <RecipeCredit locale="zh-TW" slug={recipe.slug} updated={recipe.data.updatedAt} />
           {Object.hasOwn(trials, recipe.slug) && <a href="#trial">參與本期試做，查看觀察重點 ↓</a>}
+          <SocialCard recipe={recipe} />
         </div>
       </section>
 
@@ -185,7 +187,7 @@ const introTailLink = getRecipeIntroTailLink(
 
       {adsenseReady && <section class="section section-compact">
         <div class="article">
-          <AdSlot slot="1000000002" label="食譜內容廣告位" minHeight={220} />
+          <AdSlot slot="detail" label="廣告" minHeight={220} />
         </div>
       </section>}
 
